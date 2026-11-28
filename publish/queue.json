@@ -169,9 +169,21 @@
   "yt_desc": "Giannis ou Jokić ? 8 stats, face à face 💪 Deux monstres, cinq MVP à eux deux… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #Giannis #Jokic #Heat #Nuggets #GiannisAntetokounmpo #basketball #NBAFrance #basket",
   "at": "2026-11-28T20:00:00+01:00",
   "discord_mid": "1575527957680623657",
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Giannis ou Jokić ? 8 stats, face à face 💪 Deux monstres, cinq MVP à eux deux… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Giannis #Jokic #Heat #Nuggets #GiannisAntetokounmpo #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_giannis_jokic_discord.mp4"
+  "discord_video": "duel_duel_giannis_jokic_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7713306183490488342",
+   "instagram": "18115654637244217",
+   "facebook": "1477746984506207",
+   "youtube": "kYOj_-KpAhE"
+  },
+  "reported": true
  },
  {
   "key": "drill_v-dribble-devant",
