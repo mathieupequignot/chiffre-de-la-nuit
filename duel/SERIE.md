@@ -59,16 +59,32 @@ Lu et mis à jour à chaque épisode. Format validé par Mathieu le 14 nov. 2026
 - [x] Tim Duncan vs Shaquille O'Neal — programmé ven. 27 nov. 2026, 20:00
 - [x] Giannis Antetokounmpo vs Nikola Jokić — programmé sam. 28 nov. 2026, 20:00 (passé devant : 2 photos, pas de Shaq 2 soirs de suite)
 - [x] Stephen Curry vs Kevin Durant — programmé lun. 30 nov. 2026, 20:00 (passé devant : 2 photos, Durant vient de passer 33 000 pts)
+- [x] Victor Wembanyama vs Nikola Jokić — programmé mar. 1er déc. 2026, 20:00 (passé devant : 2 photos ; Curry déjà dans le duel du lun. 30)
 - [ ] Victor Wembanyama vs Shaquille O'Neal (au même nombre de saisons : préciser « APRÈS 3 SAISONS »)
 - [ ] Allen Iverson vs Stephen Curry
 - [ ] Nikola Jokić vs Shaquille O'Neal
 - [ ] Kobe Bryant vs Shaquille O'Neal
-- [ ] Victor Wembanyama vs Nikola Jokić
 - [ ] Bill Russell vs Wilt Chamberlain
 - [ ] Steve Nash vs Jason Kidd
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 10 — Wemby vs Jokić — programmé le mar. 1er déc. 2026, 20:00
+- Préparé automatiquement le dim. 29 nov. Passé devant Wemby-Shaq (1er non coché, Shaq sans photo → silhouettes) et Iverson-Curry
+  (Curry déjà dans le duel du lun. 30) : wemby.png ET jokic.png existent. Jokić revient 3 jours après Giannis-Jokić (sam. 28) : acceptable.
+- Wemby = a (gris argent Spurs 125,135,148), Jokić = b (bleu Nuggets 25,85,165) : bon contraste, « 4 » gris lisible sur le score final.
+- Accroche « tu » : « Jokić a trois MVP, Wemby zéro… et pourtant, tu vas voir, le score final va te surprendre ! », hook_tag « 3 MVP À 0… ET POURTANT ? ».
+- Manches (palmarès surtout, Wemby n'est qu'à sa 4e saison) : MVP 0 vs 3 (J), Défenseur de l'année 1 vs 0 (W, 1er DPOY unanime),
+  All-Star 2 vs 8 (J), Rookie de l'année 1 vs 0 (W, unanime 2024), titres 0 vs 1 (J), meilleur contreur 3 vs 0 (W, 3 saisons de suite),
+  record en un match 52 vs 61 (J : Wemby 52 pts + 24 reb. le 4 nov. 2026 vs Dallas, record perso), All-Defensive 1re équipe 2 vs 0 (W) → 4-4.
+  Écartés : points/passes en carrière (écart d'ancienneté, totaux Wemby 2026-27 non relus), contres par match (moyenne Jokić non relue), triple-doubles.
+- Sources : NBA PR (DPOY, 3,08 contres/match, 3e saison de suite en tête) + AP/News4Jax, Wikipedia + Land of Basketball + Yahoo/AP (ROY, All-Star 2025),
+  News 4 San Antonio (titulaire All-Star 2026), Hoops Rumors (All-Defensive 2025-26, Jokić absent), NBA.com + ESPN (52 pts), données Jokić du duel 8.
+- Appris : vidéo de 36,9 s. Pour un jeune joueur face à une star installée, un duel de palmarès (récompenses + records) permet un 4-4 honnête
+  sans comparer des totaux de carrière. WebFetch : StatMuse, Land of Basketball, ESPN (pages stats) et Wikipedia Jokić refusés cette fois
+  (permission non répondue) ; NBA.com, pr.nba.com, ESPN (articles), Hoops Rumors et Wikipedia Wemby lisibles.
+  Label « SÉLECTIONS ALL-STAR » frôle les bords avec la couronne mais reste lisible.
+- Résultats : à relever.
 ### Duel 9 — Curry vs Durant — programmé le lun. 30 nov. 2026, 20:00
 - Préparé automatiquement le sam. 28 nov. Passé devant Wemby-Shaq, Iverson-Curry et Jokić-Shaq : curry.png ET durant.png existent,
   et Durant fait l'actu (33 000 pts le 25 nov. vs Suns, 5e de l'histoire). Wemby-Jokić écarté (Jokić déjà dans le duel du sam. 28).
