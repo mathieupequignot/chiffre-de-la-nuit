@@ -39,7 +39,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Nikola Jokić — jokic.png (épisode du sam. 28 nov. 2026)
 - [x] Kevin Durant — durant.png (épisode du lun. 30 nov. 2026)
 - [x] Cooper Flagg — flagg.png (épisode du mar. 1er déc. 2026)
-- [ ] Kyrie Irving — kyrie.png
+- [x] Kyrie Irving — kyrie.png (épisode du mer. 2 déc. 2026)
 - [ ] Joel Embiid — embiid.png (ajouté le 14/11 : photo arrivée le 12/11)
 - [ ] Jayson Tatum — tatum.png (ajouté le 14/11)
 - [ ] Rudy Gobert — gobert.png (ajouté le 14/11, Français)
@@ -106,6 +106,33 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 12 — Kyrie (« 5 trucs fous sur Kyrie ») — programmé le mer. 2 déc. 2026, 12:30
+- Équipe vérifiée : Mavericks (NBA.com Mavs : 25 pts contre les Clippers le 21/11/2026, 16 pts / 8 pd à Utah le 22/11 ;
+  retour après 586 jours de rupture du LCA le 11/10/2026 : Bleacher Report, ClutchPoints) → 1er non coché du programme
+  et d'actualité. Couleur `kyrie` déjà dans TEAM.
+- Faits : né à Melbourne (1992), son père jouait aux Bulleen Boomers, double nationalité (Britannica, NBA.com Cavs, AAP) ;
+  11 matchs à Duke (orteil) et n°1 de la draft 2011 (Britannica, Andscape) ; Uncle Drew, déguisé en papy pour Pepsi Max
+  sur un playground du New Jersey en 2012 (Complex, NBC Sports) ; match 7 de 2016, égalité 89-89, 3 pts sur Curry à
+  53 s, 1er titre de Cleveland (NBA.com, Fox News, Bangor Daily News/AP) ; n°1 : « la Terre est plate » (2017), puis
+  excuses aux profs de sciences en oct. 2018 (NBA.com/AP, theScore, Fortune). Écartés : heures de maquillage, âge
+  d'Uncle Drew et film de 2018 (non trouvés dans les sources lues), « 52 ans sans titre » (non sourcé), volonté de jouer
+  pour l'Australie (article AAP non daté), « 586 jours » (le calcul donne 587 → on ne le met pas).
+- Amélioration testée (1) : **question de fin = vote pour le prochain joueur entre deux noms** (« Prochain épisode :
+  Embiid ou Tatum ? Vote en commentaire ! », à l'écran via `end`, à la voix et dans la légende) au lieu du oui/non sur
+  le joueur. Pourquoi : depuis Dončić, les « 5 trucs » restent à 0 commentaire (Edwards 37 / 0, Jokić 19 / 0), alors
+  que les duels « X ou Y ? » en ont 1 à 3 avec moins de likes ; Vidpal (sept. 2026) : finir en annonçant la vidéo
+  suivante plutôt qu'en outro ; Anijam (nov. 2026) : le format série fidélise. → **le prochain épisode doit être le
+  gagnant du vote (Embiid ou Tatum)**, à annoncer dans son accroche si possible. Accroche « affirmation choc » et
+  hashtags mixtes conservés ; ~130 mots de voix → **35,4 s**.
+- Tendances relevées : Revid (76 889 TikToks 2026) : vidéo médiane 57 s mais médiane du top 100 = 36,5 s → on reste à
+  30–40 s ; Volume (nov. 2026) : formats « [nombre] faits sur [sujet] » avec beaucoup de texte à l'écran = 9× les vues
+  habituelles (petit échantillon) → notre gabarit va dans ce sens.
+- Stats Instagram (29 nov. ~14:00, 442 abonnés) : Edwards **37 / 0** (2 j), Jokić **19 / 0** (~1 j) ; action Ray Allen
+  62 / 2 (toujours n°1) ; duels Duncan-Shaq 23 / 3, Curry-Kobe 27 / 1, Giannis-Jokić 15 / 2 ; drills 10–25 ; chiffre de
+  la nuit 1–2 en quelques heures. → likes stables, commentaires toujours nuls sur les « 5 trucs ».
+- Rendu : aucun débordement, emoji 🌍 bien rendu, avatar centré, miniature OK (« LA TERRE EST PLATE ?! »).
+- Pas d'alerte photos : 9 joueurs non traités avec photo.
+
 ### Épisode 11 — Flagg (« 5 trucs fous sur Flagg ») — programmé le mar. 1er déc. 2026, 12:30
 - Équipe vérifiée : Mavericks (NBA.com, 4/11/2026 : 2e saison, 25,2 pts / 6,5 pd ; 34 pts, 8 pd contre Phoenix la nuit
   du 27/11, notre chiffre de la nuit) → joueur d'actualité, 1er non coché du programme. Couleur `flagg` déjà dans TEAM.
