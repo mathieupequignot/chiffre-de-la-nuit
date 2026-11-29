@@ -1,0 +1,61 @@
+{
+  "file": "5_trucs_fous_kyrie",
+  "nba_id": "202681",
+  "photo": "kyrie.png",
+  "title": ["5 TRUCS FOUS", "SUR KYRIE"],
+  "header": "5 TRUCS FOUS SUR KYRIE",
+  "cover": ["5 TRUCS", "FOUS SUR", "KYRIE"],
+  "cover_tag": "LA TERRE EST PLATE ?!",
+  "hook": "[excited] Kyrie Irving a offert un titre à LeBron… et il a dit que la Terre était plate !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Kyrie est né… en Australie ! À Melbourne, où son père jouait au basket.",
+      "visual": {"type": "versus", "no": "NÉ AUX USA", "yes": "NÉ EN AUSTRALIE ✓", "sub": "MELBOURNE, 1992 : DOUBLE NATIONALITÉ"},
+      "sources": [
+        "https://www.britannica.com/biography/Kyrie-Irving",
+        "https://www.nba.com/cavaliers/features/growingup_irving_120423.html",
+        "https://aapnews.aap.com.au/news/boon-for-boomers-irving-wants-to-represent-australia"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. À Duke, blessé à l'orteil, il ne joue que onze matchs… et il est quand même choisi numéro un de la draft !",
+      "visual": {"type": "big", "value": "11", "unit": " MATCHS", "label": "À L'UNIVERSITÉ (DUKE)", "sub": "ET N°1 DE LA DRAFT 2011"},
+      "sources": [
+        "https://www.britannica.com/biography/Kyrie-Irving",
+        "https://andscape.com/features/boston-celtics-kyrie-irving-duke-2010-ncaa-tournament-nba-draft-oral-history/"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Reste jusqu'au bout ! Pour une pub, il se déguise en papy… et donne la leçon à des joueurs sur un playground.",
+      "visual": {"type": "list", "value": "UNCLE DREW", "label": "PUB PEPSI MAX, 2012", "items": ["DÉGUISÉ EN PAPY", "PLAYGROUND DU NEW JERSEY", "IL LEUR DONNE LA LEÇON"]},
+      "sources": [
+        "https://www.complex.com/sports/2012/05/clip-of-the-morning-kyrie-irving-disguises-himself-as-uncle-drew-in-pepsi-max-commercial-video",
+        "https://www.nbcsports.com/nba/news/video-kyrie-irving-dresses-like-old-man-schools-some-guys-on-playground"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Match sept de la finale 2016, égalité, cinquante-trois secondes à jouer : trois-points sur Curry. Premier titre de Cleveland !",
+      "visual": {"type": "big", "value": "53", "unit": " SEC", "label": "À JOUER, ÉGALITÉ 89-89", "sub": "3 PTS SUR CURRY : TITRE 2016"},
+      "sources": [
+        "https://www.nba.com/news/history-finals-moments-kyrie-irving-clutch-3-2016",
+        "https://www.foxnews.com/sports/watch-kyrie-irving-hit-the-3-over-stephen-curry-that-clinched-the-cavaliers-title",
+        "https://www.bangordailynews.com/2016/06/19/sports/cavaliers-stun-warriors-to-win-nba-title/"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. En 2017, il affirme que la Terre est plate… Un an plus tard, il s'excuse auprès des profs de sciences !",
+      "visual": {"type": "emoji", "emoji": "🌍", "top": "« LA TERRE EST PLATE »", "bottom": "PARDON AUX PROFS DE SCIENCES"},
+      "sources": [
+        "https://www.nba.com/news/kyrie-irving-regrets-flat-earth-comments",
+        "https://www.thescore.com/news/1619551",
+        "https://fortune.com/2018/10/02/kyrie-irving-flat-earth/"
+      ]
+    }
+  ],
+  "outro": "[excited] Prochain épisode : Embiid ou Tatum ? Vote en commentaire !",
+  "end": ["PROCHAIN ÉPISODE :", "EMBIID OU TATUM ?"],
+  "caption": "5 trucs fous sur Kyrie Irving 🤯 Le n°1 va te faire rire 🌍😂\nProchain épisode : Embiid ou Tatum ? Vote en commentaire 👇",
+  "yt_title": "5 trucs fous sur Kyrie Irving 🤯",
+  "hashtags": ["#NBA", "#KyrieIrving", "#Kyrie", "#Mavericks", "#Dallas", "#basketball", "#NBAFrance", "#basket", "#lesaviezvous", "#pourtoi", "#fyp"],
+  "sources": ["Britannica", "NBA.com", "AAP", "Andscape", "Complex", "NBC Sports", "Fox News", "Bangor Daily News", "AP", "theScore", "Fortune"]
+}
