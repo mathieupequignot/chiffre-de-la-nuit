@@ -267,7 +267,10 @@ def build(games, paris_day, seed=None, ctx=None, ch=None, mode="solo", other=Non
         text=base,
         tiktok=f"{base}\n\n{' '.join(tags['tiktok'])}",
         instagram=f"{base}\n\nAbonne-toi pour le chiffre de chaque nuit 🔔\n\n{' '.join(tags['instagram'])}",
-        youtube_title=f"{hook_voice.rstrip('.!?')} 🤯 #Shorts"[:100],
+        # Labo 29 nov. 2026 : titre YouTube explicite (nom complet + ligne de stats) au lieu de l'accroche seule,
+        # car les chiffres en solo font ~0 vue YouTube depuis le 24 nov. (combos titrés avec les noms : ~900).
+        youtube_title=(f"{full} : {p['pts']} pts, {p['reb']} reb, {p['ast']} pd cette nuit 🤯 #NBA #Shorts"
+                       if mode == "solo" else f"{hook_voice.rstrip('.!?')} 🤯 #Shorts")[:100],
         youtube=f"{base}\n\n{' '.join(tags['youtube'])}",
     )
     return D, segs, caption

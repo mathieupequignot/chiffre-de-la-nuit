@@ -57,6 +57,45 @@ Un seul message Discord par passage, via le workflow « Message Discord » (`dis
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 29 nov. 2026 (dim.) — 2e passage
+**Mesure.** Abonnés : Instagram 443 (+17 depuis le 25 nov.), YouTube 39 (+6), Facebook 0, TikTok non relevé.
+Vues : toujours YouTube seul (Instagram #10, Facebook, TikTok non lisibles) ; `perf_history.json` commence le 22 nov.
+→ pas encore de « 2 semaines d'avant » pour YouTube. Aucune vue relevée pour les vidéos du ven. 27 nov. (rapport incomplet ce jour-là).
+- **YouTube, médiane des vues ~J+1 (22–29 nov.)** : exercice **424** (646 / 140 / 588 / 70 / 259 / 573) ; duel 231 (231 / 181 / **409**
+  Giannis-Jokić) ; « 5 trucs » 248 (248 / 199 / 301) ; quiz 785 (1 vidéo, arrêté) ; **chiffre : 967 et 867 (combos des 22–23 nov.)
+  puis 1 / 0 / 8 / 2 depuis le passage en solo (24, 25, 26, 28 nov.)** alors que les autres formats publiés les mêmes jours
+  font des centaines de vues → **anomalie propre au chiffre sur YouTube** (vidéos pas poussées ou bloquées : à vérifier par Mathieu
+  dans YouTube Studio, le labo n'a pas accès aux statuts ni aux comptes).
+- **Instagram, médiane des likes, 7 j (22–29 nov.) vs 2 semaines d'avant (8–21 nov.)** : chiffre 12 vs 11 (+9 %) ;
+  « 5 trucs » 32 vs 29 (+10 %) ; duel 20 vs 21,5 (−7 %, commentaires 6 vs 49) ; exercice 15,5 vs 11 (**+41 %**) ;
+  **action Ray Allen 2013 : 62 likes** (1 vidéo, meilleur score de la semaine, tous formats confondus).
+- Meilleures : action Ray Allen 62, Tatum 41 pts 55, SGA « 5 trucs » 40, Wemby 44 pts 38, Edwards « 5 trucs » 37, V-dribble côté 31.
+  Pires : Flagg 34 pts 2, Coby White 37 pts 3, fingertip (en cours) 20, Murray-Adebayo 6, pull-up 2.
+- **Effet joueur** toujours écrasant sur le chiffre : Tatum 55, Wemby 38 contre Flagg 2, Coby White 3, McDaniels 12.
+**Verdicts.** Aucune date de bilan passée. Points d'étape : (1) *superstars dans le chiffre* (bilan mer. 2 déc.) — depuis le 25 nov. :
+Tatum 55, Wemby 38, Flagg 2, Coby White 3 (nuits sans star au-dessus) ; (2) *accroche « affirmation choc » des duels* (bilan dim. 6 déc.) —
+1er duel concerné Giannis-Jokić (sam. 28) : 17 likes / 2 com. Instagram mais **409 vues YouTube, meilleur duel** ; Curry-Durant (lun. 30)
+et Wemby-Jokić (mar. 1er) l'appliquent aussi.
+**Veille (29 nov.).** Virlo sports (vidéos du 6 oct. au 16 nov. 2026, MAJ 19 nov.) : accroches « tu » 27,6 % à 2× les vues, action dès
+la 1re image 26,5 %, texte à l'écran dans 59,5 % des vidéos ; vidéos qui percent : médiane 62 s (51 s pour l'ensemble) ; tutoriels 4,4×,
+commentaire d'actu 3,2×, listes 3,1×. YouTube (OutlierKit, MAJ 3 nov.) : depuis le 1er oct., les Shorts originaux sont favorisés, les
+gabarits répétés « sans apport » moins poussés ; bonus de publication Shorts testé hors France
+(NoobClaw : une chute brutale de TOUTES les vidéos le même jour = problème d'éligibilité du compte ; ici seul le chiffre chute).
+Reels (SocialPilot, sept. 2026) : pénalité d'originalité étendue (contenus à 70 % identiques), légendes à mots-clés clairs.
+Facebook Reels : sources faibles (FluxNote, mars 2026 : 5–7 Reels/semaine, 18–21 h en semaine) → rien à changer.
+**Changement (1).**
+1. *Chiffre de la nuit — titre YouTube explicite* (chiffre/pick.py, `youtube_title` en mode solo, YouTube seulement) :
+   « Prénom Nom : 31 pts, 18 reb, 10 pd cette nuit 🤯 #NBA #Shorts » au lieu de l'accroche seule (« Le meilleur joueur de la nuit,
+   c'est lui », « Personne n'a fait mieux que Flagg cette nuit »). Hypothèse : un titre sans nom ni chiffre, quasi identique chaque
+   jour, est classé comme gabarit répété et n'est pas proposé ; les combos (titrés avec les deux noms) faisaient ~900 vues.
+   Instagram/TikTok/Facebook inchangés → l'expérience « superstars » reste mesurable sur Instagram. Testé sur la nuit d'exemple
+   (71 caractères). Rendu vidéo inchangé. Mesure : vues YouTube J+1 du chiffre (réf. médiane 1,5 depuis le 24 nov., ~900 avant).
+   À partir du lun. 30 nov. 08:00. **Bilan : dim. 6 déc.** Si toujours ~0 : le problème vient de la chaîne/des vidéos, pas du titre.
+**Non changé, volontairement.** Duels et chiffre (Instagram) : expériences en cours. « 5 trucs » stable (+10 %). Exercices en hausse.
+Action : 1 seule vidéo, rythme décidé par Mathieu (3/semaine, 1er épisode de la tâche le mer. 2 déc. 20:00).
+**Idées en attente.** Si l'action confirme (≥ 2 épisodes au-dessus de 40 likes), proposer à Mathieu un 4e créneau ; exercices plus
+longs (~60 s, Virlo) ; duel : question finale « réponds en 1 mot » ; vérifier pourquoi le rapport du 27 nov. n'a relevé aucune vue.
+
 ### 25 nov. 2026 (mer.) — 1er passage
 **Mesure.** Vues : seules celles de YouTube sont lisibles (Instagram #10, Facebook read_insights, TikTok non relevé) ;
 `perf_history.json` n'a que 9 vidéos (22–24 nov.) → données trop maigres pour YouTube seul. Instagram (likes, ig-stats
