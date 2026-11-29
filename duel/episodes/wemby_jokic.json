@@ -1,0 +1,57 @@
+{
+  "format": "duel",
+  "file": "duel_wemby_jokic",
+  "players": {
+    "a": {"name": "WEMBY", "photo": "wemby.png", "nba_id": 1641705, "color": [125, 135, 148]},
+    "b": {"name": "JOKIĆ", "photo": "jokic.png", "nba_id": 203999, "color": [25, 85, 165]}
+  },
+  "hook": "[excited] Jokić a trois MVP, Wemby zéro… et pourtant, tu vas voir, le score final va te surprendre !",
+  "hook_tag": "3 MVP À 0… ET POURTANT ?",
+  "rounds": [
+    {"label": "TITRES DE MVP", "a": "0", "b": "3", "win": "b", "note": "JOKIĆ : 2021, 2022 ET 2024",
+     "voice": "Les MVP : trois pour Jokić, zéro pour Wemby. Point Jokić !"},
+    {"label": "DÉFENSEUR DE L'ANNÉE", "a": "1", "b": "0", "win": "a", "note": "1ER DPOY UNANIME DE L'HISTOIRE",
+     "voice": "Défenseur de l'année : Wemby, à l'unanimité ! Égalité !"},
+    {"label": "SÉLECTIONS ALL-STAR", "a": "2", "b": "8", "win": "b",
+     "voice": "Les All-Star : huit sélections contre deux. Jokić reprend la tête !"},
+    {"label": "ROOKIE DE L'ANNÉE", "a": "1", "b": "0", "win": "a", "note": "WEMBY ÉLU À L'UNANIMITÉ EN 2024",
+     "voice": "Rookie de l'année : Wemby l'a été, pas Jokić. Deux partout !"},
+    {"label": "TITRES NBA", "a": "0", "b": "1", "win": "b", "note": "JOKIĆ : MVP DES FINALES 2023",
+     "voice": "Les titres : Jokić a sa bague, pas encore Wemby. Point Jokić !"},
+    {"label": "MEILLEUR CONTREUR", "a": "3", "b": "0", "unit": "FOIS N°1 EN NBA", "win": "a", "note": "TROIS SAISONS DE SUITE",
+     "voice": "Meilleur contreur de la NBA : trois fois Wemby ! Trois partout !"},
+    {"label": "RECORD EN UN MATCH", "a": "52", "b": "61", "unit": "POINTS", "win": "b",
+     "voice": "Record en un match : soixante et un points pour Jokić. Il repasse devant !"},
+    {"label": "ALL-DEFENSIVE", "a": "2", "b": "0", "unit": "1RE ÉQUIPE", "win": "a",
+     "voice": "[excited] Dernière manche, la meilleure équipe défensive : deux fois Wemby… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "C'EST QUI LE MEILLEUR ? 👇",
+  "outro": "[surprised] Quatre partout ! Alors… Wemby ou Jokić ? Dis-le en commentaire !",
+  "cover_tag": "DUEL DE GÉANTS",
+  "caption": "Wemby ou Jokić ? 8 stats, face à face 👽🃏 Le génie de Denver contre l'extraterrestre des Spurs… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇",
+  "yt_title": "Wemby vs Jokić : 8 stats, qui gagne ? 👽",
+  "hashtags": ["#NBA", "#Wembanyama", "#Jokic", "#Spurs", "#Nuggets", "#VictorWembanyama", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "wemby": [
+      "https://pr.nba.com/victor-wembanyama-2025-26-kia-nba-defensive-player-of-the-year/",
+      "https://www.news4jax.com/sports/2026/04/20/victor-wembanyama-is-a-unanimous-selection-as-the-nbas-defensive-player-of-the-year/",
+      "https://en.wikipedia.org/wiki/Victor_Wembanyama",
+      "https://www.landofbasketball.com/nba_players/victor_wembanyama.htm",
+      "https://sports.yahoo.com/victor-wembanyama-wins-nba-rookie-of-the-year-after-delivering-on-unprecedented-hype-230342472.html",
+      "https://www.hoopsrumors.com/2026/05/nba-announces-2025-26-all-defensive-teams.html",
+      "https://news4sanantonio.com/news/local/spurs-victor-wembanyama-selected-as-starter-for-2026-nba-all-star-game",
+      "https://www.nba.com/news/spurs-victor-wembanyama-52-points-mavericks",
+      "https://www.espn.com/nba/story/_/id/50385705/wembanyama-52-points-24-rebounds-8-blocks-spurs-mavs",
+      "https://www.statmuse.com/nba/player/victor-wembanyama-30249/career-stats"
+    ],
+    "jokic": [
+      "https://www.nba.com/news/2025-2026-regular-season-awards",
+      "https://www.denvergazette.com/2026/01/19/nikola-jokic-named-starter-for-nba-all-star-game-nuggets-stars-eighth-selection/",
+      "https://www.nba.com/news/nikola-jokic-scores-career-best-61-points-in-double-overtime-loss-to-wolves",
+      "https://www.news4jax.com/sports/2025/04/02/jokic-scores-career-high-61-points-plays-nearly-53-minutes-in-140-139-double-ot-loss-to-wolves/",
+      "https://www.statmuse.com/nba/ask/jokic-career-totals"
+    ],
+    "note": "Saison régulière, au 29 nov. 2026. MVP : Jokić 3 (2021, 2022, 2024 ; SGA MVP 2025 et 2026, NBA.com + AP, déjà vérifié au duel Giannis-Jokić), Wemby 0. DPOY : Wemby 2025-26, 1er vote unanime depuis 1982-83 (NBA PR + AP), Jokić jamais. All-Star : Wemby 2 (2025 : Land of Basketball ; 2026 titulaire : News 4 San Antonio ; Wikipedia « 2× »), Jokić 8 (Denver Gazette + StatMuse). Rookie de l'année : Wemby 2024 à l'unanimité (AP/Yahoo + Wikipedia + Land of Basketball), Jokić non (ROY 2016 : Karl-Anthony Towns). Titres : Jokić 1 (2023, MVP des Finales), Wemby 0 (titre 2026 : Knicks). Meilleur contreur : Wemby 3 saisons de suite 2024-2026 (NBA PR : 3,08 contres/match en 2025-26, « third straight season » ; Wikipedia « 3× NBA blocks leader »). Records : Wemby 52 pts (+24 rebonds, 8 contres) le 4 nov. 2026 vs Mavericks, record perso (NBA.com + ESPN ; précédent 50 vs Wizards en nov. 2024), Jokić 61 le 1er avr. 2025 vs Timberwolves, 2 prol. (NBA.com + AP). All-Defensive 1re équipe : Wemby 2024 et 2026 (Hoops Rumors + Wikipedia + Land of Basketball pour 2024), Jokić jamais sélectionné dans une équipe All-Defensive (absent aussi en 2026, Hoops Rumors). Écartés : points en carrière (Wemby seulement 4e saison), contres par match (moyenne de Jokić non relue), triple-doubles."
+  }
+}
