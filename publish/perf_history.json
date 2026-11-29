@@ -180,5 +180,45 @@
   "titre": "Duncan vs Shaq : 8 stats, qui gagne ? 💪",
   "accroche": "Duncan ou Shaq ? 8 stats, face à face 💪 Les deux monstres des années 2000… et le score final va faire débat 😳",
   "vues": {}
+ },
+ "chiffre_2026-11-28": {
+  "date": "2026-11-28",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Personne n'a fait mieux que Flagg cette nuit",
+  "accroche": "Personne n'a fait mieux que Flagg cette nuit. 🤯",
+  "vues": {
+   "youtube": 2
+  }
+ },
+ "top5_5_trucs_fous_jokic": {
+  "date": "2026-11-28",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 trucs fous sur Nikola Jokić",
+  "accroche": "5 trucs fous sur Nikola Jokić 🤯 Le n°1 va te faire rire 🌮😂",
+  "vues": {
+   "youtube": 301
+  }
+ },
+ "drill_v-dribble-cote": {
+  "date": "2026-11-28",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Ton défenseur te pique le ballon ? Le drill V-Dribble Sur Le",
+  "accroche": "Ton défenseur te pique le ballon ? 🏀 V-dribble sur le côté : allers-retours à côté du pied, épaule basse pour protéger. 👇",
+  "vues": {
+   "youtube": 573
+  }
+ },
+ "duel_duel_giannis_jokic": {
+  "date": "2026-11-28",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "Giannis vs Jokić : 8 stats, qui gagne ? 💪",
+  "accroche": "Giannis ou Jokić ? 8 stats, face à face 💪 Deux monstres, cinq MVP à eux deux… et le score final va faire débat 😳",
+  "vues": {
+   "youtube": 409
+  }
  }
 }
