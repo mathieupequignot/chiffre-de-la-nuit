@@ -1,0 +1,1674 @@
+{
+ "file": "action_jordan_1998",
+ "title": "Le dernier tir de Michael Jordan avec les Bulls (finale NBA 1998, match 6)",
+ "teams": {
+  "A": {
+   "code": "CHI",
+   "color": [
+    206,
+    17,
+    65
+   ],
+   "num": [
+    255,
+    255,
+    255
+   ],
+   "shorts": [
+    170,
+    12,
+    50
+   ]
+  },
+  "B": {
+   "code": "UTA",
+   "color": [
+    236,
+    236,
+    242
+   ],
+   "num": [
+    72,
+    44,
+    122
+   ],
+   "shorts": [
+    72,
+    44,
+    122
+   ]
+  }
+ },
+ "floor_text": "FINALE NBA 1998",
+ "players": {
+  "jordan": {
+   "team": "A",
+   "num": "23",
+   "label": "JORDAN",
+   "pos": [
+    0,
+    31
+   ]
+  },
+  "b2": {
+   "team": "A",
+   "pos": [
+    -18,
+    20
+   ]
+  },
+  "b3": {
+   "team": "A",
+   "pos": [
+    18,
+    18
+   ]
+  },
+  "b4": {
+   "team": "A",
+   "pos": [
+    -7,
+    9
+   ]
+  },
+  "b5": {
+   "team": "A",
+   "pos": [
+    7,
+    8
+   ]
+  },
+  "russell": {
+   "team": "B",
+   "num": "3",
+   "label": "RUSSELL",
+   "pos": [
+    0,
+    27.5
+   ]
+  },
+  "malone": {
+   "team": "B",
+   "num": "32",
+   "label": "MALONE",
+   "pos": [
+    -6,
+    11
+   ]
+  },
+  "stockton": {
+   "team": "B",
+   "num": "12",
+   "label": "STOCKTON",
+   "pos": [
+    -15,
+    19
+   ]
+  },
+  "j4": {
+   "team": "B",
+   "pos": [
+    5,
+    10
+   ]
+  },
+  "j5": {
+   "team": "B",
+   "pos": [
+    15,
+    16
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "FINALE NBA · IL RESTE",
+   "big": "42 SECONDES",
+   "color": "yellow",
+   "voice": "[excited] Il reste quarante-deux secondes. Chicago est mené de trois… et Michael Jordan va entrer dans la légende.",
+   "score": [
+    83,
+    86
+   ],
+   "clock": "0:41.9",
+   "cam": {
+    "from": [
+     [
+      -30,
+      72,
+      58
+     ],
+     [
+      0,
+      16,
+      0
+     ],
+     1300
+    ],
+    "to": [
+     [
+      -10,
+      64,
+      40
+     ],
+     [
+      0,
+      17,
+      2
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "jordan"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan"
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "JUIN 1998 · MATCH 6",
+   "big": "UTAH +3",
+   "color": "white",
+   "voice": "Finale NBA 1998, match six. Chicago mène trois victoires à deux. Stockton vient de planter un trois points.",
+   "score": [
+    83,
+    86
+   ],
+   "clock": "0:41.9",
+   "cam": {
+    "from": [
+     [
+      0,
+      70,
+      46
+     ],
+     [
+      0,
+      15,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      8,
+      64,
+      40
+     ],
+     [
+      0,
+      14,
+      0
+     ],
+     1550
+    ]
+   },
+   "labels": [
+    "jordan",
+    "stockton"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan"
+    }
+   ]
+  },
+  {
+   "cue": "LAYUP",
+   "small": "JORDAN ATTAQUE…",
+   "big": "MOINS UN",
+   "color": "red",
+   "voice": "Jordan attaque le panier… et marque. Moins un.",
+   "score": [
+    85,
+    86
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -6,
+      52,
+      32
+     ],
+     [
+      0,
+      16,
+      3
+     ],
+     1450
+    ],
+    "to": [
+     [
+      -12,
+      34,
+      22
+     ],
+     [
+      0,
+      8,
+      5
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "jordan"
+   ],
+   "moves": {
+    "jordan": {
+     "to": [
+      1.5,
+      7.5
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "russell": {
+     "to": [
+      3.5,
+      11
+     ],
+     "p": [
+      0,
+      0.55
+     ]
+    },
+    "j4": {
+     "to": [
+      1.8,
+      6.2
+     ],
+     "p": [
+      0.1,
+      0.45
+     ]
+    }
+   },
+   "jumps": {
+    "jordan": [
+     0.48,
+     0.7,
+     2.6
+    ],
+    "j4": [
+     0.5,
+     0.7,
+     2.0
+    ]
+   },
+   "arms": {
+    "jordan": [
+     0.48,
+     0.7
+    ],
+    "j4": [
+     0.5,
+     0.7
+    ]
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan",
+     "p": [
+      0,
+      0.48
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "jordan",
+     "hf": 9.5,
+     "apex": 1.6,
+     "result": "make",
+     "p": [
+      0.48,
+      0.68
+     ]
+    },
+    {
+     "do": "through",
+     "floor": 1,
+     "p": [
+      0.68,
+      0.8
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.6,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.8,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "DEF",
+   "small": "BALLON AU JAZZ",
+   "big": "MALONE AU POSTE",
+   "color": "white",
+   "voice": "Ballon au Jazz. Karl Malone reçoit près du panier.",
+   "score": [
+    85,
+    86
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cut": true,
+   "cam": {
+    "from": [
+     [
+      -30,
+      44,
+      30
+     ],
+     [
+      -8,
+      9,
+      3
+     ],
+     1400
+    ],
+    "to": [
+     [
+      -26,
+      38,
+      24
+     ],
+     [
+      -8,
+      9,
+      4
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "malone",
+    "jordan"
+   ],
+   "moves": {
+    "malone": {
+     "from": [
+      -7,
+      7
+     ],
+     "to": [
+      -7,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "jordan": {
+     "from": [
+      -2,
+      16
+     ],
+     "to": [
+      -2,
+      16
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "russell": {
+     "from": [
+      -22,
+      18
+     ],
+     "to": [
+      -22,
+      18
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "stockton": {
+     "from": [
+      16,
+      21
+     ],
+     "to": [
+      16,
+      21
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "j4": {
+     "from": [
+      9,
+      7
+     ],
+     "to": [
+      9,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "j5": {
+     "from": [
+      1,
+      24
+     ],
+     "to": [
+      1,
+      24
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b2": {
+     "from": [
+      -5,
+      6
+     ],
+     "to": [
+      -5,
+      6
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b3": {
+     "from": [
+      14,
+      18
+     ],
+     "to": [
+      14,
+      18
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b4": {
+     "from": [
+      7,
+      8
+     ],
+     "to": [
+      7,
+      8
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b5": {
+     "from": [
+      2,
+      21
+     ],
+     "to": [
+      2,
+      21
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "pass",
+     "from": "stockton",
+     "to": "malone",
+     "hf": 6,
+     "ht": 6,
+     "p": [
+      0.05,
+      0.4
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "malone",
+     "h": 6.0,
+     "p": [
+      0.4,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE JORDAN",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Michael Jordan.",
+   "score": [
+    85,
+    86
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -26,
+      38,
+      24
+     ],
+     [
+      -9,
+      10,
+      4
+     ],
+     1500
+    ],
+    "to": [
+     [
+      -24,
+      32,
+      18
+     ],
+     [
+      -10,
+      10,
+      4
+     ],
+     1650
+    ]
+   },
+   "focus": [
+    "jordan",
+    "malone"
+   ],
+   "glow": [
+    "jordan"
+   ],
+   "labels": [
+    "jordan",
+    "malone"
+   ],
+   "moves": {
+    "jordan": {
+     "to": [
+      -3.5,
+      12.5
+     ],
+     "p": [
+      0,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "malone",
+     "h": 6.0
+    }
+   ]
+  },
+  {
+   "cue": "STEAL",
+   "small": "IL SURGIT…",
+   "big": "INTERCEPTION !",
+   "color": "green",
+   "voice": "Il surgit sur Malone… et lui arrache le ballon !",
+   "score": [
+    85,
+    86
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -22,
+      28,
+      18
+     ],
+     [
+      -6,
+      8,
+      4
+     ],
+     1550
+    ],
+    "to": [
+     [
+      -20,
+      25,
+      15
+     ],
+     [
+      -6,
+      8,
+      4
+     ],
+     1650
+    ]
+   },
+   "focus": [
+    "jordan",
+    "malone"
+   ],
+   "glow": [
+    "jordan"
+   ],
+   "labels": [
+    "jordan"
+   ],
+   "moves": {
+    "jordan": {
+     "to": [
+      -6,
+      9.3
+     ],
+     "p": [
+      0,
+      0.45
+     ]
+    }
+   },
+   "arms": {
+    "jordan": [
+     0.42,
+     0.62
+    ]
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "malone",
+     "h": 6.0,
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "malone",
+     "to": "jordan",
+     "hf": 6.0,
+     "ht": 4.0,
+     "apex": 0.8,
+     "p": [
+      0.5,
+      0.62
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "jordan",
+     "p": [
+      0.62,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "UP",
+   "small": "IL REMONTE LE TERRAIN",
+   "big": "FACE À RUSSELL",
+   "color": "white",
+   "voice": "Il remonte tout le terrain, face à Bryon Russell.",
+   "score": [
+    85,
+    86
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cut": true,
+   "cam": {
+    "from": [
+     [
+      10,
+      61,
+      26
+     ],
+     [
+      4,
+      38,
+      2
+     ],
+     1250
+    ],
+    "to": [
+     [
+      12,
+      58,
+      26
+     ],
+     [
+      5,
+      26,
+      3
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "jordan",
+    "russell"
+   ],
+   "moves": {
+    "jordan": {
+     "from": [
+      3,
+      50
+     ],
+     "to": [
+      6,
+      32
+     ],
+     "p": [
+      0,
+      1
+     ]
+    },
+    "russell": {
+     "from": [
+      4,
+      44
+     ],
+     "to": [
+      6.5,
+      28.5
+     ],
+     "p": [
+      0,
+      1
+     ]
+    },
+    "malone": {
+     "from": [
+      -8,
+      13
+     ],
+     "to": [
+      -8,
+      13
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "stockton": {
+     "from": [
+      -15,
+      24
+     ],
+     "to": [
+      -15,
+      24
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "j4": {
+     "from": [
+      7,
+      10
+     ],
+     "to": [
+      7,
+      10
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "j5": {
+     "from": [
+      15,
+      18
+     ],
+     "to": [
+      15,
+      18
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b2": {
+     "from": [
+      -21,
+      16
+     ],
+     "to": [
+      -21,
+      16
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b3": {
+     "from": [
+      21,
+      9
+     ],
+     "to": [
+      21,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b4": {
+     "from": [
+      -9,
+      6
+     ],
+     "to": [
+      -9,
+      6
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b5": {
+     "from": [
+      13,
+      28
+     ],
+     "to": [
+      13,
+      28
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan"
+    }
+   ]
+  },
+  {
+   "cue": "CROSS",
+   "small": "FEINTE À DROITE…",
+   "big": "RUSSELL GLISSE",
+   "color": "yellow",
+   "voice": "Feinte à droite… crochet… Russell glisse !",
+   "score": [
+    85,
+    86
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      14,
+      56,
+      24
+     ],
+     [
+      5,
+      24,
+      4
+     ],
+     1450
+    ],
+    "to": [
+     [
+      2,
+      52,
+      20
+     ],
+     [
+      5,
+      23,
+      4
+     ],
+     1550
+    ]
+   },
+   "focus": [
+    "jordan",
+    "russell"
+   ],
+   "labels": [
+    "jordan",
+    "russell"
+   ],
+   "moves": {
+    "jordan": {
+     "to": [
+      3.5,
+      23.5
+     ],
+     "p": [
+      0.3,
+      0.85
+     ]
+    },
+    "russell": {
+     "to": [
+      11.5,
+      22.5
+     ],
+     "p": [
+      0.25,
+      0.85
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan"
+    }
+   ]
+  },
+  {
+   "cue": "SHOT",
+   "small": "IL S'ÉLÈVE · IL RESTE",
+   "big": "5,2 SECONDES",
+   "color": "white",
+   "voice": "Il s'élève… à cinq secondes de la fin.",
+   "score": [
+    85,
+    86
+   ],
+   "clock": "0:05.2",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      -6,
+      40,
+      9
+     ],
+     [
+      2,
+      18,
+      8
+     ],
+     1050
+    ],
+    "to": [
+     [
+      -7,
+      38,
+      9.5
+     ],
+     [
+      2,
+      16,
+      8.5
+     ],
+     1100
+    ]
+   },
+   "focus": [
+    "jordan",
+    "russell"
+   ],
+   "labels": [
+    "jordan"
+   ],
+   "moves": {
+    "russell": {
+     "to": [
+      9.5,
+      21
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "jumps": {
+    "jordan": [
+     0.05,
+     0.4,
+     2.6
+    ]
+   },
+   "arms": {
+    "jordan": [
+     0,
+     0.4
+    ],
+    "russell": [
+     0.25,
+     0.6
+    ]
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "jordan",
+     "h": 8.0,
+     "p": [
+      0,
+      0.15
+     ]
+    },
+    {
+     "do": "shot",
+     "from": [
+      3.5,
+      23.5,
+      10.2
+     ],
+     "result": "make",
+     "apex": 6.5,
+     "p": [
+      0.15,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS !",
+   "big": "87 – 86",
+   "color": "green",
+   "voice": "[excited] Dedans ! Quatre-vingt-sept à quatre-vingt-six !",
+   "score": [
+    87,
+    86
+   ],
+   "labels": false,
+   "cut": true,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      2,
+      17,
+      15
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1600
+    ],
+    "to": [
+     [
+      -2,
+      19,
+      16
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1450
+    ]
+   },
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      -0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "REPLAY · CE SOIR-LÀ, 45 POINTS",
+   "big": "LA POUSSETTE ?",
+   "color": "yellow",
+   "voice": "Ce soir-là, il marque quarante-cinq points. Mais sur le crochet, il y a ce petit coup de main sur Russell…",
+   "score": [
+    87,
+    86
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      5,
+      40,
+      44
+     ],
+     [
+      5,
+      23,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      5,
+      38,
+      41
+     ],
+     [
+      5,
+      23,
+      0
+     ],
+     1550
+    ]
+   },
+   "labels": [
+    "jordan",
+    "russell"
+   ],
+   "moves": {
+    "jordan": {
+     "from": [
+      6,
+      32
+     ],
+     "to": [
+      3.5,
+      23.5
+     ],
+     "p": [
+      0,
+      0.55
+     ]
+    },
+    "russell": {
+     "from": [
+      6.5,
+      28.5
+     ],
+     "to": [
+      11.5,
+      22.5
+     ],
+     "p": [
+      0.05,
+      0.55
+     ]
+    }
+   },
+   "arms": {
+    "jordan": [
+     0.6,
+     0.75
+    ]
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       6,
+       32
+      ],
+      [
+       8.5,
+       27.5
+      ],
+      [
+       3.5,
+       23.5
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0,
+      0.55
+     ]
+    },
+    {
+     "pts": [
+      [
+       6.5,
+       28.5
+      ],
+      [
+       11.5,
+       22.5
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0.2,
+      0.55
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.0,
+     "1 · FACE À RUSSELL",
+     [
+      6,
+      33,
+      9
+     ]
+    ],
+    [
+     0.15,
+     "2 · FEINTE À DROITE",
+     [
+      11,
+      27.5,
+      4
+     ]
+    ],
+    [
+     0.32,
+     "3 · CROCHET",
+     [
+      -1,
+      25,
+      5
+     ]
+    ],
+    [
+     0.6,
+     "4 · TIR",
+     [
+      3.5,
+      21,
+      11
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan",
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "do": "shot",
+     "from": [
+      3.5,
+      23.5,
+      10.2
+     ],
+     "result": "make",
+     "apex": 6.5,
+     "p": [
+      0.6,
+      0.93
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.93,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WIN",
+   "small": "LE DERNIER TIR AVEC LES BULLS",
+   "big": "6E TITRE",
+   "color": "red",
+   "voice": "Stockton rate le dernier tir. Chicago, champion pour la sixième fois… et c'est le dernier tir de Jordan avec les Bulls.",
+   "score": [
+    87,
+    86
+   ],
+   "clock": "FINAL",
+   "labels": false,
+   "confetti": true,
+   "celebrate": [
+    "jordan",
+    "b2",
+    "b3",
+    "b4",
+    "b5"
+   ],
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      60,
+      26
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      12,
+      56,
+      30
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ]
+   },
+   "moves": {
+    "jordan": {
+     "to": [
+      -2,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b2": {
+     "to": [
+      -7,
+      33
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b3": {
+     "to": [
+      4,
+      32
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b4": {
+     "to": [
+      -4,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b5": {
+     "to": [
+      6,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "russell": {
+     "to": [
+      20,
+      14
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "malone": {
+     "to": [
+      -20,
+      10
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "stockton": {
+     "to": [
+      -14,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "j4": {
+     "to": [
+      12,
+      6
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "j5": {
+     "to": [
+      22,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "shot",
+     "from": "stockton",
+     "result": "miss",
+     "apex": 9,
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "do": "arc",
+     "from": [
+      -0.6,
+      5.25,
+      10.4
+     ],
+     "to": [
+      2,
+      12,
+      0.8
+     ],
+     "apex": 3,
+     "p": [
+      0.3,
+      0.45
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "jordan",
+     "h": 9,
+     "p": [
+      0.45,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "FAUTE SUR RUSSELL ?",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Faute sur Russell : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    87,
+    86
+   ],
+   "cam": {
+    "from": [
+     [
+      -20,
+      70,
+      46
+     ],
+     [
+      0,
+      16,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      20,
+      70,
+      46
+     ],
+     [
+      0,
+      16,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "jordan",
+    "russell"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "SHOT",
+  "p": 0.3,
+  "lines": [
+   "LE TIR QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "FINALE NBA 1998 · 5,2 SECONDES"
+ },
+ "caption": "Mené de 3 à 42 secondes de la fin… et Michael Jordan entre dans la légende 😳 Son dernier tir avec les Bulls, finale NBA 1998 🏀\nFaute sur Russell : oui ou non ? 👇",
+ "yt_title": "Le dernier tir de Jordan avec les Bulls, finale NBA 1998 😳",
+ "hashtags": [
+  "#NBA",
+  "#MichaelJordan",
+  "#ChicagoBulls",
+  "#UtahJazz",
+  "#NBAFinals",
+  "#TheLastDance",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "NBA.com",
+  "ESPN",
+  "UPI",
+  "Deseret News",
+  "CBS Sports"
+ ],
+ "sources": [
+  "https://www.nba.com/news/history-finals-moments-michael-jordan-last-shot-1998",
+  "https://www.espn.com/blog/chicago-bulls/post/_/id/14392/happy-anniversary-mjs-final-bulls-shot",
+  "https://www.upi.com/Archives/1998/06/14/Bulls-87-Jazz-86/7695897796800/",
+  "https://www.deseret.com/1998/6/15/19385919/stockton-thought-last-shot-was-in",
+  "https://www.cbssports.com/nba/news/michael-jordans-final-shot-over-bryon-russell-how-bulls-spent-two-years-setting-up-legendary-basket-vs-jazz"
+ ]
+}
