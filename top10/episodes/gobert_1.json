@@ -1,0 +1,132 @@
+{
+  "file": "5_trucs_fous_gobert",
+  "nba_id": "goberru01",
+  "photo": "gobert.png",
+  "color": [
+    12,
+    35,
+    64
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR GOBERT"
+  ],
+  "header": "5 TRUCS FOUS SUR GOBERT",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "GOBERT"
+  ],
+  "cover_tag": "SON PÈRE DANS UN FILM ?!",
+  "hook": "[excited] Quatre fois meilleur défenseur de la NBA… et son père a joué dans un film d'Eddie Murphy !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Draft 2013 : Denver le prend vingt-septième, puis le revend à Utah contre un quarante-sixième choix… et de l'argent !",
+      "visual": {
+        "type": "versus",
+        "no": "GARDÉ PAR DENVER",
+        "yes": "REVENDU À UTAH ✓",
+        "sub": "CONTRE LE 46E CHOIX + CASH"
+      },
+      "sources": [
+        "https://www.nba.com/jazz/news/jazz-acquires-draft-rights-rudy-gobert-denver",
+        "https://www.si.com/nba/2013/06/28/rudy-gobert-nba-draft-2013",
+        "https://www.deseret.com/2013/6/28/20521904/utah-jazz-spring-second-surprise-on-draft-night-trade-for-french-center-rudy-gobert"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. Pour l'avoir en 2022, Minnesota donne cinq joueurs… et quatre premiers tours de draft !",
+      "visual": {
+        "type": "list",
+        "value": "2022",
+        "label": "LE PRIX POUR GOBERT",
+        "items": [
+          "5 JOUEURS",
+          "4 PREMIERS TOURS DE DRAFT",
+          "DONT WALKER KESSLER"
+        ]
+      },
+      "sources": [
+        "https://global.espn.com/nba/story/_/id/34180894/sources-utah-jazz-trading-star-center-rudy-gobert-minnesota-timberwolves",
+        "https://www.cbsnews.com/amp/minnesota/news/wolves-rudy-gobert-trade-official",
+        "https://www.nbcsports.com/nba/news/report-rudy-gobert-traded-to-timberwolves-for-four-first-round-picks-beverley-beasley-more"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Reste jusqu'au bout ! Quatre trophées de meilleur défenseur : record égalé. En 2024, Wemby finit deuxième… derrière lui !",
+      "visual": {
+        "type": "big",
+        "value": "4",
+        "unit": " TROPHÉES",
+        "label": "MEILLEUR DÉFENSEUR NBA",
+        "sub": "RECORD, AVEC MUTOMBO ET WALLACE"
+      },
+      "sources": [
+        "https://www.startribune.com/rudy-gobert-nba-defensive-player-of-year-dpoy-timberwolves/600364343",
+        "https://www.cbssports.com/nba/news/timberwolves-rudy-gobert-named-nba-defensive-player-of-the-year-for-record-tying-fourth-time",
+        "https://www.nbcsports.com/nba/news/rudy-gobert-wins-record-tying-4th-defensive-player-of-the-year-award-victor-wembanyama-finishes-2nd"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Geste de l'argent aux arbitres : cent mille dollars d'amende. Deux mois plus tard… il recommence !",
+      "visual": {
+        "type": "big",
+        "value": "175 000",
+        "unit": " $",
+        "label": "D'AMENDES EN 2 MOIS",
+        "sub": "POUR LE MÊME GESTE (2024)"
+      },
+      "sources": [
+        "https://official.nba.com/timberwolves-rudy-gobert-fined",
+        "https://www.cbssports.com/nba/news/rudy-gobert-fined-100000-after-making-cash-gesture-towards-official-suggesting-gambling-influences-referees",
+        "https://www.nbcbayarea.com/nba/wolves-rudy-gobert-fined-money-gesture/3537780/",
+        "https://www.thescore.com/nba/news/2912309/gobert-fined-75-k-for-inappropriate-gesture-toward-game-officials"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. Son père jouait en fac aux États-Unis… et on le voit dans le film culte « Un prince à New York », avec Eddie Murphy !",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🎬",
+        "top": "SON PÈRE AU CINÉMA",
+        "bottom": "UN PRINCE À NEW YORK, 1988"
+      },
+      "sources": [
+        "https://andscape.com/features/first-time-all-star-jazz-rudy-gobert-is-fulfilling-his-dads-hoop-dream/",
+        "https://www.deseret.com/2018/6/29/20647929/rudy-gobert-holds-connection-to-eddie-murphy-s-coming-to-america-movie-on-30-year-anniversary"
+      ]
+    }
+  ],
+  "outro": "[excited] Gobert ou Tony Parker : le meilleur Français de l'histoire ? Dis-le en commentaire !",
+  "end": [
+    "GOBERT OU PARKER :",
+    "LE MEILLEUR FRANÇAIS ?"
+  ],
+  "caption": "5 trucs fous sur Rudy Gobert 🤯 Le n°1 va te faire rire 🎬😂\nGobert ou Tony Parker : c'est qui le meilleur Français de l'histoire ? 👇",
+  "yt_title": "5 trucs fous sur Rudy Gobert 🤯",
+  "hashtags": [
+    "#NBA",
+    "#RudyGobert",
+    "#Gobert",
+    "#Timberwolves",
+    "#Minnesota",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "NBA.com",
+    "SI",
+    "Deseret News",
+    "ESPN",
+    "CBS",
+    "NBC Sports",
+    "Star Tribune",
+    "AP",
+    "theScore",
+    "Andscape"
+  ]
+}
