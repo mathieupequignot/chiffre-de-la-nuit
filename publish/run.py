@@ -82,7 +82,7 @@ def send_tiktok(e, at):
     e["status"]["tiktok"] = "ok" if draft is True else "manuel"
     msg = (f"🎵 **À POSTER SUR TIKTOK MAINTENANT — {title(e)}**\n"
            + ("📥 Le brouillon est aussi dans ta boîte de réception TikTok.\n" if draft is True else "")
-           + ("🖼️ Miniature ci-jointe : à choisir comme couverture.\n" if e.get("cover") else "")
+           + ("🖼️ Miniature dans le message suivant : à choisir comme couverture.\n" if e.get("cover") else "")
            + ("📝 Description dans le message suivant 👇" if e.get("tiktok_caption") else ""))
     vid = os.path.join(queue.MEDIA, e.get("discord_video") or e["video"])
     cover = os.path.join(queue.MEDIA, e["cover"]) if e.get("cover") else None

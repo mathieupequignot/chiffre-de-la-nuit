@@ -93,15 +93,17 @@ def notify_file(content, path, name="miniature.jpg"):
 
 def tiktok(video_path, content, cover_path=None, caption=None, fallback_url=None):
     """Le seul envoi Discord : vidéo (+ miniature) à poster sur TikTok, puis la description seule."""
+    has_cover = bool(cover_path and os.path.exists(cover_path))
+    if cover_path and not has_cover:
+        print("Miniature introuvable :", cover_path)
     try:
-        _post(video_path, content, cover_path)
+        # vidéo seule : avec la miniature dans le même message, Discord la cachait (signalé par Mathieu le 30/11)
+        _post(video_path, content)
     except Exception as ex:  # vidéo trop lourde pour Discord : lien de téléchargement
         print("Vidéo Discord impossible :", ex)
-        msg = content + (f"\n🎬 Vidéo (trop lourde pour Discord) : {fallback_url}" if fallback_url else "")
-        if cover_path and os.path.exists(cover_path):
-            _notify_file(msg, cover_path)
-        else:
-            _notify(msg)
+        _notify(content + (f"\n🎬 Vidéo (trop lourde pour Discord) : {fallback_url}" if fallback_url else ""))
+    if has_cover:  # miniature dans son propre message : visible et facile à enregistrer sur le téléphone
+        _notify_file("🖼️ Miniature TikTok (à choisir comme couverture)", cover_path)
     if caption:
         r = requests.post(f"{API}/channels/{os.environ['DISCORD_CHANNEL_ID']}/messages", headers=_h(),
                           json={"content": caption[:2000]}, timeout=30)
