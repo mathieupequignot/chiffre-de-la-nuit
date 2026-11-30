@@ -1,6 +1,7 @@
 """Publie les vidéos en attente dont l'heure est arrivée (Instagram, Facebook, YouTube + brouillon TikTok à la même heure).
-Discord : à l'heure de la vidéo, 1 message TikTok (vidéo + miniature) + la description seule, puis 1 récapitulatif pour les autres réseaux.
-Une réaction ❌ de ta part sur le message Discord de la vidéo annule sa publication."""
+Discord (depuis le 30 nov. 2026) : UNIQUEMENT, à l'heure de la vidéo, le message TikTok (vidéo + miniature) puis la description.
+Plus de récapitulatif ni d'alerte sur Discord : les échecs restent dans publish/queue.json (status « échec », « trop tard »,
+tiktok_sent = False) et sont signalés par notification Claude sur le téléphone de Mathieu."""
 import datetime as dt
 import os
 import traceback
@@ -79,26 +80,15 @@ def send_tiktok(e, at):
             except Exception:
                 err = traceback.format_exc(); print(err); draft = err.strip().splitlines()[-1][:200]
     e["status"]["tiktok"] = "ok" if draft is True else "manuel"
-    etat = ("📥 Brouillon déposé dans ta boîte de réception TikTok : ouvre-le et publie." if draft is True else
-            f"⚠️ Brouillon TikTok impossible ({draft}) : poste la vidéo ci-jointe à la main." if draft else
-            "📲 Poste la vidéo ci-jointe à la main.")
-    msg = (f"🎵 **TIKTOK — {title(e)}**\n"
-           f"{etat}\n"
-           + ("🖼️ Miniature ci-jointe : enregistre-la puis choisis-la comme couverture.\n" if e.get("cover") else "")
-           + ("📝 Description à copier dans le message suivant 👇" if e.get("tiktok_caption") else ""))
+    msg = (f"🎵 **À POSTER SUR TIKTOK MAINTENANT — {title(e)}**\n"
+           + ("📥 Le brouillon est aussi dans ta boîte de réception TikTok.\n" if draft is True else "")
+           + ("🖼️ Miniature ci-jointe : à choisir comme couverture.\n" if e.get("cover") else "")
+           + ("📝 Description dans le message suivant 👇" if e.get("tiktok_caption") else ""))
     vid = os.path.join(queue.MEDIA, e.get("discord_video") or e["video"])
     cover = os.path.join(queue.MEDIA, e["cover"]) if e.get("cover") else None
-    try:
-        discord_post.post(vid, msg, cover)
-    except Exception as ex:  # vidéo trop lourde pour Discord : lien de téléchargement
-        print("Vidéo Discord impossible :", ex)
-        msg += f"\n🎬 Vidéo (trop lourde pour Discord) : {queue.url(e['video'])}"
-        try:
-            discord_post.notify_file(msg, cover) if cover and os.path.exists(cover) else discord_post.notify(msg)
-        except Exception:
-            discord_post.notify(msg)
-    if e.get("tiktok_caption"):
-        discord_post.notify(e["tiktok_caption"])
+    e["tiktok_sent"] = False
+    discord_post.tiktok(vid, msg, cover, e.get("tiktok_caption"), queue.url(e["video"]))
+    e["tiktok_sent"] = True
 
 
 def report(e, at):

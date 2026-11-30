@@ -17,7 +17,12 @@ les règles à ne jamais enfreindre et ce qu'on a appris épisode après épisod
 - **Joueurs prioritaires** : ceux que le public FR suit (Wemby et les Français, puis LeBron, Curry, Jokić,
   Dončić, Giannis, Edwards, SGA…), ou le joueur le plus réclamé en commentaire.
 - **Publication** : voir « Rythme » ci-dessous (5 par semaine, lun/mar/mer/ven/sam 12:30) (Instagram + YouTube + Facebook auto ; brouillon TikTok
-  à la même heure, avec sur Discord : vidéo + miniature, puis la description seule, puis 1 récapitulatif des autres réseaux), en plus du chiffre de la nuit, des duels et de l'exercice.
+  à la même heure), en plus du chiffre de la nuit, des duels et de l'exercice.
+- **Discord (décidé par Mathieu le 30 nov. 2026)** : Mathieu ne veut voir sur Discord QUE ce qu'il doit poster sur TikTok,
+  au moment de le poster (vidéo + miniature, puis la description). Plus d'aperçu, de récapitulatif, d'alerte ni de rapport
+  sur Discord (`chiffre/discord_post.py` : seule `tiktok()` envoie). Les problèmes (publication en échec, workflow en
+  échec, blocage d'une tâche) → notification Claude sur son téléphone (PushNotification), jamais Discord.
+  Conséquence : plus d'annulation par ❌ (pas de message d'aperçu).
 
 ## Miniature (v2, 10/11)
 Fond aux couleurs de l'équipe (table TEAM dans top10/main.py, ou champ JSON `color`), rayons, joueur détouré avec contour blanc
@@ -53,7 +58,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 reaves, risacher, sarr, towns — à utiliser seulement s'ils font l'actualité.)
 Critère de choix : uniquement des superstars très connues du grand public (objectif : un maximum de vues).
 Si la photo du joueur est présente dans top10/assets/, mettre `"photo": "<fichier>"` dans le JSON de l'épisode.
-**Quand il ne reste plus que 4 joueurs non traités avec photo**, le signaler à Mathieu sur Discord pour qu'il en envoie
+**Quand il ne reste plus que 4 joueurs non traités avec photo**, le signaler à Mathieu par notification Claude sur son téléphone (pas Discord) pour qu'il en envoie
 de nouvelles (avec une proposition de prochains joueurs : superstars actuelles et légendes très connues —
 Jordan, Kobe, Shaq, Iverson, Magic, Bird, Dirk, Tony Parker…).
 
@@ -71,7 +76,7 @@ Jordan, Kobe, Shaq, Iverson, Magic, Bird, Dirk, Tony Parker…).
 1. Écrire `top10/episodes/<slug>.json` (voir le modèle ci-dessous).
 2. Aperçu : lancer le workflow « Vidéo spéciale (10 trucs fous) » avec `episode = top10/episodes/<slug>.json`
    (sans date) → la vidéo arrive dans docs/proto/ ; vérifier les images (textes qui débordent, chevauchements).
-3. Publication : relancer avec `queue_at = AAAA-MM-JJ 12:30` → aperçu Discord (❌ = annuler) et publication auto.
+3. Publication : relancer avec `queue_at = AAAA-MM-JJ 12:30` → mise en file et publication auto (rien sur Discord avant l'heure).
 
 ### Modèle de JSON
 ```json

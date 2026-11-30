@@ -1,4 +1,10 @@
-"""Envoie la vidéo du jour et sa légende dans le salon Discord de validation."""
+"""Discord de Mathieu : UNIQUEMENT ce qu'il doit poster sur TikTok, au moment de le poster (demande du 30 nov. 2026).
+
+Seule `tiktok()` (appelée par publish/run.py à l'heure de la vidéo) écrit sur Discord.
+`post`, `notify` et `notify_file` (aperçus, alertes, rapport du soir…) n'envoient plus rien : ils écrivent
+seulement dans le journal du workflow. Les problèmes de publication sont signalés par notification Claude
+sur le téléphone de Mathieu (tâche programmée « Surveillance des publications », qui lit publish/queue.json
+et les workflows en échec)."""
 import json
 import os
 import requests
@@ -27,7 +33,7 @@ def _gateway_once():
         ws.close()
 
 
-def post(video_path, content, cover_path=None, tiktok=None):
+def _post(video_path, content, cover_path=None, tiktok=None):
     """Envoie la vidéo (+ miniature) avec un court message, puis, si fourni, la description TikTok
     seule dans un second message (appui long → Copier le texte sur téléphone)."""
     try:
@@ -50,13 +56,13 @@ def post(video_path, content, cover_path=None, tiktok=None):
     return mid
 
 
-def notify(content):
+def _notify(content):
     ch = os.environ.get("DISCORD_CHANNEL_ID")
     if ch and os.environ.get("DISCORD_BOT_TOKEN"):
         requests.post(f"{API}/channels/{ch}/messages", headers=_h(), json={"content": content[:1990]}, timeout=30)
 
 
-def notify_file(content, path, name="miniature.jpg"):
+def _notify_file(content, path, name="miniature.jpg"):
     """Message + une image jointe (ex. miniature à enregistrer pour TikTok)."""
     ch = os.environ.get("DISCORD_CHANNEL_ID")
     if not (ch and os.environ.get("DISCORD_BOT_TOKEN")):
@@ -66,3 +72,37 @@ def notify_file(content, path, name="miniature.jpg"):
                           data={"payload_json": json.dumps({"content": content[:1990]})},
                           files={"files[0]": (name, fh, "image/jpeg")}, timeout=60)
     r.raise_for_status()
+
+
+def _log(kind, content):
+    print(f"[Discord désactivé : {kind} non envoyé] {str(content)[:300]}")
+
+
+def post(video_path, content, cover_path=None, tiktok=None):
+    _log("aperçu", content)
+    return None
+
+
+def notify(content):
+    _log("message", content)
+
+
+def notify_file(content, path, name="miniature.jpg"):
+    _log("message + image", content)
+
+
+def tiktok(video_path, content, cover_path=None, caption=None, fallback_url=None):
+    """Le seul envoi Discord : vidéo (+ miniature) à poster sur TikTok, puis la description seule."""
+    try:
+        _post(video_path, content, cover_path)
+    except Exception as ex:  # vidéo trop lourde pour Discord : lien de téléchargement
+        print("Vidéo Discord impossible :", ex)
+        msg = content + (f"\n🎬 Vidéo (trop lourde pour Discord) : {fallback_url}" if fallback_url else "")
+        if cover_path and os.path.exists(cover_path):
+            _notify_file(msg, cover_path)
+        else:
+            _notify(msg)
+    if caption:
+        r = requests.post(f"{API}/channels/{os.environ['DISCORD_CHANNEL_ID']}/messages", headers=_h(),
+                          json={"content": caption[:2000]}, timeout=30)
+        r.raise_for_status()
