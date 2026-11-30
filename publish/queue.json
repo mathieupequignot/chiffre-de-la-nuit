@@ -25,31 +25,6 @@
   "reported": true
  },
  {
-  "key": "duel_duel_duncan_shaq",
-  "video": "duel_duel_duncan_shaq.mp4",
-  "cover": "duel_duel_duncan_shaq.jpg",
-  "instagram": "Duncan ou Shaq ? 8 stats, face à face 💪 Les deux monstres des années 2000… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\nAbonne-toi pour le prochain duel 🔔\n\n#NBA #TimDuncan #Shaq #ShaquilleONeal #Spurs #Lakers #basketball #NBAFrance #basket",
-  "yt_title": "Duncan vs Shaq : 8 stats, qui gagne ? 💪 #Shorts",
-  "yt_desc": "Duncan ou Shaq ? 8 stats, face à face 💪 Les deux monstres des années 2000… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #TimDuncan #Shaq #ShaquilleONeal #Spurs #Lakers #basketball #NBAFrance #basket",
-  "at": "2026-11-27T20:00:00+01:00",
-  "discord_mid": "1575163658298855544",
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Duncan ou Shaq ? 8 stats, face à face 💪 Les deux monstres des années 2000… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #TimDuncan #Shaq #ShaquilleONeal #Spurs #Lakers #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_duncan_shaq_discord.mp4",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7712935403648550935",
-   "instagram": "17958164676300132",
-   "facebook": "1466213271677755",
-   "youtube": "ZgbdIoUvyI4"
-  },
-  "reported": true
- },
- {
   "key": "top5_5_trucs_fous_durant",
   "video": "top5_5_trucs_fous_durant.mp4",
   "cover": "top5_5_trucs_fous_durant.jpg",
@@ -272,9 +247,22 @@
   "yt_desc": "Curry ou Durant ? 8 stats, face à face 🎯🔥 Deux ex-coéquipiers, six titres à eux deux… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #Curry #Durant #StephenCurry #KevinDurant #Warriors #Rockets #basketball #NBAFrance #basket",
   "at": "2026-11-30T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Curry ou Durant ? 8 stats, face à face 🎯🔥 Deux ex-coéquipiers, six titres à eux deux… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Curry #Durant #StephenCurry #KevinDurant #Warriors #Rockets #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_curry_durant_discord.mp4"
+  "discord_video": "duel_duel_curry_durant_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7714056778178529282",
+   "instagram": "18132568663873147",
+   "facebook": "2943261052719840",
+   "youtube": "bZV6CiwqlC4"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "duel_duel_wemby_jokic",
