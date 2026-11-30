@@ -335,6 +335,17 @@ def load(path):
 def run(episode, out_dir, queue_at=None):
     load(episode)
     os.makedirs(out_dir, exist_ok=True)
+    if J.get("style", os.environ.get("DUEL_STYLE", "arena")) == "arena":
+        # visuel « arène » (terrain 3D de « L'action »), validé par Mathieu le 30 nov. 2026 ; "style": "classic" = ancien rendu
+        from arena import duel as AD, engine as AE
+        final, _ = AE.render(AD.build(J), out_dir, J["file"], AD.overlay_for(J))
+        IMC = {s: player_img(J["players"][s], 1150) for s in SIDES}
+        cv = os.path.join(out_dir, J["file"] + ".jpg"); cover(IMC, cv)
+        with open(os.path.join(out_dir, J["file"] + ".txt"), "w", encoding="utf-8") as f:
+            f.write(J["caption"] + "\n\n" + " ".join(J["hashtags"]) + "\n")
+        if queue_at:
+            schedule(final, cv, queue_at)
+        return
     order = ["H"] + [f"r{i}" for i in range(len(J["rounds"]))] + ["E"]
     segs = [("H", J["hook"])] + [(f"r{i}", R["voice"]) for i, R in enumerate(J["rounds"])] + [("E", J["outro"])]
     IM = {s: player_img(J["players"][s], 560) for s in SIDES}

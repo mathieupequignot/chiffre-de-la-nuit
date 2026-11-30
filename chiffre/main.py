@@ -101,7 +101,13 @@ def run(day, fixture=None, post=True, outdir="out"):
             print("Pas de joueur exploitable.")
             return None
         D, segs, caption = built
-        part, _ = make_part(D, segs, outdir, "solo")
+        if os.environ.get("CHIFFRE_STYLE", "arena") == "arena":
+            # visuel « arène » (terrain 3D de « L'action »), validé par Mathieu le 30 nov. 2026 ; CHIFFRE_STYLE=classic = ancien rendu
+            from arena import chiffre as AC, engine as AE
+            ep, _ = AC.build(D, segs)
+            part, _ = AE.render(ep, outdir, "arena_solo", AC.overlay_for(D))
+        else:
+            part, _ = make_part(D, segs, outdir, "solo")
         os.replace(part, final)
     thumb = cover.from_D(D, os.path.join(outdir, f"miniature_{day.isoformat()}.jpg"))
     auto = post and os.environ.get("AUTO_PUBLISH") == "1"

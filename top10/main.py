@@ -576,6 +576,16 @@ def main():
     pid = EP.get("nba_id") or "wembavi01"
     SIL = silhouette({"id": pid}, 420, qmark=False)
     intro = silhouette({"id": pid}, 900, qmark=False)
+    J = EP.get("json")
+    if J and J.get("style", os.environ.get("TOP5_STYLE", "arena")) == "arena":
+        # visuel « arène » (terrain 3D de « L'action »), validé par Mathieu le 30 nov. 2026 ; "style": "classic" = ancien rendu
+        from arena import top5 as AT, engine as AE
+        ep, col = AT.build(J)
+        final, total = AE.render(ep, a.out, EP["file"], AT.overlay_for(J, col))
+        cover(SIL, os.path.join(a.out, EP["file"] + ".jpg"))
+        if a.queue_at:
+            schedule(final, os.path.join(a.out, EP["file"] + ".jpg"), a.queue_at)
+        return
     vw = os.path.join(a.out, "voix.wav")
     cues, total = tts.synth(SEGS, vw)
     T = TL(cues, total)
