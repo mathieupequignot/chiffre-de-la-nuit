@@ -53,7 +53,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Kyrie Irving — kyrie.png (épisode du mer. 2 déc. 2026)
 - [ ] Joel Embiid — embiid.png (ajouté le 14/11 : photo arrivée le 12/11)
 - [ ] Jayson Tatum — tatum.png (ajouté le 14/11)
-- [ ] Rudy Gobert — gobert.png (ajouté le 14/11, Français)
+- [x] Rudy Gobert — gobert.png (ajouté le 14/11, Français ; épisode du ven. 4 déc. 2026)
 - [ ] Ja Morant — morant.png (ajouté le 14/11)
 - [ ] Devin Booker — booker.png (ajouté le 14/11)
 - [ ] Jaylen Brown — brown.png (ajouté le 14/11)
@@ -117,6 +117,38 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 13 — Gobert (« 5 trucs fous sur Gobert ») — programmé le ven. 4 déc. 2026, 12:30
+- Choix du joueur : Embiid et Tatum (1ers non cochés) sont mis de côté car l'épisode Kyrie (mer. 2/12) fait voter
+  « Embiid ou Tatum ? » et le vote n'est pas encore ouvert → on prend le suivant, **Gobert** (Français). **Le gagnant du
+  vote passe au prochain créneau libre** (préparé mer. 2/12 ou jeu. 3/12, après lecture des commentaires Kyrie).
+  Équipe vérifiée : Timberwolves (ESPN, journal de match 2026-27 : dernier match le 27/11 contre Memphis, statut actif).
+  Couleur Wolves via `color` [12,35,64] dans le JSON (TEAM non modifiée).
+- Faits : 27e choix de Denver en 2013, revendu à Utah contre le 46e choix (Erick Green) + de l'argent (NBA.com Jazz, SI,
+  Deseret) ; 2022 : Minnesota donne 5 joueurs (dont Walker Kessler) + 4 premiers tours (ESPN, CBS News, NBC Sports) ;
+  4e trophée de meilleur défenseur le 7/05/2024, record égalé avec Mutombo et Ben Wallace, Wemby 2e (Star Tribune, CBS,
+  NBC/AP) ; geste de l'argent aux arbitres : 100 000 $ (10/03/2024) puis 75 000 $ (14/05/2024, match 4 contre Denver,
+  une semaine après le trophée) (NBA.com officiel, CBS, NBC Bay Area, theScore) ; n°1 : son père Rudy Bourgarel (Marist
+  College 1985-88) apparaît dans « Un prince à New York » (1988), scène Marist–St. John's au Madison Square Garden
+  (Andscape, Deseret). Écartés : envergure « record » au combine 2013 (sources contradictoires : 7'8,5'' ou 7'9'',
+  record / 4e / 2e), Covid de mars 2020 (sujet sensible, pas drôle).
+- Amélioration testée (1) : **question de fin = débat français « X ou Y ? »** (« Gobert ou Tony Parker : le meilleur
+  Français de l'histoire ? », écran via `end`, voix, légende). Pourquoi : stats du 30/11 → les duels « X ou Y ? »
+  ont des commentaires (Duncan-Shaq 23 / 3, Giannis-Jokić 17 / 2, Curry-Kobe 28 / 2) alors que les « 5 trucs » à
+  question oui/non restent à 0 (Edwards 37 / 0, Jokić 19 / 0, Durant 13 / 0 en 2 h) ; un débat franco-français touche
+  directement notre public. Accroche « affirmation choc » avec chiffre (« Quatre fois meilleur défenseur… et son père a
+  joué dans un film d'Eddie Murphy ! ») et hashtags mixtes conservés.
+- Tendances relevées (Virlo, MAJ 19/11/2026) : listicles sport : avertissement 25,8 % (petit échantillon), question
+  23,8 %, affirmation forte 21,6 % ; vidéos sans visage : choc 31,3 %, médiane des vidéos qui percent 24 s ; voix off sans
+  visage 25,2 % > face caméra 19,9 % ; texte à l'écran dès la 1re image dans 85 % des vidéos sport → gabarit conforme.
+  Opus : les nombres précis battent les nombres ronds. Aucune source ne mesure les appels au commentaire → on mesure nous-mêmes.
+- Stats Instagram (30 nov. 13:20, 446 abonnés) : Edwards **37 / 0** (3 j), Jokić **19 / 0** (2 j), Durant 13 / 0 en
+  ~2 h ; chiffre Wemby 43 / 0 ; action Ray Allen 62 / 2 ; duels Duncan-Shaq 23 / 3, Giannis-Jokić 17 / 2 ; drills 10–31.
+  → likes des « 5 trucs » en baisse depuis Edwards (Jokić, Durant), commentaires toujours nuls.
+- Rendu (visuel arène) : **36,5 s** (142 mots de voix), aucun débordement, pion visible, cartes lisibles, emoji 🎬 bien
+  rendu, avatar centré. Miniature : « SON PÈRE DANS UN FILM ?! » puis « SON PÈRE AU CINÉMA ?! » touchaient l'emoji 🤯
+  → **« PAPA AU CINÉMA ?! »** (bandeau ≤ 18 caractères avec « ?! »).
+- Pas d'alerte photos : 8 joueurs non traités avec photo (Embiid, Tatum, Morant, Booker, Brown, Trae, Brunson, Mitchell).
+
 ### Épisode 12 — Kyrie (« 5 trucs fous sur Kyrie ») — programmé le mer. 2 déc. 2026, 12:30
 - Équipe vérifiée : Mavericks (NBA.com Mavs : 25 pts contre les Clippers le 21/11/2026, 16 pts / 8 pd à Utah le 22/11 ;
   retour après 586 jours de rupture du LCA le 11/10/2026 : Bleacher Report, ClutchPoints) → 1er non coché du programme
