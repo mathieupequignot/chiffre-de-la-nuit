@@ -220,5 +220,25 @@
   "vues": {
    "youtube": 409
   }
+ },
+ "chiffre_2026-11-29": {
+  "date": "2026-11-29",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Le meilleur joueur de la nuit, c'est lui",
+  "accroche": "Le meilleur joueur de la nuit, c'est lui. 🤯",
+  "vues": {
+   "youtube": 4
+  }
+ },
+ "drill_fingertip-dribble": {
+  "date": "2026-11-29",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Tes dribbles sont trop mous ? Le drill Fingertip Dribble 🏀",
+  "accroche": "Tes dribbles sont trop mous ? 🏀 Fingertip dribble assis : le plus vite possible à 10-15 cm du sol, ce sont les doigts qui travaillent. 👇",
+  "vues": {
+   "youtube": 447
+  }
  }
 }
