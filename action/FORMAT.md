@@ -73,7 +73,7 @@ x = ±22 (jusqu'à y = 14), arc de rayon 23,75 ; raquette x ∈ [−8, 8], y ∈
 ## Programme des actions (une coche = épisode fait)
 Critère : action ultra-connue, avec un vrai suspense et un geste lisible en reconstitution. Priorité au public FR.
 - [x] Ray Allen, tir dans le coin, finale 2013 match 6 (Heat–Spurs) — ven. 27 nov. 2026
-- [ ] Michael Jordan, « The Last Shot », finale 1998 match 6 (interception sur Malone puis tir sur Russell)
+- [x] Michael Jordan, « The Last Shot », finale 1998 match 6 (interception sur Malone puis tir sur Russell) — mer. 2 déc. 2026
 - [ ] LeBron James, le contre sur Iguodala, finale 2016 match 7
 - [ ] Kyrie Irving, le 3 points sur Curry, finale 2016 match 7
 - [ ] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers)
@@ -91,6 +91,29 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 2 — Michael Jordan 1998 (« The Last Shot ») — programmé le mer. 2 déc. 2026, 20:00
+- Faits (NBA.com, ESPN, UPI 1998, Deseret News 1998, CBS Sports) : 14 juin 1998, match 6 à Salt Lake City, Chicago
+  mène 3-2 ; 3 pts de Stockton à 41,9 s → 86-83 Utah (UPI + Deseret) ; layup de Jordan → 86-85 (UPI + Deseret) ;
+  Jordan arrache le ballon à Karl Malone au poste (NBA.com, UPI, ESPN, Deseret) ; remontée, feinte/crochet, Russell
+  qui glisse (NBA.com « crossover », UPI « fake to the right », Deseret « Russell skidding past ») ; tir à 5,2 s →
+  87-86 (4 sources) ; Stockton rate au buzzer (UPI + Deseret) ; 45 points (ESPN, UPI, Deseret) ; 6e titre, 3e de
+  suite (NBA.com + UPI) ; dernier tir de Jordan avec les Bulls (NBA.com + ESPN) ; la poussée sur Russell fait débat
+  (NBA.com « slight shove », CBS « may or may not »).
+  Écartés : chrono de l'interception (18,9 / 19 / 20 s selon les sources) ; chrono du layup (37,1 s, une seule
+  source) ; distance du tir (17, 19 ou 20 pieds) ; « les 8 derniers points des Bulls » (une seule source) ;
+  « pas de temps mort » (non vérifié) ; Jordan « vient à deux » sur Malone (une seule source → « il surgit ») ;
+  dos de Pippen ; anecdote Kerr 1997 (résumé seulement).
+- Mise en scène : un seul panier modélisé → interception jouée au même panier puis coupe (`cut`) et Jordan qui
+  remonte depuis le milieu de terrain ; repositionnement de tous les pions par `moves` avec `from` = `to` et
+  p [0, 0.001]. Jazz en blanc et violet (maillot domicile), Bulls en rouge. Question de débat sur la poussée.
+- Amélioration testée : sous-titres — la ponctuation isolée (« ballon ! », « Russell : ») est collée au mot
+  précédent (action/main.py) ; avant, un sous-titre « : » apparaissait seul et la fin de scène paraissait décalée.
+- Durée : 40,8 s (150 mots).
+- Résultats des épisodes précédents (Instagram, relevé du 30 nov.) : Ray Allen 2013 = **62 likes, 2 commentaires**,
+  meilleur post de la semaine (devant Tatum chiffre 55, Wemby chiffre 41/38, SGA « 5 trucs » 40, Edwards 37,
+  duels 13–28 likes). Le format confirme son statut de contenu principal. Vues/portée indisponibles (permission
+  insights refusée par l'API).
+
 ### Épisode 1 — Ray Allen 2013 — publié le ven. 27 nov. 2026, 18:00
 - Faits (NBA.com, Andscape, SI, theScore, Yahoo Sports) : Spurs +5 à 28,2 s ; cordes jaunes sorties, milliers de fans
   partis ; 3 pts de LeBron (−2) ; Leonard 1 lancer franc sur 2 (+3) ; LeBron rate, rebond offensif de Bosh ; Allen
@@ -101,4 +124,4 @@ Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus
 - Version 1 (45 s) → version 2 (43 s) après retour de Mathieu : pions avec bras/jambes, traînée du ballon, cercle qui
   tremble, replay en 4 étapes, nappe sonore (tic-tac + basse jusqu'au tir, silence au ralenti, accord final),
   miniature. Scènes calées sur les mots prononcés (horodatage ElevenLabs).
-- Résultats : à relever (stats Instagram) au prochain épisode.
+- Résultats (30 nov.) : 62 likes, 2 commentaires sur Instagram — meilleur post de la semaine.
