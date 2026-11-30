@@ -32,8 +32,9 @@ def col(v, default=WHITE):
 
 
 def load(path):
+    """Chemin d'un épisode JSON, ou dict déjà construit (formats « arène » : arena/)."""
     global EP, SC, ORDER, TEAM
-    EP = json.load(open(path, encoding="utf-8"))
+    EP = path if isinstance(path, dict) else json.load(open(path, encoding="utf-8"))
     ORDER = [s["cue"] for s in EP["scenes"]]
     SC = {s["cue"]: s for s in EP["scenes"]}
     TEAM = {k: dict(code=v["code"], color=tuple(v["color"]), num=tuple(v.get("num", (255, 255, 255))),
@@ -173,7 +174,7 @@ def _floor_tex():
     d.rectangle([*P(-25, 0), *P(25, 62)], outline=L, width=lw)
     d.line([P(-25, 47), P(25, 47)], fill=L, width=lw)
     d.ellipse([*P(-6, 41), *P(6, 53)], outline=L, width=lw)
-    t = text_img(EP.get("floor_text", "L'ACTION QUI A TOUT CHANGÉ"), "Black", 64, (255, 255, 255)).rotate(90, expand=True)
+    t = text_img(EP.get("floor_text", EP.get("brand", "L'ACTION QUI A TOUT CHANGÉ")), "Black", 64, (255, 255, 255)).rotate(90, expand=True)
     im.alpha_composite(t, (int(P(-29.5, 0)[0]), int(P(0, 12)[1])))
     im.alpha_composite(t.rotate(180), (int(P(26.6, 0)[0]), int(P(0, 12)[1])))
     return im
@@ -198,7 +199,7 @@ def _crowd_tex(wft, hft, s, seed, frac=1.0):
     d = ImageDraw.Draw(im)
     d.rectangle([0, h - band, w, h], fill=(10, 10, 14, 255))
     d.rectangle([0, h - band, w, h - band + s * 0.3], fill=TEAM["A"]["color"] + (255,))
-    msg = text_img(f"{EP.get('floor_text', '')}  ·  L'ACTION QUI A TOUT CHANGÉ  ·  ", "Black", int(s * 1.5), (255, 255, 255))
+    msg = text_img(f"{EP.get('floor_text', '')}  ·  {EP.get('brand', 'L' + chr(39) + 'ACTION QUI A TOUT CHANGÉ')}  ·  ", "Black", int(s * 1.5), (255, 255, 255))
     x = 0
     while x < w:
         im.alpha_composite(msg, (x, int(h - band / 2 - msg.height / 2 + s * 0.15))); x += msg.width
@@ -433,6 +434,7 @@ def camera(T, t):
 
 # ---------------------------------------------------------------- image
 FLOOR = CROWD = GRAD = None
+OVERLAY = None   # formats « arène » (arena/) : fonction(c, cue, t_scène, p_scène, t) dessinée avant les sous-titres
 
 
 def build():
@@ -529,9 +531,10 @@ def frame(t, T, groups, bare=False):
         d.rectangle([0, 0, W, 130 * e], fill=(0, 0, 0, 255)); d.rectangle([0, H - 130 * e, W, H], fill=(0, 0, 0, 255))
     if bare: return c
     c.alpha_composite(GRAD)
-    title(c, k, tl)
+    if S_.get("small") or S_.get("big"): title(c, k, tl)
     scoreboard(c, k)
     if S_.get("chip"): chip(c, S_["chip"])
+    if OVERLAY: OVERLAY(c, k, tl, p, t)
     captions(c, t, groups)
     return c.convert("RGB")
 

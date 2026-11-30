@@ -1,0 +1,50 @@
+name: Prototypes « arène » (sans publication)
+
+on:
+  workflow_dispatch:
+    inputs:
+      top5:
+        description: "Épisode « 5 trucs » (ex. top10/episodes/kyrie_1.json)"
+        required: false
+      duel:
+        description: "Duel (ex. duel/episodes/curry_durant.json)"
+        required: false
+      date:
+        description: "Nuit du chiffre (AAAA-MM-JJ)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  proto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer ffmpeg et les emojis
+        timeout-minutes: 8
+        run: |
+          for i in 1 2 3; do
+            sudo dpkg --configure -a || true
+            timeout 150 sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-color-emoji && exit 0
+            timeout 150 sudo apt-get update -o Acquire::Retries=3 && timeout 150 sudo apt-get install -y --no-install-recommends ffmpeg fonts-noto-color-emoji && exit 0
+            sleep 10
+          done
+          exit 1
+      - run: pip install -r requirements.txt
+      - env:
+          API_NBA_KEY: ${{ secrets.API_NBA_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          ELEVENLABS_VOICE_ID: qR7W98P3YFvanKmMWcIb
+        run: |
+          python -m arena.proto --out docs/proto ${{ inputs.top5 && format('--top5 "{0}"', inputs.top5) || '' }} ${{ inputs.duel && format('--duel "{0}"', inputs.duel) || '' }} ${{ inputs.date && format('--date "{0}"', inputs.date) || '' }}
+      - run: |
+          git config user.name "proto-bot"
+          git config user.email "proto-bot@users.noreply.github.com"
+          git add docs/proto/arena_* && git commit -m "Prototypes arène" && git pull --rebase -q && git push
