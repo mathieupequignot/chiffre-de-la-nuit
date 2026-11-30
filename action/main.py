@@ -670,7 +670,12 @@ def main():
         for k, s, e in cues:
             txt = re.sub(r"\[[^\]]*\]", "", dict(segs)[k]).split()
             for i, w_ in enumerate(txt): words.append((w_, s + (e - s) * i / len(txt), s + (e - s) * (i + 1) / len(txt)))
-    groups = chunks(words)
+    # ponctuation isolée (« ballon ! », « Russell : ») collée au mot précédent : pas de sous-titre « : » tout seul
+    merged = []
+    for w_ in words:
+        if merged and re.fullmatch(r"[!?:;…»]+", w_[0]): merged[-1] = (merged[-1][0] + " " + w_[0], merged[-1][1], w_[2])
+        else: merged.append(w_)
+    groups = chunks(merged)
     if a.frames:
         for spec in a.frames.split(","):
             if spec.startswith("k:"):
