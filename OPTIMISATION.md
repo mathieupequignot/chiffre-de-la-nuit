@@ -9,7 +9,8 @@ Maximiser, dans cet ordre : **vues** (TikTok, YouTube, Instagram, Facebook), **a
 puis ventes de la boutique (programmes Playground Lab liés aux exercices).
 
 ## Compte rendu
-Un seul message Discord par passage, via le workflow « Message Discord » (`discord-msg.yml`, entrée `message`).
+Depuis le 30 nov. 2026 : RIEN sur Discord (Discord = uniquement ce que Mathieu doit poster sur TikTok). Le compte rendu
+reste dans ce journal et dans le résumé de la session ; notification téléphone seulement en cas de problème.
 
 ## Données disponibles
 - `publish/perf_history.json` : vues de chaque vidéo à ~J+1, réseau par réseau (rempli chaque soir par le rapport de 21h),
@@ -44,10 +45,17 @@ Un seul message Discord par passage, via le workflow « Message Discord » (`dis
 - Toucher aux secrets, aux comptes, aux jetons, aux réglages des réseaux, à la boutique (prix, produits).
 - Casser une chaîne de publication : en cas de doute, ne rien changer et le signaler.
 - Supprimer l'historique, le carnet des séries ou ce journal.
-- Changer les messages Discord de publication décidés par Mathieu le 23 nov. (TikTok à l'heure de la vidéo :
-  vidéo + miniature, puis la description seule ; 1 récapitulatif pour les autres réseaux).
+- Envoyer autre chose sur Discord que le message TikTok à l'heure de la vidéo (vidéo + miniature, puis la description
+  seule) : décision de Mathieu du 30 nov. 2026 (chiffre/discord_post.py : seule `tiktok()` envoie).
 
 ## Décisions de Mathieu à respecter
+- 30 nov. 2026 : **nouveau visuel « arène »** pour les 5 trucs fous, les duels et le chiffre de la nuit (terrain 3D de
+  « L'action », caméra qui suit le joueur, cartes vitrées ; arena/README.md). Ancien rendu disponible (« classic ») mais
+  ne revenir en arrière que si les chiffres le justifient nettement (bilan à partir du 7 déc., par format et par réseau).
+  Il veut le **maximum de vues sur chaque réseau, quitte à adapter par réseau** (titres, légendes, accroche, durée).
+  Les accroches mystère sans nom (« c'est lui ») ne font pas de vues sur YouTube : toujours nommer le joueur tôt.
+  Exercices (drills) laissés dans leur visuel actuel (meilleur format YouTube).
+- 30 nov. 2026 : Discord = uniquement ce qu'il doit poster sur TikTok ; problèmes → notification téléphone.
 - 23 nov. 2026 : quiz « qui est ce joueur » arrêté (le moins performant).
 - 23 nov. 2026 : plus de « double dose » dans le chiffre de la nuit (accroche moins prenante). Réactivable (CHIFFRE_COMBO=1)
   seulement si une nouvelle accroche est testée et que les chiffres le justifient.

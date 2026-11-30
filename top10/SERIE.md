@@ -24,6 +24,12 @@ les règles à ne jamais enfreindre et ce qu'on a appris épisode après épisod
   échec, blocage d'une tâche) → notification Claude sur son téléphone (PushNotification), jamais Discord.
   Conséquence : plus d'annulation par ❌ (pas de message d'aperçu).
 
+## Visuel « arène » (décidé par Mathieu le 30 nov. 2026)
+Depuis le 30 nov., la vidéo est rendue sur le terrain 3D de « L'action » (arena/ : pions aux couleurs des équipes,
+caméra qui suit le joueur, titres en deux lignes, cartes vitrées avec les visuels du JSON). Le JSON ne change pas ;
+`"style": "classic"` remet l'ancien rendu. La miniature ne change pas. À l'aperçu, vérifier aussi : pion visible
+au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
+
 ## Miniature (v2, 10/11)
 Fond aux couleurs de l'équipe (table TEAM dans top10/main.py, ou champ JSON `color`), rayons, joueur détouré avec contour blanc
 + ombre, badge rond « 5 », nom géant jaune incliné, bandeau rouge (champ JSON optionnel `cover_tag`, défaut « LE N°1 VA TE CHOQUER »).

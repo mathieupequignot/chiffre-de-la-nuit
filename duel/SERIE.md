@@ -19,6 +19,12 @@ Lu et mis à jour à chaque épisode. Format validé par Mathieu le 14 nov. 2026
   (Instagram + YouTube + Facebook auto ; brouillon TikTok à la même heure avec vidéo + miniature + description sur Discord ;
   aperçu Discord ❌ = annulation). Clé de file : `duel_<file>`.
 
+## Visuel « arène » (décidé par Mathieu le 30 nov. 2026)
+Depuis le 30 nov., la vidéo est rendue sur le terrain 3D de « L'action » (arena/ : pions aux couleurs des équipes,
+caméra qui suit le joueur, titres en deux lignes, cartes vitrées avec les visuels du JSON). Le JSON ne change pas ;
+`"style": "classic"` remet l'ancien rendu. La miniature ne change pas. À l'aperçu, vérifier aussi : pion visible
+au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
+
 ## Règles absolues
 1. Chaque valeur vient de **2 sources fiables** (Basketball-Reference + NBA.com / StatMuse / AP / ESPN). Sources dans le JSON.
 2. Stats comparables : saison régulière (ou préciser « PLAYOFFS »), carrière entière. Pour un joueur en activité,
