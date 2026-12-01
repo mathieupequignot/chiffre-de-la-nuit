@@ -240,5 +240,45 @@
   "vues": {
    "youtube": 447
   }
+ },
+ "chiffre_2026-11-30": {
+  "date": "2026-11-30",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Victor Wembanyama : 40 pts, 10 reb, 3 pd cette nuit",
+  "accroche": "Tu as vu ce que Wemby a fait cette nuit ? 🤯",
+  "vues": {
+   "youtube": 989
+  }
+ },
+ "top5_5_trucs_fous_durant": {
+  "date": "2026-11-30",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 trucs fous sur Kevin Durant",
+  "accroche": "5 trucs fous sur Kevin Durant 🤯 Le n°1 va te faire rire 🤦😂",
+  "vues": {
+   "youtube": 253
+  }
+ },
+ "drill_behind-the-back": {
+  "date": "2026-11-30",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Tu n'oses pas le behind the back ? Le drill Behind The Back ",
+  "accroche": "Tu n'oses pas le behind the back ? 🏀 La main enroule le ballon vers la hanche opposée, rebond juste derrière les talons. 👇",
+  "vues": {
+   "youtube": 175
+  }
+ },
+ "duel_duel_curry_durant": {
+  "date": "2026-11-30",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "Curry vs Durant : 8 stats, qui gagne ? 🎯🔥",
+  "accroche": "Curry ou Durant ? 8 stats, face à face 🎯🔥 Deux ex-coéquipiers, six titres à eux deux… et le score final va faire débat 😳",
+  "vues": {
+   "youtube": 632
+  }
  }
 }
