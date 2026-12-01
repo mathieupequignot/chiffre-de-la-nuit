@@ -624,25 +624,10 @@ def cover(T, groups, out):
 
 
 def schedule(video, cover_path, at):
-    """File de publication (Instagram, YouTube, Facebook + brouillon TikTok) + aperçu Discord (❌ = annulation)."""
+    """File de publication (Instagram, YouTube, Facebook + brouillon TikTok). Rien sur Discord à la programmation
+    (décision de Mathieu du 30 nov. 2026 : Discord = uniquement le message « à poster sur TikTok », envoyé par publish/run.py)."""
     from publish import queue
-    from chiffre import discord_post
-    names = ", ".join(EP.get("source_names", [])) or "—"
-    msg = (f"**🎬 « L'action qui a tout changé » : {EP['yt_title']}** — publication automatique le {at} "
-           f"(TikTok en brouillon + Instagram, YouTube, Facebook).\nMets ❌ sur ce message pour l'annuler. Sources : {names}")
     mid = None
-    if os.environ.get("DISCORD_BOT_TOKEN"):
-        light = os.path.splitext(video)[0] + "_apercu.mp4"
-        try:
-            subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", video, "-vf", "scale=720:-2", "-c:v", "libx264", "-preset", "veryfast",
-                            "-b:v", "1400k", "-maxrate", "1600k", "-bufsize", "3200k", "-c:a", "aac", "-b:a", "96k", light], check=True)
-            mid = discord_post.post(light, msg[:1900], cover_path)
-        except Exception as ex:
-            print("Aperçu Discord impossible :", ex)
-            try: discord_post.notify(msg[:1800])
-            except Exception: pass
-        finally:
-            if os.path.exists(light): os.remove(light)
     tags = " ".join(EP["hashtags"]); cap = EP["caption"]
     queue.add(EP["file"], video, cover_path, f"{cap}\n\nAbonne-toi pour la prochaine action 🔔\n\n{tags}", f"{EP['yt_title']} #Shorts",
               f"{cap}\n\n#Shorts {tags}", at, mid, f"{cap}\n\n{tags}")
