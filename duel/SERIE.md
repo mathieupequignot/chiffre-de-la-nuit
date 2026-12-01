@@ -66,15 +66,33 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Giannis Antetokounmpo vs Nikola Jokić — programmé sam. 28 nov. 2026, 20:00 (passé devant : 2 photos, pas de Shaq 2 soirs de suite)
 - [x] Stephen Curry vs Kevin Durant — programmé lun. 30 nov. 2026, 20:00 (passé devant : 2 photos, Durant vient de passer 33 000 pts)
 - [x] Victor Wembanyama vs Nikola Jokić — programmé mar. 1er déc. 2026, 20:00 (passé devant : 2 photos ; Curry déjà dans le duel du lun. 30)
+- [x] Kobe Bryant vs Shaquille O'Neal — programmé jeu. 3 déc. 2026, 20:00 (passé devant : Wemby et Jokić déjà dans le duel du mar. 1er, Curry le lun. 30 ; aucun duel restant n'a 2 photos)
 - [ ] Victor Wembanyama vs Shaquille O'Neal (au même nombre de saisons : préciser « APRÈS 3 SAISONS »)
 - [ ] Allen Iverson vs Stephen Curry
 - [ ] Nikola Jokić vs Shaquille O'Neal
-- [ ] Kobe Bryant vs Shaquille O'Neal
 - [ ] Bill Russell vs Wilt Chamberlain
 - [ ] Steve Nash vs Jason Kidd
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 11 — Kobe vs Shaq — programmé le jeu. 3 déc. 2026, 20:00
+- Préparé automatiquement le mar. 1er déc. Passé devant Wemby-Shaq (1er non coché : Wemby dans le duel du mar. 1er), Iverson-Curry
+  (Curry le lun. 30) et Jokić-Shaq (Jokić le mar. 1er). Aucun duel restant n'a de photo pour les deux joueurs (ni kobe.png ni shaq.png,
+  pas de nouvelle photo dans top10/assets/) → 2 silhouettes (nba_id 977 et 406), rendu OK.
+- Kobe = a (violet Lakers 100,45,155), Shaq = b (rouge Heat 200,16,46 : titre 2006 ; les deux en violet Lakers seraient indistinguables).
+  Bon contraste violet/rouge, comme Kobe-LeBron.
+- Accroche « tu » : « Kobe a marqué plus de cinq mille points de plus que Shaq… et pourtant, tu vas voir, le score final va te surprendre ! »,
+  hook_tag « +5 000 POINTS… ET POURTANT ? ». cover_tag « DUO MYTHIQUE ».
+- Manches : points carrière 33 643 vs 28 596 (K), rebonds 7 047 vs 13 099 (S), titres 5 vs 4 (K, note « 3 TITRES ENSEMBLE AUX LAKERS »),
+  MVP des Finales 2 vs 3 (S), record en un match 81 vs 61 (K), contres 640 vs 2 732 (S), All-Star 18 vs 15 (K),
+  adresse au tir 44,7 % vs 58,2 % (S, `count: false`) → 4-4. Écartés : MVP (1-1), meilleur marqueur (2-2), 3 pts et lancers francs
+  (écart écrasant, lancers francs = sujet de moquerie pour Shaq → règle « rien de blessant »), All-Defensive (12 vs 3).
+- Sources : Land of Basketball + Statscrew + StatMuse « kobe-and-shaq » (Kobe : points, rebonds, contres, %), StatMuse + RealGM (Shaq :
+  totaux, %, 3 MVP des Finales 2000-2002, 4 titres, 15 All-Star), duels 2, 4 et 5 pour 81 / 61 points et le palmarès de Kobe.
+- Appris : vidéo de 33,9 s. Deux retraités déjà passés dans des duels = vérification rapide (chiffres figés, sources connues).
+  La page StatMuse « kobe-and-shaq » compare les deux carrières sur une seule page : pratique pour tout duel « X and Y ».
+  WebFetch : Wikipedia (liste des récompenses de Shaq) introuvable ; Land of Basketball, Statscrew, StatMuse, RealGM lisibles.
+- Résultats : à relever.
 ### Duel 10 — Wemby vs Jokić — programmé le mar. 1er déc. 2026, 20:00
 - Préparé automatiquement le dim. 29 nov. Passé devant Wemby-Shaq (1er non coché, Shaq sans photo → silhouettes) et Iverson-Curry
   (Curry déjà dans le duel du lun. 30) : wemby.png ET jokic.png existent. Jokić revient 3 jours après Giannis-Jokić (sam. 28) : acceptable.
