@@ -45,8 +45,9 @@ Exception : épisode 1 (Ray Allen) publié le ven. 27 nov. 2026 à 18:00 (exerci
    --frames "k:CUE:0.5,…"` → images + `cover.jpg` ; vérifier cadrages, pions visibles, ballon, titres.
 3. Aperçu avec voix : workflow « Prototype « L'action qui a tout changé » » (action.yml) avec `episode=…` (sans
    queue_at) → docs/proto/<file>.mp4 + .jpg ; vérifier une quinzaine d'images ; puis `git rm -r docs/proto`.
-4. Programmation : relancer action.yml avec `episode=…` et `queue_at=AAAA-MM-JJ HH:MM` (12:30 ou 20:00 selon le jour) → aperçu Discord (❌ = annuler)
-   et mise en file (Instagram + YouTube + Facebook auto, brouillon TikTok sur Discord). Vérifier publish/queue.json.
+4. Programmation : relancer action.yml avec `episode=…` et `queue_at=AAAA-MM-JJ HH:MM` (12:30 ou 20:00 selon le jour) → mise en file
+   SANS rien envoyer sur Discord (décision du 30 nov. 2026) ; à l'heure prévue, publish/run.py envoie le message « à poster
+   sur TikTok » et publie Instagram + YouTube + Facebook. Vérifier publish/queue.json.
 
 ## Schéma JSON
 Repère du terrain (en pieds) : panier en (0, 5.25), cercle à 3,05 m (z = 10) ; ligne de fond y = 0 ; x de −25
@@ -74,7 +75,7 @@ x = ±22 (jusqu'à y = 14), arc de rayon 23,75 ; raquette x ∈ [−8, 8], y ∈
 Critère : action ultra-connue, avec un vrai suspense et un geste lisible en reconstitution. Priorité au public FR.
 - [x] Ray Allen, tir dans le coin, finale 2013 match 6 (Heat–Spurs) — ven. 27 nov. 2026
 - [x] Michael Jordan, « The Last Shot », finale 1998 match 6 (interception sur Malone puis tir sur Russell) — mer. 2 déc. 2026
-- [ ] LeBron James, le contre sur Iguodala, finale 2016 match 7
+- [x] LeBron James, le contre sur Iguodala, finale 2016 match 7 — jeu. 3 déc. 2026
 - [ ] Kyrie Irving, le 3 points sur Curry, finale 2016 match 7
 - [ ] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers)
 - [ ] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5
@@ -91,6 +92,32 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 3 — LeBron James 2016 (« The Block ») — programmé le jeu. 3 déc. 2026, 12:30
+- Faits : 19 juin 2016, match 7 à Oakland, série à 3-3 (NBA.com ×2) après un retard de 1-3 (NBA.com + Wikipedia) ;
+  Warriors à 73 victoires en saison (Wikipedia + The Ringer) ; 89-89 (NBA.com, ESPN, SI, Wikipedia), plus aucun point
+  depuis plusieurs minutes (ESPN « several minutes », NBA.com « since the 4:39 mark ») ; Irving rate, rebond
+  d'Iguodala (NBA.com, ESPN, Wikipedia, SI) ; passe à Curry puis retour immédiat (ESPN, Wikipedia, The Ringer, SI) ;
+  J.R. Smith gêne Iguodala (NBA.com, ESPN, Wikipedia) ; LeBron revient en défense et plaque le ballon contre la planche
+  (NBA.com, ESPN, SI, Wikipedia) ; « plus de 30 km/h » = « just over 20 mph » d'ESPN Sport Science (ESPN + NBA.com
+  « 20.1 mph », attribué à ESPN dans la voix) ; les Warriors ne marquent plus (Wikipedia + NBA.com + score final) ;
+  3 pts de Kyrie sur Curry à 53 s (ESPN, NBA.com, Wikipedia) ; 93-89 (SI, Wikipedia, The Ringer) ; 1er grand titre de
+  Cleveland depuis 1964 / 52 ans (Wikipedia, WKYC, SI, ESPN). Maillots : Cavs en noir à manches (SI + theScore),
+  Warriors en blanc.
+  Écartés : chrono du contre (1:50 pour ESPN/Wikipedia/Ringer, 1:51 pour WKYC → « moins de deux minutes », pas de
+  `clock`) ; « première équipe à remonter 1-3 en finale » (une seule source, WKYC) ; type de tir d'Irving (floater ou
+  jumper selon les sources) ; layup ou dunk prévu d'Iguodala ; 35 pouces de détente ; stats de LeBron (10 ou 11 rebonds
+  selon les sources) ; MVP « à l'unanimité » (non trouvé) ; lancer franc final (pas raconté pour rester sous 150 mots).
+- Mise en scène : départ de la contre-attaque au milieu de terrain (le raté de Kyrie part vers l'autre panier, hors
+  champ), contre filmé de profil depuis la droite pour que LeBron, Iguodala et Smith ne se cachent pas, ballon
+  « plaqué » (`at`) sur la planche. Raquette noire (couleur de l'équipe A = Cleveland) : lisible, gardée.
+- Amélioration testée : moteur — `schedule()` n'envoie plus d'aperçu Discord à la programmation (décision de Mathieu du
+  30 nov. : sur Discord, uniquement le message « à poster sur TikTok » envoyé par publish/run.py). FORMAT.md mis à jour.
+- Durée : 45,9 s (142 mots).
+- Résultats (Instagram, relevé du 1er déc.) : Ray Allen 2013 = **63 likes, 2 commentaires**, toujours le meilleur post
+  des 15 derniers jours hors « Jordan ou LeBron » (61 likes, 38 commentaires). En comparaison sur la même période :
+  chiffre de la nuit 2–55 (Wemby 38–47), « 5 trucs fous » 19–40, duels 4–28, drills 10–31. Jordan 1998 pas encore
+  publié (mer. 2 déc.). Vues/portée toujours indisponibles (permission insights refusée).
+
 ### Épisode 2 — Michael Jordan 1998 (« The Last Shot ») — programmé le mer. 2 déc. 2026, 20:00
 - Faits (NBA.com, ESPN, UPI 1998, Deseret News 1998, CBS Sports) : 14 juin 1998, match 6 à Salt Lake City, Chicago
   mène 3-2 ; 3 pts de Stockton à 41,9 s → 86-83 Utah (UPI + Deseret) ; layup de Jordan → 86-85 (UPI + Deseret) ;
