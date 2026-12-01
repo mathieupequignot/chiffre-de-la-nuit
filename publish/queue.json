@@ -175,19 +175,22 @@
   "status": {
    "tiktok": "ok",
    "instagram": "ok",
-   "youtube": "ok"
+   "youtube": "ok",
+   "facebook": "ok"
   },
   "tiktok_caption": "Wemby ou Jokić ? 8 stats, face à face 👽🃏 Le génie de Denver contre l'extraterrestre des Spurs… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Wembanyama #Jokic #Spurs #Nuggets #VictorWembanyama #basketball #NBAFrance #basket",
   "discord_video": "duel_duel_wemby_jokic_discord.mp4",
   "ids": {
    "tiktok": "v_inbox_file~v2.7714469479761152022",
    "instagram": "18121364879083554",
-   "youtube": "U3yJPggKw3k"
+   "youtube": "U3yJPggKw3k",
+   "facebook": "1179300231118783"
   },
   "tiktok_sent": true,
   "errors": {
    "facebook": 1
-  }
+  },
+  "reported": true
  },
  {
   "key": "top5_5_trucs_fous_flagg",
@@ -290,7 +293,8 @@
   "discord_mid": null,
   "status": {
    "instagram": "ok",
-   "youtube": "ok"
+   "youtube": "ok",
+   "facebook": "ok"
   },
   "tiktok_caption": null,
   "platforms": [
@@ -300,11 +304,13 @@
   ],
   "ids": {
    "instagram": "18119719865136809",
-   "youtube": "kbhmskUSvZc"
+   "youtube": "kbhmskUSvZc",
+   "facebook": "2166593664223318"
   },
   "errors": {
    "facebook": 1
-  }
+  },
+  "reported": true
  },
  {
   "key": "duel_duel_kobe_shaq",
