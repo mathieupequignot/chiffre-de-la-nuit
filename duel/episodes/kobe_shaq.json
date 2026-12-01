@@ -1,0 +1,54 @@
+{
+  "format": "duel",
+  "file": "duel_kobe_shaq",
+  "players": {
+    "a": {"name": "KOBE", "nba_id": 977, "color": [100, 45, 155]},
+    "b": {"name": "SHAQ", "nba_id": 406, "color": [200, 16, 46]}
+  },
+  "hook": "[excited] Kobe a marqué plus de cinq mille points de plus que Shaq… et pourtant, tu vas voir, le score final va te surprendre !",
+  "hook_tag": "+5 000 POINTS… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS EN CARRIÈRE", "a": "33 643", "b": "28 596", "unit": "SAISON RÉGULIÈRE", "win": "a",
+     "voice": "Points en carrière : trente-trois mille six cents pour Kobe. Point Kobe !"},
+    {"label": "REBONDS", "a": "7 047", "b": "13 099", "unit": "EN CARRIÈRE", "win": "b",
+     "voice": "Les rebonds : plus de treize mille pour Shaq. Égalité !"},
+    {"label": "TITRES NBA", "a": "5", "b": "4", "win": "a", "note": "3 TITRES ENSEMBLE AUX LAKERS",
+     "voice": "Les titres : cinq bagues contre quatre. Kobe reprend la tête !"},
+    {"label": "MVP DES FINALES", "a": "2", "b": "3", "win": "b",
+     "voice": "Les MVP des Finales : trois pour Shaq, contre deux. Deux partout !"},
+    {"label": "RECORD EN UN MATCH", "a": "81", "b": "61", "unit": "POINTS", "win": "a",
+     "voice": "Le record en un match : quatre-vingt-un points pour Kobe ! Il repasse devant !"},
+    {"label": "CONTRES", "a": "640", "b": "2 732", "unit": "EN CARRIÈRE", "win": "b",
+     "voice": "Les contres : plus de quatre fois plus pour Shaq. Trois partout !"},
+    {"label": "SÉLECTIONS ALL-STAR", "a": "18", "b": "15", "win": "a",
+     "voice": "Les All-Star : dix-huit contre quinze. Point Kobe !"},
+    {"label": "ADRESSE AU TIR", "a": "44,7 %", "b": "58,2 %", "count": false, "unit": "RÉUSSITE EN CARRIÈRE", "win": "b",
+     "voice": "[excited] Dernière manche, l'adresse au tir : cinquante-huit pour cent pour Shaq… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "C'EST QUI LE MEILLEUR ? 👇",
+  "outro": "[surprised] Quatre partout ! Alors… Kobe ou Shaq ? Dis-le en commentaire !",
+  "cover_tag": "DUO MYTHIQUE",
+  "caption": "Kobe ou Shaq ? 8 stats, face à face 🐍💪 Trois titres ensemble aux Lakers… mais qui gagne le duel ? Le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇",
+  "yt_title": "Kobe vs Shaq : 8 stats, qui gagne ? 🐍💪",
+  "hashtags": ["#NBA", "#Kobe", "#Shaq", "#KobeBryant", "#ShaquilleONeal", "#Lakers", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "kobe": [
+      "https://www.landofbasketball.com/nba_players_stats/kobe_bryant_tot.htm",
+      "https://www.statscrew.com/basketball/stats/p-bryanko01",
+      "https://www.statmuse.com/nba/ask/kobe-and-shaq",
+      "https://www.landofbasketball.com/nba_players/kobe_bryant.htm",
+      "https://pr.nba.com/kobe-bryant-career-numbers",
+      "https://www.statmuse.com/nba/ask/kobe-81-pts",
+      "https://wikiwand.com/en/List_of_career_achievements_by_Kobe_Bryant"
+    ],
+    "shaq": [
+      "https://www.statmuse.com/nba/ask/kobe-and-shaq",
+      "https://basketball.realgm.com/player/wd/Summary/755",
+      "https://www.statmuse.com/nba/ask/shaq-totals",
+      "https://www.nba.com/news/legendary-moments-history-shaquille-oneal-61-points-birthday-2000",
+      "https://www.cbsnews.com/news/shaqs-61-leads-streaking-lakers"
+    ],
+    "note": "Saison régulière, carrière entière (deux joueurs retraités, chiffres figés). Kobe : points 33 643, rebonds 7 047, contres 640, 44,7 % aux tirs (11 719 / 26 200) : Land of Basketball + Statscrew + StatMuse (relu le 1er déc. 2026). Shaq : points 28 596, rebonds 13 099, contres 2 732, 58,2 % aux tirs (11 330 / 19 457) : StatMuse + RealGM. Titres 5 / 4 (Shaq : 2000, 2001, 2002, 2006 ; 3 ensemble en 2000-2002), MVP des Finales 2 / 3 (Shaq : 2000, 2001, 2002), All-Star 18 / 15 : StatMuse + RealGM (Shaq), StatMuse + Land of Basketball + NBA PR + Wikiwand (Kobe, déjà vérifié aux duels 2 et 5). Record en un match : Kobe 81 (22 janv. 2006 vs Raptors, NBA PR + StatMuse), Shaq 61 (6 mars 2000 vs Clippers, NBA.com + CBS). Écartés : MVP (1-1), meilleur marqueur (2-2), paniers à 3 pts et lancers francs (écart écrasant, sujet sensible pour Shaq), All-Defensive (12 vs 3)."
+  }
+}
