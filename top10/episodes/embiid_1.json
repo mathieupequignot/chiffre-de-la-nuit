@@ -18,10 +18,10 @@
     "EMBIID"
   ],
   "cover_tag": "UN LION À 6 ANS ?!",
-  "hook": "[excited] Soixante-dix points contre Wemby… et il a fait croire à ses coéquipiers qu'il avait tué un lion !",
+  "hook": "[excited] Soixante-dix points contre Wemby… et il a fait croire qu'il avait tué un lion !",
   "facts": [
     {
-      "voice": "Numéro cinq. Ado au Cameroun, il rêvait de volley ! C'est la finale NBA 2009, à la télé, qui lui donne envie de jouer au basket.",
+      "voice": "Numéro cinq. Ado au Cameroun, il rêvait de volley… jusqu'à la finale NBA 2009, vue à la télé !",
       "visual": {
         "type": "versus",
         "no": "VOLLEY",
@@ -35,7 +35,7 @@
       ]
     },
     {
-      "voice": "Numéro quatre. Drafté troisième en 2014… il ne joue aucun match pendant deux saisons, à cause du pied. Neuf ans plus tard : MVP !",
+      "voice": "Numéro quatre. Drafté troisième en 2014… puis deux saisons sans jouer, blessé au pied. Neuf ans plus tard : MVP !",
       "visual": {
         "type": "list",
         "value": "2014",
@@ -54,7 +54,7 @@
       ]
     },
     {
-      "voice": "Numéro trois. Reste jusqu'au bout ! Janvier 2024, contre les Spurs de Wemby : soixante-dix points. Le record de Wilt Chamberlain explose !",
+      "voice": "Numéro trois. Reste jusqu'au bout ! Soixante-dix points contre les Spurs de Wemby : le record de Wilt Chamberlain explose !",
       "visual": {
         "type": "big",
         "value": "70",
@@ -69,7 +69,7 @@
       ]
     },
     {
-      "voice": "Numéro deux. Devenu Français en 2022, il choisit pourtant Team USA. Aux JO de Paris, sifflé à chaque ballon… et il bat la France en finale !",
+      "voice": "Numéro deux. Devenu Français en 2022, il choisit Team USA. Sifflé aux JO de Paris… et il bat la France en finale !",
       "visual": {
         "type": "versus",
         "no": "ÉQUIPE DE FRANCE",
@@ -84,7 +84,7 @@
       ]
     },
     {
-      "voice": "[laughs] Et numéro un. À la fac, il raconte qu'il a tué un lion à six ans… et ses coéquipiers l'ont cru ! Vrai ou faux ? Lui répond : « Je ne sais pas. »",
+      "voice": "[laughs] Et numéro un. À la fac, il raconte qu'il a tué un lion à six ans… et ses coéquipiers l'ont cru ! Vrai ? Lui répond : « Je ne sais pas. »",
       "visual": {
         "type": "emoji",
         "emoji": "🦁",
@@ -98,7 +98,7 @@
       ]
     }
   ],
-  "outro": "[excited] Embiid ou Wemby : c'est qui le meilleur pivot ? Dis-le en commentaire !",
+  "outro": "[excited] Embiid ou Wemby : le meilleur pivot ? Dis-le en commentaire !",
   "end": [
     "EMBIID OU WEMBY :",
     "LE MEILLEUR PIVOT ?"
