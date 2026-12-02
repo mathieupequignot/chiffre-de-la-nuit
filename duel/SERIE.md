@@ -67,14 +67,32 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Stephen Curry vs Kevin Durant — programmé lun. 30 nov. 2026, 20:00 (passé devant : 2 photos, Durant vient de passer 33 000 pts)
 - [x] Victor Wembanyama vs Nikola Jokić — programmé mar. 1er déc. 2026, 20:00 (passé devant : 2 photos ; Curry déjà dans le duel du lun. 30)
 - [x] Kobe Bryant vs Shaquille O'Neal — programmé jeu. 3 déc. 2026, 20:00 (passé devant : Wemby et Jokić déjà dans le duel du mar. 1er, Curry le lun. 30 ; aucun duel restant n'a 2 photos)
+- [x] Allen Iverson vs Stephen Curry — programmé ven. 4 déc. 2026, 20:00 (passé devant Wemby-Shaq : Shaq déjà dans le duel du jeu. 3)
 - [ ] Victor Wembanyama vs Shaquille O'Neal (au même nombre de saisons : préciser « APRÈS 3 SAISONS »)
-- [ ] Allen Iverson vs Stephen Curry
 - [ ] Nikola Jokić vs Shaquille O'Neal
 - [ ] Bill Russell vs Wilt Chamberlain
 - [ ] Steve Nash vs Jason Kidd
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 12 — Iverson vs Curry — programmé le ven. 4 déc. 2026, 20:00
+- Préparé automatiquement le mer. 2 déc. Passé devant Wemby-Shaq (1er non coché) : Shaq est déjà dans le duel du jeu. 3 (Kobe-Shaq).
+  Curry revient 4 jours après Curry-Durant (lun. 30) : acceptable. Pas de iverson.png (ni de nouvelle photo dans top10/assets/)
+  → 2 silhouettes (nba_id 947 et 201939), rendu OK.
+- Iverson = a (rouge 76ers 237,23,76), Curry = b (bleu Warriors 0,107,182) : très bon contraste.
+- Accroche « tu » : « Curry a planté quatre fois plus de trois points qu'Iverson… et pourtant, tu vas voir, le score va te surprendre ! »
+  (4 291 / 1 059 = 4,05), hook_tag « 4× PLUS DE 3 PTS… MAIS ? ». cover_tag « PETITS GÉANTS » (13 car., lisible avec la chèvre).
+- Manches : points/match 26,7 vs 24,8 (I), titres 0 vs 4 (C), meilleur marqueur 4 vs 2 (I), MVP 1 vs 2 (C), interceptions/match 2,2 vs 1,5
+  (I, note « 3 FOIS N°1 EN NBA »), paniers à 3 pts 1 059 vs « 4 290+ » (C), Rookie de l'année 1 vs 0 (I, 1997 ; Curry 2e en 2010 derrière
+  Tyreke Evans), record en un match 60 vs 62 (C : 12 févr. 2005 vs Orlando / 3 janv. 2021 vs Blazers) → 4-4.
+  Écartés : points en carrière (24 368 vs 26 806 : redondant avec les 3 pts), All-Star (11 vs 12, trop serré et 2026 non relu), note « 1er MVP unanime » (non sourcée ici).
+- Sources : Land of Basketball + Statscrew + RealGM + StatMuse + NBA.com 76ers (Iverson), LJWorld/AP + RealGM + NBA.com (60 pts),
+  StatMuse + Land of Basketball (moyennes Curry), duels Curry-Kobe / Curry-Durant (titres, MVP, 3 pts, 62 pts), NESN + RealGM (ROY 2010).
+  Curry blessé (oblique) : absent le 1er déc., retour visé le 7 ou 10 déc. (SI, Yahoo/ESPN) → totaux figés au 4 déc.
+- Appris : vidéo de 35,2 s. « 1 059 » s'affiche « 1059 » pendant le comptage (sans espace) : lisible. La page Land of Basketball
+  « player_comparison_rankings/all_time/X_vs_Y » donne les totaux des deux joueurs côte à côte (2e source rapide). WebFetch : seules les URL
+  issues d'une recherche passent (BBR, RealGM et LoB tapées directement refusées) ; Statscrew, StatMuse, RealGM et LoB lisibles via recherche.
+- Résultats : à relever.
 ### Duel 11 — Kobe vs Shaq — programmé le jeu. 3 déc. 2026, 20:00
 - Préparé automatiquement le mar. 1er déc. Passé devant Wemby-Shaq (1er non coché : Wemby dans le duel du mar. 1er), Iverson-Curry
   (Curry le lun. 30) et Jokić-Shaq (Jokić le mar. 1er). Aucun duel restant n'a de photo pour les deux joueurs (ni kobe.png ni shaq.png,
