@@ -10,6 +10,9 @@ on:
       date:
         description: "Jour à traiter (AAAA-MM-JJ), vide = aujourd'hui"
         required: false
+      auto:
+        description: "Réservé au relais (publish/clock.py) : early / normal = se comporter comme le cron"
+        required: false
 
 permissions:
   contents: write
@@ -28,7 +31,7 @@ jobs:
         with:
           ref: main   # toujours la dernière version de la file (pas celle du moment où le passage a été demandé)
       - name: Déjà fait aujourd'hui ?
-        if: github.event_name == 'schedule'
+        if: github.event_name == 'schedule' || inputs.auto != ''
         run: |
           d=$(TZ=Europe/Paris date +%F)
           if grep -q "\"chiffre_$d\"" publish/queue.json; then echo "Chiffre du $d déjà en file : rien à faire"; echo "SKIP=1" >> $GITHUB_ENV; fi
@@ -57,7 +60,7 @@ jobs:
           ELEVENLABS_VOICE_ID: qR7W98P3YFvanKmMWcIb  # voix « Mathieu NBA » (clone validé le 9 nov.)
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
-          CHIFFRE_EARLY: ${{ github.event.schedule == '47 5 * * *' && '1' || '0' }}
+          CHIFFRE_EARLY: ${{ (github.event.schedule == '47 5 * * *' || inputs.auto == 'early') && '1' || '0' }}
           AUTO_PUBLISH: ${{ (secrets.IG_TOKEN != '' || secrets.YT_REFRESH_TOKEN != '') && '1' || '0' }}
         run: |
           if [ -n "${{ inputs.date }}" ]; then python -m chiffre.main --date "${{ inputs.date }}"; else python -m chiffre.main; fi

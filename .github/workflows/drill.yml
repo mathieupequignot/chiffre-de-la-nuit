@@ -14,6 +14,9 @@ on:
       platforms:
         description: "Plateformes (facebook = Facebook seul ; vide = toutes)"
         required: false
+      auto:
+        description: "Réservé au relais (publish/clock.py) : 1 = se comporter comme le cron"
+        required: false
 
 permissions:
   contents: write
@@ -49,8 +52,11 @@ jobs:
           DRILL="${{ inputs.drill || 'next' }}"
           AT="${{ inputs.queue_at }}"
           PLAT="${{ inputs.platforms }}"
-          if [ "${{ github.event_name }}" = "schedule" ]; then
+          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ inputs.auto }}" = "1" ]; then
             AT="$(TZ=Europe/Paris date +%F) 18:00"
+            if python -c "import json,sys; sys.exit(0 if any(e['key'].startswith('drill_') and e['at'].startswith('$(TZ=Europe/Paris date +%F)T18:00') for e in json.load(open('publish/queue.json'))) else 1)"; then
+              echo "Exercice du jour déjà programmé : rien à faire"; exit 0
+            fi
             DOW=$(TZ=Europe/Paris date +%u)   # 4 = jeudi, 7 = dimanche : tous les comptes ; sinon Facebook + YouTube + Instagram
             if [ "$DOW" = "4" ] || [ "$DOW" = "7" ]; then PLAT=""; else PLAT="facebook,youtube,instagram"; fi
           fi

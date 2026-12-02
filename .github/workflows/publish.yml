@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # le relais se relance lui-même et lance chiffre / exercice à leur heure (publish/clock.py)
 
 concurrency:
   group: publish
@@ -15,7 +16,7 @@ concurrency:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 280
+    timeout-minutes: 330
     steps:
       - uses: actions/checkout@v4
         with:
@@ -40,9 +41,11 @@ jobs:
       - name: Enregistrer la file d'attente
         if: always()
         run: python publish/save.py
-      # Passage lancé par la fabrication d'une vidéo : on attend l'heure pile de la prochaine publication (≤ 4 h)
+      # Relais (crons GitHub quasi arrêtés depuis le 1er déc. 2026) : surveille la file ~3 h 40 et publie à l'heure pile
       - name: Attendre l'heure de publication
-        if: github.event_name == 'workflow_dispatch' && success()
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: python publish/wait_next.py
       - name: Publier à l'heure
         if: env.WAITED == '1'
@@ -63,3 +66,11 @@ jobs:
       - name: Enregistrer la file d'attente (2)
         if: always() && env.WAITED == '1'
         run: python publish/save.py
+      # Le relais se relance lui-même : la publication ne dépend plus des crons GitHub (gardés en secours)
+      - name: Relancer le relais
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "${{ job.status }}" != "success" ]; then echo "Passage en échec : relance dans 10 min"; sleep 600; fi
+          gh api -X POST "repos/${{ github.repository }}/actions/workflows/publish.yml/dispatches" -f ref=main
