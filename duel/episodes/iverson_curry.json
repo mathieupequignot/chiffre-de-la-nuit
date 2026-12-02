@@ -1,0 +1,62 @@
+{
+  "format": "duel",
+  "file": "duel_iverson_curry",
+  "players": {
+    "a": {"name": "IVERSON", "nba_id": 947, "color": [237, 23, 76]},
+    "b": {"name": "CURRY", "nba_id": 201939, "color": [0, 107, 182]}
+  },
+  "hook": "[excited] Curry a planté quatre fois plus de trois points qu'Iverson… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "4× PLUS DE 3 PTS… MAIS ?",
+  "rounds": [
+    {"label": "POINTS PAR MATCH", "a": "26,7", "b": "24,8", "unit": "MOYENNE EN CARRIÈRE", "win": "a",
+     "voice": "Points par match : vingt-six virgule sept pour Iverson. Point Iverson !"},
+    {"label": "TITRES NBA", "a": "0", "b": "4", "win": "b",
+     "voice": "Les titres : quatre bagues pour Curry. Égalité !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "4", "b": "2", "unit": "FOIS N°1 EN NBA", "win": "a",
+     "voice": "Meilleur marqueur de la saison : quatre fois pour Iverson. Il repasse devant !"},
+    {"label": "TITRES DE MVP", "a": "1", "b": "2", "win": "b",
+     "voice": "Les MVP : deux contre un. Deux partout !"},
+    {"label": "INTERCEPTIONS", "a": "2,2", "b": "1,5", "unit": "PAR MATCH EN CARRIÈRE", "win": "a", "note": "IVERSON : 3 FOIS N°1 EN NBA",
+     "voice": "Les interceptions : deux virgule deux par match pour Iverson. Point Iverson !"},
+    {"label": "PANIERS À 3 PTS", "a": "1 059", "b": "4 290+", "count": false, "unit": "EN CARRIÈRE", "win": "b", "note": "RECORD DE L'HISTOIRE POUR CURRY",
+     "voice": "Les paniers à trois points : plus de quatre mille pour Curry. Trois partout !"},
+    {"label": "ROOKIE DE L'ANNÉE", "a": "1", "b": "0", "unit": "TROPHÉE", "win": "a", "note": "IVERSON EN 1997",
+     "voice": "Rookie de l'année : Iverson l'a gagné, pas Curry. Point Iverson !"},
+    {"label": "RECORD EN UN MATCH", "a": "60", "b": "62", "unit": "POINTS", "win": "b",
+     "voice": "[excited] Dernière manche, le record en un match : soixante contre soixante-deux… et Curry égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "C'EST QUI LE MEILLEUR ? 👇",
+  "outro": "[surprised] Quatre partout ! Alors… Iverson ou Curry ? Dis-le en commentaire !",
+  "cover_tag": "PETITS GÉANTS",
+  "caption": "Iverson ou Curry ? 8 stats, face à face 🔥🎯 Deux meneurs légendaires… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇",
+  "yt_title": "Iverson vs Curry : 8 stats, qui gagne ? 🔥🎯",
+  "hashtags": ["#NBA", "#Iverson", "#Curry", "#AllenIverson", "#StephenCurry", "#Sixers", "#Warriors", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "iverson": [
+      "https://www.landofbasketball.com/nba_players/allen_iverson.htm",
+      "https://www.statscrew.com/basketball/stats/p-iversal01",
+      "https://basketball.realgm.com/player/Allen-Iverson/Summary/603",
+      "https://www.statmuse.com/nba/ask/ai-career-stats",
+      "https://www.nba.com/sixers/76ers-alumni/allen-iverson",
+      "https://www.landofbasketball.com/player_comparison_rankings/all_time/stephen_curry_vs_allen_iverson.htm",
+      "https://www2.ljworld.com/news/2005/feb/13/iverson_drops_in/",
+      "https://basketball.realgm.com/wiretap/172302/AI-Scores-A-Career-High-60-Points",
+      "https://www.nba.com/watch/video/2-12-2005-sixers-vs-magic-iverson-60-pts"
+    ],
+    "curry": [
+      "https://statmuse.com/nba/ask/stephen-curry-career-stats-per-game",
+      "https://www.basketball-reference.com/players/c/curryst01.html",
+      "https://en.wikipedia.org/wiki/List_of_NBA_career_3-point_scoring_leaders",
+      "https://www.statmuse.com/nba/ask/curry-career-high-points",
+      "https://www.si.com/nba/2021/01/04/steph-curry-career-high-62-points-warriors-beat-trail-blazers",
+      "https://www.nba.com/news/nba-players-with-multiple-scoring-titles",
+      "https://www.landofbasketball.com/statistics/most_titles/scoring_leaders.htm",
+      "https://nesn.com/2010/04/kings-tyreke-evans-wins-nba-rookie-of-the-year",
+      "https://basketball.realgm.com/wiretap/203587/Evans-Beats-Curry-Jennings-For-09-10-ROY",
+      "https://www.si.com/betting/steph-curry-injury-update-betting-impact-for-jazz-vs-warriors-dec-1",
+      "https://sports.yahoo.com/nba/articles/steph-curry-injury-warriors-star-020626172.html"
+    ],
+    "note": "Saison régulière. Iverson (retraité) : 914 matchs, 24 368 pts, 26,7 pts/match, 2,2 interceptions/match (2,17), 1 059 paniers à 3 pts (Land of Basketball + Statscrew + RealGM + StatMuse) ; MVP 2001 (NBA.com + RealGM), Rookie de l'année 1997 (RealGM + Land of Basketball + NBA.com), 4 titres de meilleur marqueur et 3 titres de meilleur intercepteur (Land of Basketball + NBA.com 76ers), record 60 pts le 12 févr. 2005 vs Orlando (LJWorld/AP + RealGM + NBA.com). Curry : blessé (oblique) depuis le 11 nov., absent le 1er déc. vs Jazz, retour visé le 7 ou le 10 déc. (SI + Yahoo/ESPN 30 nov.) → totaux figés : 24,8 pts/match et 1,5 interception/match (StatMuse 1 079 matchs + Land of Basketball 24,75 / 1,52), 4 291 paniers à 3 pts (déjà vérifié au duel Curry-Durant : StatMuse/BBR + Wikipedia) → plancher 4 290+ ; 4 titres, 2 MVP (2015, 2016 unanime), 2 titres de meilleur marqueur, record 62 pts le 3 janv. 2021 vs Blazers (duels Curry-Kobe et Curry-Durant) ; Rookie de l'année 2010 = Tyreke Evans, Curry 2e (NESN + RealGM). Iverson n'a pas de titre NBA (Land of Basketball). Hook : 4 290 / 1 059 = 4,05 → « quatre fois plus »."
+  }
+}
