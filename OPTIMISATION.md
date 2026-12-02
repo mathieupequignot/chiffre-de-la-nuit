@@ -65,6 +65,55 @@ reste dans ce journal et dans le résumé de la session ; notification télépho
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 2 déc. 2026 (mer.) — 3e passage
+**⚠️ Problème de chaîne (notifié à Mathieu).** Les crons GitHub ne partent presque plus depuis le 1er déc. : « Publication auto »
+seulement 2 passages programmés en 2 jours (1er déc. 08:19 UTC, 2 déc. 06:02 UTC) au lieu de toutes les 30 min ; les vidéos
+fabriquées le jour même partent grâce à l'attente de `wait_next.py`, mais celles programmées d'avance le soir non :
+duel Wemby-Jokić et exercice combo du 1er déc. partis vers 23h45, **action Jordan 1998 (2 déc. 20:00) toujours pas publiée à
+21h45** ; **exercice du 2 déc. jamais fabriqué** (drill.yml non lancé), rapport du 2 déc. pas encore lancé à 21h45. Le labo n'a
+pas pu relancer « Publication auto » lui-même (action refusée) → à faire par Mathieu. Piste : déclencher aussi la publication
+depuis les tâches programmées ou un cron moins fréquent, à voir avec Mathieu (le labo ne touche pas à la chaîne sans lui).
+**Mesure.** Abonnés : Instagram 448 (+5 depuis le 29 nov.), YouTube 42 (+3), Facebook 0, TikTok non relevé.
+Vues YouTube ~J+1 relevées jusqu'aux vidéos du 30 nov. (rapport du 1er déc.) ; Instagram : likes (ig-stats du 2 déc. 21h45).
+- **Chiffre — YouTube** : **Wemby 40 pts, 1er titre explicite (30 nov.) : 989 vues** contre 1 / 0 / 8 / 2 / 4 du 24 au 29 nov.
+  (titres sans nom ni stat). 1 seule vidéo → à confirmer (Jokić 1er déc., Siakam 2 déc. pas encore relevés).
+  Instagram, likes : Tatum 55, Wemby 38, Flagg 2, Coby White 4, Wemby 47, Jokić 2, Siakam 5 (12 h).
+- **Duel — YouTube** : Kobe-LeBron 231, Curry-Kobe 181 → **Giannis-Jokić 409, Curry-Durant 632** (accroche « affirmation choc ») :
+  médiane 520 vs 206 (+150 %). Instagram, likes : 17, 4, 7 (Wemby-Jokić publié à 23h45) contre 13 / 28 / 23 avant → en baisse.
+- **« 5 trucs » — YouTube** : 248 / 199 / 301 / 253 (stable, ~250). Instagram : Durant 30, Jokić 19, **Flagg 2, Kyrie 2 (9 h)**.
+- **Exercice — YouTube** (8 vidéos, médiane 353) : 7 derniers jours (25–30 nov.) 70 / 259 / 573 / 447 / 175 → médiane 259 contre
+  588 (22–24 nov.) ; meilleur format YouTube avec le chiffre « star ». Instagram : 24 / 31 / 14 puis 2 (combo, publié à 23h47).
+- **Action** : Ray Allen 63 likes Instagram (meilleur score depuis le 15 nov.), pas encore de vues YouTube relevées.
+- **Alerte Instagram** : depuis le 1er déc., TOUTES les vidéos font 2–7 likes, y compris l'exercice (visuel classique, non
+  concerné par l'arène) → baisse générale du compte (heures de publication décalées ? portée), pas seulement l'arène.
+  Arène sur YouTube : Curry-Durant 632 (meilleur duel). Trop tôt pour juger l'arène : bilan prévu par Mathieu à partir du 7 déc.
+- Meilleures (Instagram, 14 j) : action Ray Allen 63, Tatum 55, Wemby 47, SGA 40, Edwards 37, V-dribble côté 31, Durant 30.
+  Pires : Flagg (chiffre 2, « 5 trucs » 2), Jokić chiffre 2, Kyrie 2, combo 2, Curry-Durant 4.
+**Verdicts.**
+1. *Superstars dans le chiffre* (bilan du jour) : **gardé**. Nuits « star » Tatum 55 / Wemby 38 / Wemby 47 contre 2–5 pour les
+   nuits sans star grand public (Coby White, Siakam) ; la médiane brute des 7 j (5 likes) est tirée vers le bas par la chute générale
+   d'Instagram depuis le 1er déc. Exception nette : **Flagg** (dans la liste) fait 4 et 2 likes, 2 vues YouTube → à retirer de `STARS`
+   au prochain passage (pas maintenant : l'expérience « titre YouTube » du chiffre court jusqu'au 6 déc.).
+2. *Titre YouTube explicite du chiffre* (bilan 6 déc.) : très bon départ (989 vs ~2), à confirmer.
+3. *Accroche « affirmation choc » des duels* (bilan 6 déc.) : YouTube +150 %, Instagram en baisse (mais chute générale) → à trancher dimanche.
+**Veille (2 déc.).** Virlo sports (6 oct.–16 nov., MAJ 19 nov., inchangé) : « tu » 27,6 %, histoire teasée 27,2 %, affirmation choc
+27,1 %, question 19,1 % ; tutoriels 31,6 % de vidéos à 2× (4,4× en médiane) ; commentaire d'actu : 66 % des vidéos ont du texte à
+l'écran en 1re image, médiane ~68 s. YouTube Shorts (TunePocket, SEJ, Tubefilter) : priorité à la fraîcheur (Shorts > ~30 j peu
+poussés) et **Shorts de plus en plus servis dans la recherche, surtout pour les « comment faire » / éducatifs** → titres avec le
+mot-clé que les gens tapent. Reels / Facebook : rien de nouveau depuis le 29 nov. (originalité, mots-clés dans la légende).
+**Changement (1).**
+1. *Exercice — titre YouTube avec mot-clé cherché* (drill/main.py, `yt_title`, YouTube seulement) : « Ton pull-up part en avant ?
+   Exercice basket : Pull-Up · 1 Dribble 🏀 #Shorts » au lieu de « … Le drill Pull-Up · 1 Dribble ». Hypothèse : en France on cherche
+   « exercice basket », pas « drill » ; les Shorts tutoriels sont désormais servis via la recherche. Titres vérifiés pour les 33
+   exercices (60 à 94 caractères). Rendu vidéo, Instagram, Facebook, TikTok inchangés. Mesure : médiane des vues YouTube J+1 des
+   exercices (réf. 353 sur 8 vidéos, 259 sur les 7 derniers jours). À partir du prochain exercice fabriqué. **Bilan : dim. 13 déc.**
+   (≥ 5 exercices).
+**Non changé, volontairement.** Chiffre et duels : expériences en cours (bilan 6 déc.). « 5 trucs » : stable sur YouTube, Instagram
+illisible cette semaine (chute générale). Arène : décision de Mathieu, bilan à partir du 7 déc.
+**Idées en attente.** Retirer Flagg de `STARS` (6 déc.) ; duel : question finale « réponds en 1 mot » ; exercices ~60 s ;
+« 5 trucs » : titre YouTube avec mot-clé + année (« … NBA 2026 ») si l'exercice confirme ; fiabiliser la publication du soir
+(crons GitHub) avec Mathieu.
+
 ### 29 nov. 2026 (dim.) — 2e passage
 **Mesure.** Abonnés : Instagram 443 (+17 depuis le 25 nov.), YouTube 39 (+6), Facebook 0, TikTok non relevé.
 Vues : toujours YouTube seul (Instagram #10, Facebook, TikTok non lisibles) ; `perf_history.json` commence le 22 nov.

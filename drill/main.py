@@ -348,7 +348,8 @@ def schedule(video, cover_path, at, platforms=None):
     from publish import queue
     from chiffre import discord_post
     cap = caption()
-    yt_title = f"{D['hook'][0].capitalize()} {D['hook'][1].lower()} Le drill {D['header'].title()} 🏀 #Shorts"
+    # Labo 2 déc. 2026 : mot-clé cherché en français (« exercice basket ») au lieu de « Le drill » (recherche Shorts)
+    yt_title = f"{D['hook'][0].capitalize()} {D['hook'][1].lower()} Exercice basket : {D['header'].title()} 🏀 #Shorts"
     if platforms and "tiktok" not in platforms:
         # Exercice quotidien (Facebook + YouTube + Instagram) : lien boutique direct, pas d'aperçu Discord
         cap = cap.replace("lien en bio 🔗", f"👉 {SHOP}")
