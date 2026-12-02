@@ -51,7 +51,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Kevin Durant — durant.png (épisode du lun. 30 nov. 2026)
 - [x] Cooper Flagg — flagg.png (épisode du mar. 1er déc. 2026)
 - [x] Kyrie Irving — kyrie.png (épisode du mer. 2 déc. 2026)
-- [ ] Joel Embiid — embiid.png (ajouté le 14/11 : photo arrivée le 12/11)
+- [x] Joel Embiid — embiid.png (ajouté le 14/11 ; épisode du sam. 5 déc. 2026)
 - [ ] Jayson Tatum — tatum.png (ajouté le 14/11)
 - [x] Rudy Gobert — gobert.png (ajouté le 14/11, Français ; épisode du ven. 4 déc. 2026)
 - [ ] Ja Morant — morant.png (ajouté le 14/11)
@@ -117,6 +117,38 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 14 — Embiid (« 5 trucs fous sur Embiid ») — programmé le sam. 5 déc. 2026, 12:30
+- Choix du joueur : vote Kyrie (« Embiid ou Tatum ? ») illisible : Kyrie publié le 2/12 à 12:31, **1 like / 0 commentaire**
+  au moment de préparer (2/12 vers 14:15). On prend donc **Embiid**, 1er non coché du programme et l'un des deux noms du
+  vote ; **Tatum passe au prochain créneau libre** (l'autre nom du vote, déjà promis au public). Aucun des deux ne fait
+  une actu plus forte que l'autre cette semaine. Équipe vérifiée : 76ers (ESPN, journal de match 2026-27 : 14 pts à
+  Indiana le 28/11, 37 pts à Brooklyn le 17/11). Couleur Sixers via `color` [0,107,182] (TEAM non modifiée).
+- Faits : ado au Cameroun il rêvait de volley, déclic devant la finale NBA 2009 (Britannica, CBS Sports, NBA.com Sixers) ;
+  3e choix 2014, 2 saisons sans jouer (fracture du naviculaire), 1er match le 26/10/2016, MVP 2023 (6abc/AP, ABC7/AP,
+  Britannica, NBA.com) ; 70 pts contre les Spurs de Wemby le 22/01/2024, record des Sixers de Wilt (68, 1967) (NBA.com,
+  WHYY/AP, Britannica) ; naturalisé français en 2022, choisit Team USA, sifflé à chaque ballon aux JO, or contre la France
+  98-87 le 10/08/2024 (WHYY/AP, CBS, MPR/NPR, NBC Washington) ; n°1 : à Kansas il raconte avoir tué un lion à 6 ans, ses
+  coéquipiers le croient, « peut-être vrai, peut-être faux, je ne sais pas » (NBC Sports, NBA.com, Complex).
+  Écartés : Rihanna « reviens quand tu seras All-Star » (Embiid n'a jamais nommé la star), « 2e Africain MVP après
+  Olajuwon » (Steve Nash né à Johannesburg : formulation discutable), « basket commencé à 15 ans » (Britannica/CBS = 15,
+  NBA.com = camp de l'été 2011 → doute, remplacé par le déclic de 2009 sur lequel les sources s'accordent).
+- Amélioration testée (1) : **débat « X ou Y ? » relié à un fait de la vidéo** (« Embiid ou Wemby : le meilleur pivot ? »,
+  Wemby étant déjà dans le n°3 et l'accroche) — 2e mesure du format débat après Gobert (ven. 4/12), pour ne pas trancher
+  sur un seul épisode. Pourquoi : stats du 2/12 → Durant (question « KD plus fort que Jordan ? ») a eu 2 commentaires,
+  les duels « X ou Y ? » 1 à 3, alors que le vote « prochain joueur » (Kyrie) et le oui/non Flagg restent à 0 ;
+  Socialync (févr. 2026) : les choix « A ou B » sont la question de commentaire la plus facile, CTA dans les 2 dernières
+  secondes ET dans la légende (déjà le cas). Accroche « affirmation choc » avec chiffre (« Soixante-dix points contre
+  Wemby… et il a fait croire qu'il avait tué un lion ! ») et hashtags mixtes conservés.
+- Tendances relevées : peu de données nouvelles (Hooked : en basket, ce qui perce = actu des matchs et edits ;
+  ShortsFast oct. 2026 : aucune mesure publiée sur les hooks) → pas de changement de gabarit cette fois.
+- Stats Instagram (2 déc. ~13:20, 448 abonnés) : **chute nette depuis le 1er déc.** sur tout le compte : Flagg **2 / 0**
+  en ~26 h (Edwards 37, Jokić 19, Durant 30 / 2), duel Wemby-Jokić 7 / 1, chiffre Jokić 2, drill 2 ; Kyrie 1 / 0 en 2 h.
+  Avant : Durant 30 / 2, chiffre Wemby 47, drills 14–31. → baisse générale de portée (pas propre aux « 5 trucs ») :
+  à surveiller au prochain épisode ; si elle dure, le signaler à Mathieu.
+- Rendu (arène) : **36,7 s** (144 mots de voix ; 1re version à 168 mots raccourcie avant rendu), aucun débordement, pion
+  et cartes lisibles, emoji 🦁 bien rendu, avatar centré. Miniature OK (« UN LION À 6 ANS ?! » ne touche pas l'emoji).
+- Pas d'alerte photos : 7 joueurs non traités avec photo (Tatum, Morant, Booker, Brown, Trae, Brunson, Mitchell).
+
 ### Épisode 13 — Gobert (« 5 trucs fous sur Gobert ») — programmé le ven. 4 déc. 2026, 12:30
 - Choix du joueur : Embiid et Tatum (1ers non cochés) sont mis de côté car l'épisode Kyrie (mer. 2/12) fait voter
   « Embiid ou Tatum ? » et le vote n'est pas encore ouvert → on prend le suivant, **Gobert** (Français). **Le gagnant du
