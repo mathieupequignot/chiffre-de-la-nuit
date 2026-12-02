@@ -1,0 +1,132 @@
+{
+  "file": "5_trucs_fous_embiid",
+  "nba_id": "embiijo01",
+  "photo": "embiid.png",
+  "color": [
+    0,
+    107,
+    182
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR EMBIID"
+  ],
+  "header": "5 TRUCS FOUS SUR EMBIID",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "EMBIID"
+  ],
+  "cover_tag": "UN LION À 6 ANS ?!",
+  "hook": "[excited] Soixante-dix points contre Wemby… et il a fait croire à ses coéquipiers qu'il avait tué un lion !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Ado au Cameroun, il rêvait de volley ! C'est la finale NBA 2009, à la télé, qui lui donne envie de jouer au basket.",
+      "visual": {
+        "type": "versus",
+        "no": "VOLLEY",
+        "yes": "BASKET ✓",
+        "sub": "DÉCLIC : LA FINALE NBA 2009"
+      },
+      "sources": [
+        "https://www.britannica.com/biography/Joel-Embiid",
+        "https://www.cbssports.com/nba/news/sixers-joel-embiid-reflects-on-journey-from-cameroon-to-nba-mvp-improbable-doesnt-mean-impossible",
+        "https://www.nba.com/sixers/news/joel-embiid-from-cameroon-to-nba-mvp"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. Drafté troisième en 2014… il ne joue aucun match pendant deux saisons, à cause du pied. Neuf ans plus tard : MVP !",
+      "visual": {
+        "type": "list",
+        "value": "2014",
+        "label": "DRAFTÉ 3E… ET APRÈS ?",
+        "items": [
+          "2 SAISONS SANS JOUER",
+          "1ER MATCH EN 2016",
+          "MVP EN 2023"
+        ]
+      },
+      "sources": [
+        "https://6abc.com/post/76ers-joel-embiid-ready-to-get-started-after-missing-2-seasons/1487818/",
+        "https://abc7.com/post/joel-embiid-dazzles-in-debut-scoring-20-points-in-sixers-loss/1575132/",
+        "https://www.britannica.com/biography/Joel-Embiid",
+        "https://www.nba.com/sixers/news/joel-embiid-from-cameroon-to-nba-mvp"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Reste jusqu'au bout ! Janvier 2024, contre les Spurs de Wemby : soixante-dix points. Le record de Wilt Chamberlain explose !",
+      "visual": {
+        "type": "big",
+        "value": "70",
+        "unit": " PTS",
+        "label": "CONTRE LES SPURS DE WEMBY",
+        "sub": "RECORD DES SIXERS (WILT : 68)"
+      },
+      "sources": [
+        "https://www.nba.com/news/joel-embiid-70-points-76ers-record",
+        "https://whyy.org/articles/philadelphia-76ers-joel-embiid-franchise-record-70-point-scoring-san-antonio-spurs-wembanyama",
+        "https://www.britannica.com/biography/Joel-Embiid"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Devenu Français en 2022, il choisit pourtant Team USA. Aux JO de Paris, sifflé à chaque ballon… et il bat la France en finale !",
+      "visual": {
+        "type": "versus",
+        "no": "ÉQUIPE DE FRANCE",
+        "yes": "TEAM USA ✓",
+        "sub": "OR À PARIS : 98-87 CONTRE LA FRANCE"
+      },
+      "sources": [
+        "https://whyy.org/articles/joel-embiid-team-usa-basketball-france/",
+        "https://www.cbssports.com/olympics/news/joel-embiids-reaction-to-french-fans-boos-at-2024-olympics-im-an-american-i-play-for-team-usa/",
+        "https://www.mprnews.org/story/2024/08/10/the-us-mens-basketball-team-topples-france-to-win-its-fifth-straight-olympic-gold",
+        "https://www.nbcwashington.com/paris-2024-summer-olympics/usa-france-mens-basketball-gold-medal-score-result/3691181/"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. À la fac, il raconte qu'il a tué un lion à six ans… et ses coéquipiers l'ont cru ! Vrai ou faux ? Lui répond : « Je ne sais pas. »",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🦁",
+        "top": "UN LION À 6 ANS ?!",
+        "bottom": "SES COÉQUIPIERS Y ONT CRU"
+      },
+      "sources": [
+        "https://www.nbcsports.com/nba/news/joel-embiid-kansas-teammates-he-killed-a-lion-when-he-was-6-years-old",
+        "https://www.nba.com/news/joel-embiid-explains-how-he-killed-lion-child",
+        "https://www.complex.com/sports/a/chris-yuscavage/joel-embiid-used-tell-people-crazy-story-about-killing-lion-when-he-was-6"
+      ]
+    }
+  ],
+  "outro": "[excited] Embiid ou Wemby : c'est qui le meilleur pivot ? Dis-le en commentaire !",
+  "end": [
+    "EMBIID OU WEMBY :",
+    "LE MEILLEUR PIVOT ?"
+  ],
+  "caption": "5 trucs fous sur Joel Embiid 🤯 Le n°1 va te faire rire 🦁😂\nEmbiid ou Wemby : c'est qui le meilleur pivot ? 👇",
+  "yt_title": "5 trucs fous sur Joel Embiid 🤯",
+  "hashtags": [
+    "#NBA",
+    "#JoelEmbiid",
+    "#Embiid",
+    "#Sixers",
+    "#76ers",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "Britannica",
+    "CBS",
+    "NBA.com",
+    "ABC/AP",
+    "AP",
+    "MPR/NPR",
+    "NBC",
+    "NBC Sports",
+    "Complex"
+  ]
+}
