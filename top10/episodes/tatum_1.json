@@ -2,32 +2,63 @@
   "file": "5_trucs_fous_tatum",
   "nba_id": "tatumja01",
   "photo": "tatum.png",
-  "color": [0, 122, 51],
-  "title": ["5 TRUCS FOUS", "SUR TATUM"],
+  "color": [
+    0,
+    122,
+    51
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR TATUM"
+  ],
   "header": "5 TRUCS FOUS SUR TATUM",
-  "cover": ["5 TRUCS", "FOUS SUR", "TATUM"],
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "TATUM"
+  ],
   "cover_tag": "TRAHI PAR SON FILS",
-  "hook": "[excited] Cinquante et un points dans un match sept… et il s'est fait clasher par son propre fils !",
+  "hook": "[excited] Cinquante et un points dans un match sept… et clashé par son propre fils !",
   "facts": [
     {
-      "voice": "Numéro cinq. À l'école primaire, il annonce qu'il jouera en NBA… et un prof lui conseille un objectif plus réaliste !",
-      "visual": {"type": "versus", "no": "« SOIS RÉALISTE »", "yes": "NBA ✓", "sub": "LE CONSEIL D'UN PROF"},
+      "voice": "Numéro cinq. Petit, il annonce qu'il jouera en NBA… et un prof lui conseille un objectif plus réaliste !",
+      "visual": {
+        "type": "versus",
+        "no": "« SOIS RÉALISTE »",
+        "yes": "NBA ✓",
+        "sub": "LE CONSEIL D'UN PROF"
+      },
       "sources": [
         "https://vault.si.com/vault/2021/02/01/family-guy",
         "https://www.cbsnews.com/boston/news/jayson-tatum-mother-brandy-cole-boston-celtics-nba"
       ]
     },
     {
-      "voice": "Numéro quatre. Son parrain, c'est Larry Hughes, joueur NBA… et grâce à lui, le petit Jayson rencontre son idole : Kobe Bryant !",
-      "visual": {"type": "list", "value": "PARRAIN", "label": "LARRY HUGHES, JOUEUR NBA", "items": ["MEILLEUR AMI DE SON PÈRE", "12 SAISONS EN NBA", "LUI FAIT RENCONTRER KOBE"]},
+      "voice": "Numéro quatre. Son parrain, Larry Hughes, joue en NBA… et lui fait rencontrer son idole : Kobe Bryant !",
+      "visual": {
+        "type": "list",
+        "value": "PARRAIN",
+        "label": "LARRY HUGHES, JOUEUR NBA",
+        "items": [
+          "MEILLEUR AMI DE SON PÈRE",
+          "12 SAISONS EN NBA",
+          "LUI FAIT RENCONTRER KOBE"
+        ]
+      },
       "sources": [
         "https://andscape.com/features/jayson-tatum-has-always-had-larry-hughes-support-in-his-journey-to-the-nba/",
         "https://www.nbcsportsboston.com/nba/boston-celtics/jayson-tatums-basketball-upbringing-defines-where-he-is-and-whats-to-come/337627/"
       ]
     },
     {
-      "voice": "Numéro trois. Reste jusqu'au bout ! Mené de trente-deux points contre les Spurs… il en marque soixante : le record de Larry Bird égalé !",
-      "visual": {"type": "big", "value": "60", "unit": " PTS", "label": "MENÉ DE 32… ET VICTOIRE !", "sub": "RECORD DES CELTICS (BIRD : 60)"},
+      "voice": "Numéro trois. Reste jusqu'au bout ! Mené de trente-deux points contre les Spurs, il en marque soixante : record de Larry Bird égalé !",
+      "visual": {
+        "type": "big",
+        "value": "60",
+        "unit": " PTS",
+        "label": "MENÉ DE 32… ET VICTOIRE !",
+        "sub": "RECORD DES CELTICS (BIRD : 60)"
+      },
       "sources": [
         "https://www.nba.com/news/jayson-tatum-ties-celtics-scoring-record-leads-comeback-from-32-points-down",
         "https://www.cbssports.com/nba/news/jayson-tatum-scores-career-high-60-points-as-celtics-complete-third-biggest-comeback-in-nba-history-vs-spurs",
@@ -35,8 +66,27 @@
       ]
     },
     {
-      "voice": "Numéro deux. Match sept contre les Sixers d'Embiid : cinquante et un points ! Record de l'histoire… pris à Curry, deux semaines après lui.",
-      "visual": {"type": "bars", "value": "51", "label": "RECORD EN MATCH 7", "bars": [["TATUM", "51", 1.0, "accent"], ["CURRY", "50", 0.98, "silver"]], "note": "MAI 2023, CONTRE LES SIXERS"},
+      "voice": "Numéro deux. Match sept contre les Sixers : cinquante et un points ! Record de l'histoire, pris à Curry deux semaines après lui.",
+      "visual": {
+        "type": "bars",
+        "value": "51",
+        "label": "RECORD EN MATCH 7",
+        "bars": [
+          [
+            "TATUM",
+            "51",
+            1.0,
+            "accent"
+          ],
+          [
+            "CURRY",
+            "50",
+            0.98,
+            "silver"
+          ]
+        ],
+        "note": "MAI 2023, CONTRE LES SIXERS"
+      },
       "sources": [
         "https://www.nba.com/news/jayson-tatum-sets-game-7-record-with-51-points-as-celtics-overpower-sixers",
         "https://whyy.org/articles/philadelphia-76ers-boston-celtics-conference-semifinals-game-7-nba-playoffs",
@@ -44,8 +94,13 @@
       ]
     },
     {
-      "voice": "[laughs] Et numéro un. Après le concours de dunks, son fils Deuce balance à Kevin Garnett : « Mon papa sait pas faire ces dunks ! » Tatum : « Pourquoi tu me clashes ? »",
-      "visual": {"type": "emoji", "emoji": "😂", "top": "TRAHI PAR SON FILS", "bottom": "« PAPA SAIT PAS FAIRE ÇA »"},
+      "voice": "[laughs] Et numéro un. Son fils Deuce balance à Kevin Garnett : « Mon papa sait pas faire ces dunks ! » Tatum : « Pourquoi tu me clashes ? »",
+      "visual": {
+        "type": "emoji",
+        "emoji": "😂",
+        "top": "TRAHI PAR SON FILS",
+        "bottom": "« PAPA SAIT PAS FAIRE ÇA »"
+      },
       "sources": [
         "https://www.si.com/nba/celtics/news/celtics-jayson-tatum-son-deuce-completely-trolls-him-over-dunking-abilities-01jnyc7q99vy",
         "https://www.profootballnetwork.com/?p=800140",
@@ -53,10 +108,35 @@
       ]
     }
   ],
-  "outro": "[excited] Tatum ou Larry Bird : le meilleur Celtic de l'histoire ? Dis-le en commentaire !",
-  "end": ["TATUM OU LARRY BIRD :", "LE MEILLEUR CELTIC ?"],
+  "outro": "[excited] Tatum ou Larry Bird : le meilleur Celtic ? Dis-le en commentaire !",
+  "end": [
+    "TATUM OU LARRY BIRD :",
+    "LE MEILLEUR CELTIC ?"
+  ],
   "caption": "5 trucs fous sur Jayson Tatum 🤯 Le n°1 va te faire rire 😂\nTatum ou Larry Bird : c'est qui le meilleur Celtic ? 👇",
   "yt_title": "5 trucs fous sur Jayson Tatum 🤯",
-  "hashtags": ["#NBA", "#JaysonTatum", "#Tatum", "#Celtics", "#Boston", "#basketball", "#NBAFrance", "#basket", "#lesaviezvous", "#pourtoi", "#fyp"],
-  "sources": ["Sports Illustrated", "CBS", "Andscape", "NBC Sports Boston", "NBA.com", "ESPN", "AP", "Pro Football Network", "Sportskeeda"]
+  "hashtags": [
+    "#NBA",
+    "#JaysonTatum",
+    "#Tatum",
+    "#Celtics",
+    "#Boston",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "Sports Illustrated",
+    "CBS",
+    "Andscape",
+    "NBC Sports Boston",
+    "NBA.com",
+    "ESPN",
+    "AP",
+    "Pro Football Network",
+    "Sportskeeda"
+  ]
 }
