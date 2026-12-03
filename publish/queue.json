@@ -26,30 +26,6 @@
   "reported": true
  },
  {
-  "key": "chiffre_2026-11-30",
-  "video": "chiffre_2026-11-30.mp4",
-  "cover": "chiffre_2026-11-30.jpg",
-  "instagram": "Tu as vu ce que Wemby a fait cette nuit ? 🤯\nVictor Wembanyama : 40 pts, 10 reb, 3 pd avec San Antonio face à Boston (victoire 126-105).\n\nLe meilleur Français de la NBA en ce moment ? 👇\n\nAbonne-toi pour le chiffre de chaque nuit 🔔\n\n#Wembanyama #NBA #Spurs #Celtics #basketball #basket #NBAFrance #NBADailyNews #nbastats #sport",
-  "yt_title": "Victor Wembanyama : 40 pts, 10 reb, 3 pd cette nuit 🤯 #NBA #Shorts",
-  "yt_desc": "Tu as vu ce que Wemby a fait cette nuit ? 🤯\nVictor Wembanyama : 40 pts, 10 reb, 3 pd avec San Antonio face à Boston (victoire 126-105).\n\nLe meilleur Français de la NBA en ce moment ? 👇\n\n#Shorts #NBA #Wembanyama",
-  "at": "2026-11-30T08:00:00+01:00",
-  "discord_mid": "1576855873639161876",
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Tu as vu ce que Wemby a fait cette nuit ? 🤯\nVictor Wembanyama : 40 pts, 10 reb, 3 pd avec San Antonio face à Boston (victoire 126-105).\n\nLe meilleur Français de la NBA en ce moment ? 👇\n\n#Wembanyama #NBA #Spurs #basketball #NBAFrance",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7713856429790185494",
-   "instagram": "17959568814335607",
-   "facebook": "1169382012237827",
-   "youtube": "pgGm5MNnqQc"
-  },
-  "reported": true
- },
- {
   "key": "drill_behind-the-back",
   "video": "drill_behind-the-back.mp4",
   "cover": "drill_behind-the-back.jpg",
@@ -363,7 +339,20 @@
   "yt_desc": "Doncic a tout fait cette nuit. 🤯\nLuka Doncic : 45 pts, 12 reb, 11 pd avec les Lakers face à La Nouvelle-Orléans (victoire 129-123).\n\nIl est le meilleur joueur de la ligue en ce moment ? 👇\n\n#Shorts #NBA #Doncic",
   "at": "2026-12-03T08:00:00+01:00",
   "discord_mid": null,
-  "status": {},
-  "tiktok_caption": "Doncic a tout fait cette nuit. 🤯\nLuka Doncic : 45 pts, 12 reb, 11 pd avec les Lakers face à La Nouvelle-Orléans (victoire 129-123).\n\nIl est le meilleur joueur de la ligue en ce moment ? 👇\n\n#Doncic #NBA #Lakers #basketball #NBAFrance"
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
+  "tiktok_caption": "Doncic a tout fait cette nuit. 🤯\nLuka Doncic : 45 pts, 12 reb, 11 pd avec les Lakers face à La Nouvelle-Orléans (victoire 129-123).\n\nIl est le meilleur joueur de la ligue en ce moment ? 👇\n\n#Doncic #NBA #Lakers #basketball #NBAFrance",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7714969096873445398",
+   "instagram": "18017770412969100",
+   "facebook": "4069119263383003",
+   "youtube": "UOr14rLVuqM"
+  },
+  "tiktok_sent": true,
+  "reported": true
  }
 ]
