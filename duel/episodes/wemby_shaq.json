@@ -1,0 +1,59 @@
+{
+  "format": "duel",
+  "file": "duel_wemby_shaq",
+  "players": {
+    "a": {"name": "WEMBY", "nba_id": 1641705, "color": [125, 135, 148]},
+    "b": {"name": "SHAQ", "nba_id": 406, "color": [0, 119, 192]}
+  },
+  "hook": "[excited] Après trois saisons : près de quatre cents paniers à trois points pour Wemby, zéro pour Shaq… et pourtant, tu vas voir !",
+  "hook_tag": "392 À 0… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS PAR MATCH", "a": "23,4", "b": "27,3", "unit": "APRÈS 3 SAISONS", "win": "b",
+     "voice": "Après trois saisons, points par match : vingt-sept virgule trois pour Shaq. Point Shaq !"},
+    {"label": "CONTRES PAR MATCH", "a": "3,5", "b": "2,9", "unit": "APRÈS 3 SAISONS", "win": "a",
+     "voice": "Les contres : trois virgule cinq par match pour Wemby. Égalité !"},
+    {"label": "SÉLECTIONS ALL-STAR", "a": "2", "b": "3", "unit": "APRÈS 3 SAISONS", "win": "b",
+     "voice": "All-Star : trois fois pour Shaq, deux pour Wemby. Shaq repasse devant !"},
+    {"label": "PANIERS À 3 PTS", "a": "392", "b": "0", "unit": "APRÈS 3 SAISONS", "win": "a",
+     "voice": "Les paniers à trois points : trois cent quatre-vingt-douze pour Wemby. Deux partout !"},
+    {"label": "REBONDS PAR MATCH", "a": "11,0", "b": "12,8", "unit": "APRÈS 3 SAISONS", "win": "b",
+     "voice": "Les rebonds : douze virgule huit par match pour Shaq. Point Shaq !"},
+    {"label": "MEILLEUR CONTREUR", "a": "3", "b": "0", "unit": "FOIS N°1 EN NBA", "win": "a", "note": "3 SAISONS SUR 3 POUR WEMBY",
+     "voice": "Meilleur contreur de la NBA : trois saisons sur trois pour Wemby. Trois partout !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "0", "b": "1", "unit": "FOIS N°1 EN NBA", "win": "b", "note": "SHAQ EN 1995",
+     "voice": "Meilleur marqueur de la NBA : Shaq dès sa troisième saison. Point Shaq !"},
+    {"label": "DÉFENSEUR DE L'ANNÉE", "a": "1", "b": "0", "unit": "TROPHÉE", "win": "a", "note": "1ER LAURÉAT UNANIME DE L'HISTOIRE",
+     "voice": "[excited] Dernière manche, Défenseur de l'année : Wemby, à l'unanimité… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "C'EST QUI LE PLUS FORT ? 👇",
+  "outro": "[surprised] Quatre partout ! Alors… Wemby ou Shaq au même âge ? Dis-le en commentaire !",
+  "cover_tag": "APRÈS 3 SAISONS",
+  "caption": "Wemby ou Shaq après 3 saisons ? 8 stats, face à face 👽🦍 Le score final va faire débat 😳\nC'est qui le plus fort pour toi ? 👇",
+  "yt_title": "Wemby vs Shaq après 3 saisons : 8 stats, qui gagne ? 👽",
+  "hashtags": ["#NBA", "#Wembanyama", "#Wemby", "#Shaq", "#ShaquilleONeal", "#Spurs", "#OrlandoMagic", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "wemby": [
+      "https://www.statmuse.com/nba/ask/wembanyama-career-stats",
+      "https://www.espn.com/nba/player/stats/_/id/5104157",
+      "https://www.statmuse.com/nba/ask/wemby-career-made-3-pointers",
+      "https://en.wikipedia.org/wiki/List_of_NBA_annual_blocks_leaders",
+      "https://www.basketball-reference.com/leaders/blk_per_g_yearly.html",
+      "https://pr.nba.com/victor-wembanyama-2025-26-kia-nba-defensive-player-of-the-year/",
+      "https://www.news4jax.com/sports/2026/04/20/victor-wembanyama-is-a-unanimous-selection-as-the-nbas-defensive-player-of-the-year/",
+      "https://www.ksat.com/sports/2026/01/19/spurs-victor-wembanyama-named-as-an-all-star-game-starter-for-first-time",
+      "https://news4sanantonio.com/news/local/spurs-victor-wembanyama-selected-as-starter-for-2026-nba-all-star-game",
+      "https://www.basketball-reference.com/leaders/pts_per_g_yearly.html"
+    ],
+    "shaq": [
+      "https://www.statmuse.com/nba/ask/shaq-stats-on-orlando",
+      "https://www.espn.com/nba/player/stats/_/id/614",
+      "https://basketball.realgm.com/player/wd/Summary/755",
+      "https://www.basketball-reference.com/leaders/pts_per_g_yearly.html",
+      "https://www.statmuse.com/nba/ask/highest-ppg-in-1995",
+      "https://www.nba.com/news/history-defensive-player-of-the-year-winners",
+      "https://aws.basketball-reference.com/awards/dpoy.html"
+    ],
+    "note": "Saison régulière, 3 premières saisons de chacun. Wemby 2023-24 à 2025-26 (StatMuse + ESPN) : 71 + 46 + 64 = 181 matchs ; 1 522 + 1 116 + 1 600 = 4 238 pts → 23,4/match ; 755 + 506 + 736 = 1 997 rebonds → 11,0 ; 254 + 176 + 197 = 627 contres → 3,46 → 3,5 ; 128 + 142 + 122 = 392 paniers à 3 pts (ESPN + StatMuse). Shaq 1992-93 à 1994-95 (StatMuse + ESPN + RealGM) : 81 + 81 + 79 = 241 matchs ; 1 893 + 2 377 + 2 315 = 6 585 pts → 27,3 ; 1 122 + 1 072 + 901 = 3 095 rebonds → 12,8 ; 286 + 231 + 192 = 709 contres → 2,94 → 2,9 ; 0 panier à 3 pts (0/9 ; son seul panier à 3 pts de carrière date de 1995-96, ESPN). Meilleur contreur : Wemby 2024, 2025, 2026 ; 1993 Olajuwon, 1994-1995 Mutombo (Wikipedia + BBR + NBA PR). Meilleur marqueur : Shaq 1995 (29,3) ; Wemby jamais (BBR + StatMuse). All-Star : Shaq 1993, 1994, 1995 (RealGM) ; Wemby 2025 (remplaçant) et 2026 (titulaire) (KSAT + News 4 San Antonio). DPOY : Wemby 2026, 1er unanime (NBA PR + AP/News4Jax) ; 1993-1995 Olajuwon, Olajuwon, Mutombo, Shaq jamais lauréat (NBA.com + BBR)."
+  }
+}
