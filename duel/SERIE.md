@@ -68,13 +68,38 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Victor Wembanyama vs Nikola Jokić — programmé mar. 1er déc. 2026, 20:00 (passé devant : 2 photos ; Curry déjà dans le duel du lun. 30)
 - [x] Kobe Bryant vs Shaquille O'Neal — programmé jeu. 3 déc. 2026, 20:00 (passé devant : Wemby et Jokić déjà dans le duel du mar. 1er, Curry le lun. 30 ; aucun duel restant n'a 2 photos)
 - [x] Allen Iverson vs Stephen Curry — programmé ven. 4 déc. 2026, 20:00 (passé devant Wemby-Shaq : Shaq déjà dans le duel du jeu. 3)
-- [ ] Victor Wembanyama vs Shaquille O'Neal (au même nombre de saisons : préciser « APRÈS 3 SAISONS »)
+- [x] Victor Wembanyama vs Shaquille O'Neal — programmé sam. 5 déc. 2026, 20:00 (« APRÈS 3 SAISONS »)
 - [ ] Nikola Jokić vs Shaquille O'Neal
 - [ ] Bill Russell vs Wilt Chamberlain
 - [ ] Steve Nash vs Jason Kidd
+- [ ] LeBron James vs Stephen Curry (4 Finales face à face ; lebron.png ET curry.png existent)
+- [ ] Luka Dončić vs Shai Gilgeous-Alexander (doncic.png ET sga.png existent)
+- [ ] Anthony Edwards vs Shai Gilgeous-Alexander (edwards.png ET sga.png existent)
+- [ ] Tim Duncan vs Kevin Garnett
+- [ ] Hakeem Olajuwon vs David Robinson
+- [ ] Michael Jordan vs Magic Johnson
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 13 — Wemby vs Shaq (après 3 saisons) — programmé le sam. 5 déc. 2026, 20:00
+- Préparé automatiquement le jeu. 3 déc. 1er duel non coché. Shaq revient 2 jours après Kobe-Shaq (jeu. 3) : acceptable (pas 2 soirs de suite).
+  wemby.png existe mais pas shaq.png (aucune nouvelle photo dans top10/assets/) → 2 silhouettes (nba_id 1641705 et 406), rendu OK.
+- Wemby = a (gris argent Spurs 125,135,148), Shaq = b (bleu Magic 0,119,192 : ses 3 premières saisons à Orlando) : bon contraste.
+- Comparaison à nombre de saisons égal : Wemby 2023-24 → 2025-26 (181 matchs) vs Shaq 1992-93 → 1994-95 (241 matchs), moyennes
+  recalculées à partir des totaux par saison (StatMuse + ESPN, + RealGM pour Shaq). Unit « APRÈS 3 SAISONS » partout, cover_tag idem (15 car., OK).
+- Accroche « tu » : « Après trois saisons : près de quatre cents paniers à trois points pour Wemby, zéro pour Shaq… et pourtant, tu vas voir ! »,
+  hook_tag « 392 À 0… ET POURTANT ? ».
+- Manches : points/match 23,4 vs 27,3 (S), contres/match 3,5 vs 2,9 (W), All-Star 2 vs 3 (S), paniers à 3 pts 392 vs 0 (W),
+  rebonds/match 11,0 vs 12,8 (S), meilleur contreur 3 vs 0 (W, 2024-2026), meilleur marqueur 0 vs 1 (S, 1995), Défenseur de l'année
+  1 vs 0 (W, 1er unanime 2026) → 4-4. Écartés : Rookie de l'année (1-1), All-NBA (Wemby 1re équipe 2026, Shaq 2e/3e : moins parlant),
+  totaux de contres (709 vs 627 : Shaq gagne grâce aux matchs joués), record en un match (non revérifié sur la fenêtre de 3 saisons).
+- Sources : StatMuse + ESPN (totaux par saison des deux), RealGM (Shaq, All-Star), Wikipedia + BBR + NBA PR (meilleurs contreurs),
+  BBR + StatMuse (meilleurs marqueurs), NBA.com + BBR (DPOY), KSAT + News 4 San Antonio (All-Star Wemby 2025 et 2026).
+- Appris : vidéo de 36,1 s à l'aperçu, mais 40,0 s une fois en file (outro allongée « après trois saisons ») : limite haute, voix de manche
+  à garder ≤ ~10 mots. 1re outro « au même âge » corrigée : faux (Wemby 22 ans, Shaq 23 ans après 3 saisons) → « après trois saisons ».
+  Programme complété de 6 rivalités, dont 3 avec photos pour les deux (LeBron-Curry, Dončić-SGA, Edwards-SGA).
+  WebFetch : Land of Basketball (robots) et Wikipedia DPOY refusés ; StatMuse, ESPN, RealGM, BBR (pages leaders), NBA.com, pr.nba.com, KSAT lisibles.
+- Résultats : à relever.
 ### Duel 12 — Iverson vs Curry — programmé le ven. 4 déc. 2026, 20:00
 - Préparé automatiquement le mer. 2 déc. Passé devant Wemby-Shaq (1er non coché) : Shaq est déjà dans le duel du jeu. 3 (Kobe-Shaq).
   Curry revient 4 jours après Curry-Durant (lun. 30) : acceptable. Pas de iverson.png (ni de nouvelle photo dans top10/assets/)
