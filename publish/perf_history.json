@@ -280,5 +280,35 @@
   "vues": {
    "youtube": 632
   }
+ },
+ "chiffre_2026-12-02": {
+  "date": "2026-12-02",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Pascal Siakam : 38 pts, 2 reb, 4 pd cette nuit",
+  "accroche": "Le meilleur joueur de la nuit, c'est lui. 🤯",
+  "vues": {
+   "youtube": 632
+  }
+ },
+ "top5_5_trucs_fous_kyrie": {
+  "date": "2026-12-02",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 trucs fous sur Kyrie Irving",
+  "accroche": "5 trucs fous sur Kyrie Irving 🤯 Le n°1 va te faire rire 🌍😂",
+  "vues": {
+   "youtube": 271
+  }
+ },
+ "action_jordan_1998": {
+  "date": "2026-12-02",
+  "heure": "20:00",
+  "format": "action",
+  "titre": "Le dernier tir de Jordan avec les Bulls, finale NBA 1998 😳",
+  "accroche": "Mené de 3 à 42 secondes de la fin… et Michael Jordan entre dans la légende 😳 Son dernier tir avec les Bulls, finale NBA 1998 🏀",
+  "vues": {
+   "youtube": 211
+  }
  }
 }
