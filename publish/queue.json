@@ -26,32 +26,6 @@
   "reported": true
  },
  {
-  "key": "duel_duel_curry_durant",
-  "video": "duel_duel_curry_durant.mp4",
-  "cover": "duel_duel_curry_durant.jpg",
-  "instagram": "Curry ou Durant ? 8 stats, face à face 🎯🔥 Deux ex-coéquipiers, six titres à eux deux… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\nAbonne-toi pour le prochain duel 🔔\n\n#NBA #Curry #Durant #StephenCurry #KevinDurant #Warriors #Rockets #basketball #NBAFrance #basket",
-  "yt_title": "Curry vs Durant : 8 stats, qui gagne ? 🎯🔥 #Shorts",
-  "yt_desc": "Curry ou Durant ? 8 stats, face à face 🎯🔥 Deux ex-coéquipiers, six titres à eux deux… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #Curry #Durant #StephenCurry #KevinDurant #Warriors #Rockets #basketball #NBAFrance #basket",
-  "at": "2026-11-30T20:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Curry ou Durant ? 8 stats, face à face 🎯🔥 Deux ex-coéquipiers, six titres à eux deux… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Curry #Durant #StephenCurry #KevinDurant #Warriors #Rockets #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_curry_durant_discord.mp4",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7714056778178529282",
-   "instagram": "18132568663873147",
-   "facebook": "2943261052719840",
-   "youtube": "bZV6CiwqlC4"
-  },
-  "tiktok_sent": true,
-  "reported": true
- },
- {
   "key": "duel_duel_wemby_jokic",
   "video": "duel_duel_wemby_jokic.mp4",
   "cover": "duel_duel_wemby_jokic.jpg",
@@ -235,9 +209,22 @@
   "yt_desc": "Kobe ou Shaq ? 8 stats, face à face 🐍💪 Trois titres ensemble aux Lakers… mais qui gagne le duel ? Le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #Kobe #Shaq #KobeBryant #ShaquilleONeal #Lakers #basketball #NBAFrance #basket",
   "at": "2026-12-03T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Kobe ou Shaq ? 8 stats, face à face 🐍💪 Trois titres ensemble aux Lakers… mais qui gagne le duel ? Le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Kobe #Shaq #KobeBryant #ShaquilleONeal #Lakers #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_kobe_shaq_discord.mp4"
+  "discord_video": "duel_duel_kobe_shaq_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7715154727528581142",
+   "instagram": "18137617975811087",
+   "facebook": "1659530168973548",
+   "youtube": "SiwrVPyWlAA"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "chiffre_2026-12-02",
