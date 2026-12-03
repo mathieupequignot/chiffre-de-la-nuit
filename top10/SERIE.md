@@ -52,7 +52,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Cooper Flagg — flagg.png (épisode du mar. 1er déc. 2026)
 - [x] Kyrie Irving — kyrie.png (épisode du mer. 2 déc. 2026)
 - [x] Joel Embiid — embiid.png (ajouté le 14/11 ; épisode du sam. 5 déc. 2026)
-- [ ] Jayson Tatum — tatum.png (ajouté le 14/11)
+- [x] Jayson Tatum — tatum.png (ajouté le 14/11 ; épisode du lun. 7 déc. 2026)
 - [x] Rudy Gobert — gobert.png (ajouté le 14/11, Français ; épisode du ven. 4 déc. 2026)
 - [ ] Ja Morant — morant.png (ajouté le 14/11)
 - [ ] Devin Booker — booker.png (ajouté le 14/11)
@@ -117,6 +117,40 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 15 — Tatum (« 5 trucs fous sur Tatum ») — programmé le lun. 7 déc. 2026, 12:30
+- Choix du joueur : **Tatum**, 1er non coché du programme et l'autre nom du vote Kyrie (« Embiid ou Tatum ? »), promis
+  au prochain créneau libre (sam. 5/12 = Embiid → lun. 7/12). Équipe vérifiée : Celtics, actif (ESPN, saison 2026-27 :
+  26,4 pts / 6,9 rbd / 6,9 pd, Boston 13-8 ; retour du tendon d'Achille le 6/03/2026 contre Dallas, 298 jours après la
+  rupture : NBC/AP, CBS). Couleur Celtics via `color` [0,122,51] (TEAM non modifiée). Le chiffre de la nuit Tatum du
+  25/11 avait fait 55 likes : joueur porteur pour notre public.
+- Faits : petit, il annonce la NBA en classe et un prof lui conseille un objectif plus réaliste (SI Vault 2021, CBS News
+  Boston ; la classe varie selon les sources : CP/CE1/CM1 → « petit », sans classe) ; parrain Larry Hughes (12 saisons
+  NBA, meilleur ami de son père) qui lui fait rencontrer Kobe (Andscape, NBC Sports Boston) ; 60 pts contre les Spurs le
+  30/04/2021 après −32, record des Celtics de Bird (1985) égalé (NBA.com, CBS, ESPN) ; 51 pts au match 7 contre les
+  Sixers le 14/05/2023, record pris à Curry (50, deux semaines avant) (NBA.com, WHYY/AP, CBS) ; n°1 : après le concours
+  de dunks 2025, Deuce dit à Kevin Garnett que son père « ne sait faire aucun de ces dunks », Tatum : « Why you
+  hating? » (SI, Pro Football Network, Sportskeeda). Écartés : 1-contre-1 contre LeBron à 9 ans (Andscape) vs autographe
+  raté de LeBron à 11 ans (ABC7) — deux histoires différentes, une seule source chacune ; Tyronn Lue « cousin » (une
+  seule source, surprenant) ; ligne exacte du retour (10 ou 12 rebonds selon NBC/CBS).
+- Amélioration testée (1) : **3e mesure du débat « X ou Y ? » relié à un fait de la vidéo** (« Tatum ou Larry Bird : le
+  meilleur Celtic ? », Bird étant dans le n°3) : Gobert (4/12) et Embiid (5/12) ne sont pas encore publiés, on garde la
+  même question pour pouvoir comparer 3 épisodes. Accroche « affirmation choc » avec chiffre (« Cinquante et un points
+  dans un match sept… et clashé par son propre fils ! »), hashtags mixtes conservés. Pas d'autre changement.
+- Tendances relevées : Virlo (MAJ 19/11, inchangé) : formats sport qui percent le plus = storytime 34,4 %, tutos
+  31,6 %, listicles 20,5 % ; hooks avertissement 25,8 %, question 23,8 %, affirmation 21,6 %. Hooked : ce qui perce en
+  basket = actu des matchs et edits. Rien de neuf et mesuré → pas de changement de gabarit. Piste notée : le n°1 raconté
+  comme une mini-scène avec dialogue (déjà le cas) ; l'« action » (histoire racontée) reste notre meilleur format.
+- Stats Instagram (3 déc. ~13:15, 449 abonnés) : **« 5 trucs » en chute nette** : Flagg **2 / 0** (2 j), Kyrie **3 / 1**
+  (~26 h ; le commentaire n'est pas lisible via l'API, vote non exploitable), alors que le reste du compte remonte :
+  action Jordan 40 / 0 (16 h), chiffre Dončić 34 / 1 (6 h), Siakam 15, LeBron action 9 en 2 h ; duels faibles (Wemby-Jokić
+  8 / 1, Curry-Durant 4 / 1). Avant : Durant 30 / 2, Edwards 37, SGA 40. → la baisse ne touche plus tout le compte mais
+  les « 5 trucs » (et les duels) : 2 épisodes de suite à 2–3 likes. Coïncide avec le passage au visuel arène (30/11 ; date
+  de rendu exacte de Flagg/Kyrie non vérifiable dans l'historique) et avec deux joueurs moins porteurs chez nous. **Signalé à Mathieu par
+  notification le 3/12** (décision visuelle = la sienne, rien changé). À relever sur Gobert, Embiid, Tatum.
+- Rendu (arène) : 1er rendu à 161 mots = **41,9 s** (trop long) → texte raccourci à 143 mots → **38,2 s**. Aucun
+  débordement, pion visible, cartes lisibles, emoji 😂 bien rendu, avatar centré sur le visage. Miniature OK (« TRAHI
+  PAR SON FILS », 18 caractères, ne touche pas l'emoji).
+- Pas d'alerte photos : 6 joueurs non traités avec photo (Morant, Booker, Brown, Trae, Brunson, Mitchell).
 ### Épisode 14 — Embiid (« 5 trucs fous sur Embiid ») — programmé le sam. 5 déc. 2026, 12:30
 - Choix du joueur : vote Kyrie (« Embiid ou Tatum ? ») illisible : Kyrie publié le 2/12 à 12:31, **1 like / 0 commentaire**
   au moment de préparer (2/12 vers 14:15). On prend donc **Embiid**, 1er non coché du programme et l'un des deux noms du
