@@ -26,35 +26,6 @@
   "reported": true
  },
  {
-  "key": "duel_duel_wemby_jokic",
-  "video": "duel_duel_wemby_jokic.mp4",
-  "cover": "duel_duel_wemby_jokic.jpg",
-  "instagram": "Wemby ou Jokić ? 8 stats, face à face 👽🃏 Le génie de Denver contre l'extraterrestre des Spurs… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\nAbonne-toi pour le prochain duel 🔔\n\n#NBA #Wembanyama #Jokic #Spurs #Nuggets #VictorWembanyama #basketball #NBAFrance #basket",
-  "yt_title": "Wemby vs Jokić : 8 stats, qui gagne ? 👽 #Shorts",
-  "yt_desc": "Wemby ou Jokić ? 8 stats, face à face 👽🃏 Le génie de Denver contre l'extraterrestre des Spurs… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #Wembanyama #Jokic #Spurs #Nuggets #VictorWembanyama #basketball #NBAFrance #basket",
-  "at": "2026-12-01T20:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "youtube": "ok",
-   "facebook": "ok"
-  },
-  "tiktok_caption": "Wemby ou Jokić ? 8 stats, face à face 👽🃏 Le génie de Denver contre l'extraterrestre des Spurs… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Wembanyama #Jokic #Spurs #Nuggets #VictorWembanyama #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_wemby_jokic_discord.mp4",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7714469479761152022",
-   "instagram": "18121364879083554",
-   "youtube": "U3yJPggKw3k",
-   "facebook": "1179300231118783"
-  },
-  "tiktok_sent": true,
-  "errors": {
-   "facebook": 1
-  },
-  "reported": true
- },
- {
   "key": "top5_5_trucs_fous_kyrie",
   "video": "top5_5_trucs_fous_kyrie.mp4",
   "cover": "top5_5_trucs_fous_kyrie.jpg",
@@ -205,9 +176,22 @@
   "yt_desc": "Iverson ou Curry ? 8 stats, face à face 🔥🎯 Deux meneurs légendaires… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #Iverson #Curry #AllenIverson #StephenCurry #Sixers #Warriors #basketball #NBAFrance #basket",
   "at": "2026-12-04T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Iverson ou Curry ? 8 stats, face à face 🔥🎯 Deux meneurs légendaires… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Iverson #Curry #AllenIverson #StephenCurry #Sixers #Warriors #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_iverson_curry_discord.mp4"
+  "discord_video": "duel_duel_iverson_curry_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7715525783346825238",
+   "instagram": "18158513749544163",
+   "facebook": "1024585873370081",
+   "youtube": "bCTT28V_-8s"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "chiffre_2026-12-03",
