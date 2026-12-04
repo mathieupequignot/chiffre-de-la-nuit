@@ -120,31 +120,6 @@
   "discord_video": "top5_5_trucs_fous_gobert_discord.mp4"
  },
  {
-  "key": "chiffre_2026-12-01",
-  "video": "chiffre_2026-12-01.mp4",
-  "cover": "chiffre_2026-12-01.jpg",
-  "instagram": "Personne n'a fait mieux que Jokic cette nuit. 🤯\nNikola Jokic : 28 pts, 18 reb, 5 pd avec Denver face à Detroit (défaite 99-112).\n\nIl méritait la victoire ? 👇\n\nAbonne-toi pour le chiffre de chaque nuit 🔔\n\n#Jokic #NBA #Nuggets #Pistons #basketball #basket #NBAFrance #NBADailyNews #nbastats #sport",
-  "yt_title": "Nikola Jokic : 28 pts, 18 reb, 5 pd cette nuit 🤯 #NBA #Shorts",
-  "yt_desc": "Personne n'a fait mieux que Jokic cette nuit. 🤯\nNikola Jokic : 28 pts, 18 reb, 5 pd avec Denver face à Detroit (défaite 99-112).\n\nIl méritait la victoire ? 👇\n\n#Shorts #NBA #Jokic",
-  "at": "2026-12-01T08:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Personne n'a fait mieux que Jokic cette nuit. 🤯\nNikola Jokic : 28 pts, 18 reb, 5 pd avec Denver face à Detroit (défaite 99-112).\n\nIl méritait la victoire ? 👇\n\n#Jokic #NBA #Nuggets #basketball #NBAFrance",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7714241627333855254",
-   "instagram": "18090057809336499",
-   "facebook": "1110011858702229",
-   "youtube": "PUeiwHyuLZI"
-  },
-  "tiktok_sent": true,
-  "reported": true
- },
- {
   "key": "action_lebron_2016",
   "video": "action_lebron_2016.mp4",
   "cover": "action_lebron_2016.jpg",
@@ -362,7 +337,20 @@
   "yt_desc": "Personne n'a fait mieux que Antetokounmpo cette nuit. 🤯\nGiannis Antetokounmpo : 29 pts, 13 reb, 3 pd avec Miami face à Washington (victoire 125-121).\n\nIl est le meilleur joueur de la ligue en ce moment ? 👇\n\n#Shorts #NBA #Antetokounmpo",
   "at": "2026-12-04T08:00:00+01:00",
   "discord_mid": null,
-  "status": {},
-  "tiktok_caption": "Personne n'a fait mieux que Antetokounmpo cette nuit. 🤯\nGiannis Antetokounmpo : 29 pts, 13 reb, 3 pd avec Miami face à Washington (victoire 125-121).\n\nIl est le meilleur joueur de la ligue en ce moment ? 👇\n\n#Antetokounmpo #NBA #Heat #basketball #NBAFrance"
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
+  "tiktok_caption": "Personne n'a fait mieux que Antetokounmpo cette nuit. 🤯\nGiannis Antetokounmpo : 29 pts, 13 reb, 3 pd avec Miami face à Washington (victoire 125-121).\n\nIl est le meilleur joueur de la ligue en ce moment ? 👇\n\n#Antetokounmpo #NBA #Heat #basketball #NBAFrance",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7715340105829025814",
+   "instagram": "18651000601014722",
+   "facebook": "1175606214981751",
+   "youtube": "aVCxBjbOjLQ"
+  },
+  "tiktok_sent": true,
+  "reported": true
  }
 ]
