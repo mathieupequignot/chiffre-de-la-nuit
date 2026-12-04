@@ -304,7 +304,25 @@ def draw_player(c, cam, x, y, z, team, num, label, dim=1.0, glow=0.0, up=False, 
         lay.putalpha(lay.getchannel("A").point(lambda v: int(v * dim)))
     c.alpha_composite(lay)
     if label and s > 30:
-        blit(c, _tag(label, int(min(46, max(24, s * 0.12)))), fx, fy - s * 1.08, alpha=max(dim, 0.4))
+        tag = _tag(label, int(min(46, max(24, s * 0.12))))
+        if TAGS is not None: TAGS.append((tag, fx, fy - s * 1.08, max(dim, 0.4)))
+        else: blit(c, tag, fx, fy - s * 1.08, alpha=max(dim, 0.4))
+
+
+TAGS = None   # étiquettes de la frame en cours, posées après les joueurs pour éviter qu'elles se chevauchent
+
+
+def place_tags(c, tags):
+    """Pose les étiquettes jaunes : la plus proche (plus bas à l'écran) garde sa place, une étiquette qui en
+    chevaucherait une autre monte juste au-dessus (ex. KYRIE / CURRY collés l'un à l'autre)."""
+    placed = []
+    for im, x, y, a in sorted(tags, key=lambda v: -v[2]):
+        w2, h2 = im.width / 2 + 3, im.height / 2 + 3
+        for _ in range(6):
+            hit = next((r for r in placed if abs(r[0] - x) < w2 + r[2] and abs(r[1] - y) < h2 + r[3]), None)
+            if not hit: break
+            y = hit[1] - hit[3] - h2
+        placed.append((x, y, w2, h2)); blit(c, im, x, y, alpha=a)
 
 
 def _tag(label, size, bg=YEL, fg=(20, 20, 24)):
@@ -506,6 +524,8 @@ def frame(t, T, groups, bare=False):
     rs = S_.get("rim_shake")
     focus, glows = S_.get("focus"), S_.get("glow", [])
     labels = S_.get("labels", True)
+    global TAGS
+    TAGS = []
     for depth, kind, o in sorted(objs, key=lambda v: -v[0]):
         if kind == "hoop":
             shake = 0.35 * math.sin(tl * 60) * max(0, 1 - (p - rs[0]) / max(rs[1] - rs[0], 1e-3)) if (rs and rs[0] <= p < rs[1]) else 0.0
@@ -519,6 +539,8 @@ def frame(t, T, groups, bare=False):
             v = np.linalg.norm(pos[o] - pos0[o]) * FPS
             run = t * 14 + sum(map(ord, o)) % 7 if v > 2.5 else None
             draw_player(c, cam, *pos[o], z[o], P_["team"], P_.get("num", ""), show, dim, glow, arms_up(k, p, o), run)
+    tags, TAGS = TAGS, None
+    place_tags(c, tags)
     for p_on, lab, w in S_.get("steps", []):
         if p >= p_on:
             q = cam.proj(w)

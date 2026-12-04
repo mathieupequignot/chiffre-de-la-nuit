@@ -1,0 +1,1295 @@
+{
+ "file": "action_kyrie_2016",
+ "title": "Le 3 points de Kyrie Irving sur Stephen Curry (finale NBA 2016, match 7)",
+ "teams": {
+  "A": {
+   "code": "CLE",
+   "color": [
+    28,
+    28,
+    32
+   ],
+   "num": [
+    253,
+    187,
+    48
+   ],
+   "shorts": [
+    22,
+    22,
+    26
+   ]
+  },
+  "B": {
+   "code": "GSW",
+   "color": [
+    238,
+    238,
+    242
+   ],
+   "num": [
+    29,
+    66,
+    138
+   ],
+   "shorts": [
+    29,
+    66,
+    138
+   ]
+  }
+ },
+ "floor_text": "FINALE NBA 2016",
+ "players": {
+  "kyrie": {
+   "team": "A",
+   "num": "2",
+   "label": "KYRIE",
+   "pos": [
+    4,
+    31
+   ]
+  },
+  "smith": {
+   "team": "A",
+   "num": "5",
+   "label": "J.R. SMITH",
+   "pos": [
+    -12,
+    25
+   ]
+  },
+  "c3": {
+   "team": "A",
+   "pos": [
+    -20,
+    8
+   ]
+  },
+  "c4": {
+   "team": "A",
+   "pos": [
+    -9,
+    5
+   ]
+  },
+  "c5": {
+   "team": "A",
+   "pos": [
+    21,
+    6
+   ]
+  },
+  "klay": {
+   "team": "B",
+   "num": "11",
+   "label": "KLAY",
+   "pos": [
+    4,
+    28
+   ]
+  },
+  "curry": {
+   "team": "B",
+   "num": "30",
+   "label": "CURRY",
+   "pos": [
+    -10,
+    22.5
+   ]
+  },
+  "w3": {
+   "team": "B",
+   "pos": [
+    -17,
+    10
+   ]
+  },
+  "w4": {
+   "team": "B",
+   "pos": [
+    -7,
+    8
+   ]
+  },
+  "w5": {
+   "team": "B",
+   "pos": [
+    17,
+    8
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "FINALE NBA · APRÈS 7 MATCHS",
+   "big": "699 – 699",
+   "color": "yellow",
+   "voice": "[excited] Sept matchs de finale… et six cent quatre-vingt-dix-neuf points partout. Tout va se jouer sur un tir.",
+   "score": [
+    89,
+    89
+   ],
+   "cam": {
+    "from": [
+     [
+      -26,
+      74,
+      52
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1250
+    ],
+    "to": [
+     [
+      -8,
+      64,
+      40
+     ],
+     [
+      2,
+      18,
+      2
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "kyrie",
+    "curry"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kyrie"
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "JUIN 2016 · MATCH 7",
+   "big": "89 – 89",
+   "color": "white",
+   "voice": "Juin 2016, match sept, face aux Warriors des soixante-treize victoires. Quatre-vingt-neuf partout.",
+   "score": [
+    89,
+    89
+   ],
+   "cam": {
+    "from": [
+     [
+      14,
+      62,
+      36
+     ],
+     [
+      0,
+      20,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      18,
+      56,
+      32
+     ],
+     [
+      0,
+      21,
+      1
+     ],
+     1550
+    ]
+   },
+   "labels": [
+    "kyrie",
+    "curry",
+    "klay"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kyrie"
+    }
+   ]
+  },
+  {
+   "cue": "FREEZE",
+   "small": "+ DE 3 MINUTES SANS PANIER",
+   "big": "BALLON À KYRIE",
+   "color": "yellow",
+   "voice": "Plus personne ne marque depuis plus de trois minutes. Temps mort. Le ballon est pour Kyrie Irving.",
+   "score": [
+    89,
+    89
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      58,
+      30
+     ],
+     [
+      4,
+      26,
+      3
+     ],
+     1400
+    ],
+    "to": [
+     [
+      6,
+      52,
+      24
+     ],
+     [
+      4,
+      28,
+      4
+     ],
+     1550
+    ]
+   },
+   "labels": [
+    "kyrie"
+   ],
+   "glow": [
+    "kyrie"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "kyrie",
+     "h": 4.5,
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "kyrie",
+     "p": [
+      0.6,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "SCREEN",
+   "small": "ÉCRAN DE J.R. SMITH…",
+   "big": "CHANGEMENT !",
+   "color": "red",
+   "voice": "J.R. Smith pose un écran sur Klay Thompson… les Warriors changent. Devant Kyrie : Stephen Curry.",
+   "score": [
+    89,
+    89
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -4,
+      64,
+      40
+     ],
+     [
+      1,
+      24,
+      2
+     ],
+     1300
+    ],
+    "to": [
+     [
+      0,
+      58,
+      36
+     ],
+     [
+      5,
+      24,
+      2
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "kyrie",
+    "smith",
+    "klay",
+    "curry"
+   ],
+   "moves": {
+    "smith": {
+     "to": [
+      6.5,
+      29.5
+     ],
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    "curry": {
+     "to": [
+      11,
+      24.2
+     ],
+     "p": [
+      0.4,
+      0.9
+     ]
+    },
+    "kyrie": {
+     "to": [
+      12,
+      27.5
+     ],
+     "p": [
+      0.38,
+      0.85
+     ]
+    },
+    "klay": {
+     "to": [
+      -2,
+      22
+     ],
+     "p": [
+      0.45,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kyrie"
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE KYRIE",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Kyrie.",
+   "score": [
+    89,
+    89
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      38,
+      30,
+      20
+     ],
+     [
+      12,
+      24,
+      4
+     ],
+     1450
+    ],
+    "to": [
+     [
+      36,
+      26,
+      17
+     ],
+     [
+      13,
+      23,
+      4
+     ],
+     1650
+    ]
+   },
+   "focus": [
+    "kyrie",
+    "curry"
+   ],
+   "glow": [
+    "kyrie"
+   ],
+   "labels": [
+    "kyrie",
+    "curry"
+   ],
+   "moves": {
+    "smith": {
+     "to": [
+      -8,
+      18
+     ],
+     "p": [
+      0,
+      1
+     ]
+    },
+    "klay": {
+     "to": [
+      -6,
+      16
+     ],
+     "p": [
+      0,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kyrie"
+    }
+   ]
+  },
+  {
+   "cue": "DANCE",
+   "small": "IL DRIBBLE, IL HÉSITE…",
+   "big": "CURRY COLLE",
+   "color": "yellow",
+   "voice": "Il dribble, il hésite… Curry ne lâche rien.",
+   "score": [
+    89,
+    89
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      38,
+      24,
+      17
+     ],
+     [
+      14,
+      22,
+      4
+     ],
+     1450
+    ],
+    "to": [
+     [
+      37,
+      20,
+      15
+     ],
+     [
+      15,
+      22,
+      4
+     ],
+     1550
+    ]
+   },
+   "focus": [
+    "kyrie",
+    "curry"
+   ],
+   "labels": [
+    "kyrie",
+    "curry"
+   ],
+   "moves": {
+    "kyrie": {
+     "to": [
+      16.5,
+      24
+     ],
+     "p": [
+      0,
+      0.8
+     ]
+    },
+    "curry": {
+     "to": [
+      15,
+      21.6
+     ],
+     "p": [
+      0.05,
+      0.85
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kyrie"
+    }
+   ]
+  },
+  {
+   "cue": "SHOT",
+   "small": "PAS DE RECUL · IL TIRE",
+   "big": "53 SECONDES",
+   "color": "white",
+   "voice": "Pas de recul… et il tire, au-dessus de Curry.",
+   "score": [
+    89,
+    89
+   ],
+   "clock": "0:53",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      -16,
+      46,
+      16
+     ],
+     [
+      7,
+      19,
+      7
+     ],
+     950
+    ],
+    "to": [
+     [
+      -15,
+      44,
+      15
+     ],
+     [
+      7,
+      19,
+      7.5
+     ],
+     1000
+    ]
+   },
+   "focus": [
+    "kyrie",
+    "curry"
+   ],
+   "labels": [
+    "kyrie",
+    "curry"
+   ],
+   "moves": {
+    "kyrie": {
+     "to": [
+      18.5,
+      25.2
+     ],
+     "p": [
+      0,
+      0.16
+     ]
+    },
+    "curry": {
+     "to": [
+      17,
+      23
+     ],
+     "p": [
+      0.08,
+      0.35
+     ]
+    }
+   },
+   "jumps": {
+    "kyrie": [
+     0.16,
+     0.48,
+     2.2
+    ],
+    "curry": [
+     0.2,
+     0.48,
+     1.8
+    ]
+   },
+   "arms": {
+    "kyrie": [
+     0.12,
+     0.45
+    ],
+    "curry": [
+     0.2,
+     0.5
+    ]
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "kyrie",
+     "h": 5.5,
+     "p": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "kyrie",
+     "h": 7.8,
+     "p": [
+      0.12,
+      0.24
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "kyrie",
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.24,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS !",
+   "big": "92 – 89",
+   "color": "green",
+   "voice": "[excited] Dedans ! Quatre-vingt-douze, quatre-vingt-neuf !",
+   "score": [
+    92,
+    89
+   ],
+   "cam": {
+    "from": [
+     [
+      9,
+      19,
+      11
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1700
+    ],
+    "to": [
+     [
+      10,
+      21,
+      13
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1500
+    ]
+   },
+   "labels": false,
+   "cut": true,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "REPLAY",
+   "big": "EN 4 TEMPS",
+   "color": "yellow",
+   "voice": "Revois-le : l'écran, le changement, le pas de recul… le tir.",
+   "score": [
+    92,
+    89
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      6,
+      46,
+      62
+     ],
+     [
+      6,
+      20,
+      0
+     ],
+     1400
+    ],
+    "to": [
+     [
+      6,
+      44,
+      58
+     ],
+     [
+      6,
+      20,
+      0
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "kyrie",
+    "smith",
+    "curry"
+   ],
+   "moves": {
+    "kyrie": {
+     "from": [
+      4,
+      31
+     ],
+     "to": [
+      18.5,
+      25.2
+     ],
+     "p": [
+      0.15,
+      0.7
+     ]
+    },
+    "smith": {
+     "from": [
+      -12,
+      25
+     ],
+     "to": [
+      6.5,
+      29.5
+     ],
+     "p": [
+      0,
+      0.2
+     ]
+    },
+    "curry": {
+     "from": [
+      -10,
+      22.5
+     ],
+     "to": [
+      17,
+      23
+     ],
+     "p": [
+      0.15,
+      0.72
+     ]
+    },
+    "klay": {
+     "from": [
+      4,
+      28
+     ],
+     "to": [
+      -2,
+      22
+     ],
+     "p": [
+      0.2,
+      0.5
+     ]
+    }
+   },
+   "arms": {
+    "kyrie": [
+     0.7,
+     0.82
+    ]
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       -12,
+       25
+      ],
+      [
+       6.5,
+       29.5
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "pts": [
+      [
+       4,
+       31
+      ],
+      [
+       12,
+       27.5
+      ],
+      [
+       16.5,
+       24
+      ],
+      [
+       18.5,
+       25.2
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0.15,
+      0.7
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.02,
+     "1 · ÉCRAN",
+     [
+      4,
+      32,
+      7
+     ]
+    ],
+    [
+     0.25,
+     "2 · CHANGEMENT",
+     [
+      8,
+      21,
+      7
+     ]
+    ],
+    [
+     0.55,
+     "3 · PAS DE RECUL",
+     [
+      19,
+      30,
+      6
+     ]
+    ],
+    [
+     0.72,
+     "4 · TIR",
+     [
+      10,
+      13,
+      10
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kyrie",
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "kyrie",
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.7,
+      0.95
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "REV",
+   "small": "UN AN PLUS TÔT…",
+   "big": "ROTULE BRISÉE",
+   "color": "red",
+   "voice": "Un an plus tôt, en finale contre ces mêmes Warriors, Kyrie s'était fracturé la rotule dès le match un.",
+   "score": [
+    92,
+    89
+   ],
+   "cam": {
+    "from": [
+     [
+      30,
+      44,
+      20
+     ],
+     [
+      17,
+      24,
+      4
+     ],
+     1500
+    ],
+    "to": [
+     [
+      28,
+      38,
+      16
+     ],
+     [
+      18,
+      25,
+      4
+     ],
+     1750
+    ]
+   },
+   "focus": [
+    "kyrie"
+   ],
+   "glow": [
+    "kyrie"
+   ],
+   "labels": [
+    "kyrie"
+   ],
+   "moves": {
+    "kyrie": {
+     "from": [
+      18.5,
+      25.2
+     ],
+     "to": [
+      16,
+      27
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "arms": {
+    "kyrie": [
+     0.1,
+     0.6
+    ]
+   }
+  },
+  {
+   "cue": "WIN",
+   "small": "CURRY RATE DERRIÈRE",
+   "big": "CLEVELAND CHAMPION",
+   "color": "green",
+   "voice": "Curry rate à trois points derrière. Victoire quatre-vingt-treize à quatre-vingt-neuf : Cleveland champion !",
+   "score": [
+    93,
+    89
+   ],
+   "clock": "FINAL",
+   "labels": false,
+   "confetti": true,
+   "celebrate": [
+    "kyrie",
+    "smith",
+    "c3",
+    "c4",
+    "c5"
+   ],
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      60,
+      26
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      12,
+      56,
+      30
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ]
+   },
+   "moves": {
+    "kyrie": {
+     "to": [
+      -1,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "smith": {
+     "to": [
+      -5,
+      32
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "c3": {
+     "to": [
+      3,
+      33
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "c4": {
+     "to": [
+      6,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "c5": {
+     "to": [
+      -3,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "curry": {
+     "to": [
+      18,
+      14
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "klay": {
+     "to": [
+      -18,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "w3": {
+     "to": [
+      -10,
+      8
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "w4": {
+     "to": [
+      10,
+      6
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "w5": {
+     "to": [
+      22,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "kyrie",
+     "h": 9
+    }
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "LE PLUS GRAND TIR DE L'HISTOIRE ?",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Le plus grand tir de l'histoire, selon le Wall Street Journal. Tu es d'accord : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    93,
+    89
+   ],
+   "cam": {
+    "from": [
+     [
+      -20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "kyrie"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "DANCE",
+  "p": 0.9,
+  "lines": [
+   "LE TIR QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "FINALE NBA 2016 · 89-89 · 53 S"
+ },
+ "caption": "699 points partout après 7 matchs de finale… et Kyrie Irving face à Stephen Curry 😳 Le 3 points qui a offert le titre à Cleveland, finale NBA 2016 🏀\nLe plus grand tir de l'histoire : oui ou non ? 👇",
+ "yt_title": "Le 3 points de Kyrie Irving sur Curry, finale NBA 2016 😳",
+ "hashtags": [
+  "#NBA",
+  "#KyrieIrving",
+  "#Kyrie",
+  "#Cavaliers",
+  "#Warriors",
+  "#StephenCurry",
+  "#NBAFinals",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "NBA.com",
+  "AP (Bangor Daily News)",
+  "Fox News",
+  "NBC Sports Bay Area",
+  "WKYC",
+  "News 5 Cleveland",
+  "Andscape"
+ ],
+ "sources": [
+  "https://www.nba.com/news/history-finals-moments-kyrie-irving-clutch-3-2016",
+  "https://www.bangordailynews.com/2016/06/19/sports/cavaliers-stun-warriors-to-win-nba-title/",
+  "https://www.foxnews.com/sports/watch-kyrie-irving-hit-the-3-over-stephen-curry-that-clinched-the-cavaliers-title",
+  "https://www.nbcsportsbayarea.com/nba/golden-state-warriors/kyrie-irving-explains-mental-process-before-hitting-game-winning-3-pointer-in-game-7-vs-warriors/1355707/",
+  "https://www.wkyc.com/article/sports/nba/cavaliers/the-block-the-shot-the-stop-how-three-plays-made-cavaliers-nba-champions/95-a2f41e91-a18f-4bb3-a3b6-fbdc68c8ba40",
+  "https://www.news5cleveland.com/sports/basketball/cavaliers/wall-street-journal-finds-kyrie-irvings-game-7-shot-was-the-clutchest-ever",
+  "https://andscape.com/features/on-this-day-in-nba-finals-history-kyrie-irving-fractures-his-kneecap-in-2015/",
+  "https://www.nba.com/news/history-finals-moments-lebron-chasedown-block-2016"
+ ]
+}
