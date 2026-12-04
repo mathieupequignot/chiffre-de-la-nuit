@@ -76,7 +76,7 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] Ray Allen, tir dans le coin, finale 2013 match 6 (Heat–Spurs) — ven. 27 nov. 2026
 - [x] Michael Jordan, « The Last Shot », finale 1998 match 6 (interception sur Malone puis tir sur Russell) — mer. 2 déc. 2026
 - [x] LeBron James, le contre sur Iguodala, finale 2016 match 7 — jeu. 3 déc. 2026
-- [ ] Kyrie Irving, le 3 points sur Curry, finale 2016 match 7
+- [x] Kyrie Irving, le 3 points sur Curry, finale 2016 match 7 — dim. 6 déc. 2026
 - [ ] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers)
 - [ ] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5
 - [ ] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !)
@@ -92,6 +92,34 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 4 — Kyrie Irving 2016 (le 3 points sur Curry) — programmé le dim. 6 déc. 2026, 12:30
+- Faits : 699-699 au cumul de la série au moment du temps mort (NBA.com + News 5 Cleveland) ; 89-89 (AP, Fox, WKYC,
+  News 5) ; plus aucun panier depuis plus de trois minutes (Fox « over three and a half minutes », NBA.com « since the
+  4:39 mark ») ; temps mort de Cleveland (NBA.com « came out of a timeout », News 5 « Lue called a timeout ») ; écran de
+  J.R. Smith sur Klay Thompson → changement, Curry sur Kyrie (NBA.com + NBC Sports Bay Area) ; hésitation puis pas de
+  recul (NBC Sports Bay Area, Fox avec la citation de Curry « tough step-back ») ; tir à 53 s → `clock` 0:53 (NBA.com,
+  AP, Fox, WKYC) ; aile droite (NBA.com + WKYC) ; 92-89 (AP + Fox) ; Curry rate son 3 points derrière (AP, WKYC,
+  News 5) ; 93-89 (AP, WKYC) ; rotule gauche fracturée au match 1 de la finale 2015 contre Golden State (NBA.com +
+  Andscape) ; « plus grand tir de l'histoire de la NBA » selon le Wall Street Journal (NBA.com + News 5) ;
+  73 victoires des Warriors (vérifié pour l'épisode 3).
+  Écartés : distance du tir (24 pieds pour AP, 25 pour NBA.com/WKYC) ; horloge des tirs qui expire (une seule source) ;
+  « Love tient Curry » (« The Stop », NBA.com + WKYC, mais coupé pour rester sous 150 mots) ; lancer franc de LeBron à
+  10,6 s (pas raconté) ; 26 points de Kyrie (AP + WKYC, coupé faute de place) ; positions exactes de Smith et Klay
+  après l'écran (reconstitution simplifiée).
+- Mise en scène : accroche sur le 699-699 (fait inédit, pas encore utilisé dans l'épisode 3 sur le même match) ; écran
+  vu de haut, duel Kyrie–Curry filmé de profil depuis le côté droit (sinon Curry est caché derrière Kyrie) ; tir vu de
+  loin depuis le côté gauche pour avoir tireur, défenseur et cercle dans le même plan ; miniature sur le face-à-face
+  Kyrie–Curry (scène DANCE) plutôt que sur le tir, trop petit à l'image. Question de débat appuyée sur le WSJ.
+- Amélioration testée : moteur — les étiquettes jaunes des joueurs ne se chevauchent plus (`place_tags` dans
+  action/main.py : la plus proche garde sa place, l'autre monte juste au-dessus). Avant, KYRIE et CURRY collés
+  l'un à l'autre se masquaient (miniature comprise).
+- Durée : 45,2 s (147 mots).
+- Résultats (Instagram, relevé du 4 déc.) : LeBron 2016 = **63 likes, 2 commentaires** en moins d'un jour, à égalité
+  avec Ray Allen (63/2) ; Jordan 1998 = 41 likes, 0 commentaire (publié un mercredi 20:00 à côté d'un duel). Les trois
+  épisodes « action » sont les 3 posts les plus aimés des 10 derniers jours ; en comparaison : chiffre de la nuit 2–47
+  (Wemby 47), duels 4–37 (Kobe/Shaq 37), « 5 trucs fous » 2–37, drills 2–32. Créneau du midi (12:30) > soir pour
+  l'instant (à confirmer). Vues/portée toujours indisponibles (permission insights refusée).
+
 ### Épisode 3 — LeBron James 2016 (« The Block ») — programmé le jeu. 3 déc. 2026, 12:30
 - Faits : 19 juin 2016, match 7 à Oakland, série à 3-3 (NBA.com ×2) après un retard de 1-3 (NBA.com + Wikipedia) ;
   Warriors à 73 victoires en saison (Wikipedia + The Ringer) ; 89-89 (NBA.com, ESPN, SI, Wikipedia), plus aucun point
