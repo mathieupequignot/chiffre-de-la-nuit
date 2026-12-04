@@ -133,36 +133,6 @@
   "reported": true
  },
  {
-  "key": "drill_combo-cross-between-behind",
-  "video": "drill_combo-cross-between-behind.mp4",
-  "cover": "drill_combo-cross-between-behind.jpg",
-  "instagram": "Tu veux des handles de playground ? 🏀 Le combo : crossover, entre les jambes, derrière le dos, puis de l'autre main. 👇\n\nEnregistre pour ta prochaine séance 📌\n\nLe programme complet DRIBBLE 30 (30 jours pour devenir shifty) : 👉 https://1cvkuk-kx.myshopify.com\n\n#basket #basketball #handles #basketballdrills #entrainementbasket #hooper #playground",
-  "yt_title": "Tu veux des handles de playground ? Le drill Combo Cross · Between · Behind 🏀 #Shorts",
-  "yt_desc": "Tu veux des handles de playground ? 🏀 Le combo : crossover, entre les jambes, derrière le dos, puis de l'autre main. 👇\n\nEnregistre pour ta prochaine séance 📌\n\nLe programme complet DRIBBLE 30 (30 jours pour devenir shifty) : 👉 https://1cvkuk-kx.myshopify.com\n\n#basket #basketball #handles #basketballdrills #entrainementbasket #hooper #playground\n\n#Shorts",
-  "at": "2026-12-01T18:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "instagram": "ok",
-   "youtube": "ok",
-   "facebook": "ok"
-  },
-  "tiktok_caption": null,
-  "platforms": [
-   "facebook",
-   "youtube",
-   "instagram"
-  ],
-  "ids": {
-   "instagram": "18119719865136809",
-   "youtube": "kbhmskUSvZc",
-   "facebook": "2166593664223318"
-  },
-  "errors": {
-   "facebook": 1
-  },
-  "reported": true
- },
- {
   "key": "duel_duel_kobe_shaq",
   "video": "duel_duel_kobe_shaq.mp4",
   "cover": "duel_duel_kobe_shaq.jpg",
@@ -349,13 +319,23 @@
   "yt_desc": "Tu es lent ballon en main ? 🏀 Cone zigzag : 5 plots, un crossover à chaque plot, change de main à côté du plot, pas après. 👇\n\nEnregistre pour ta prochaine séance 📌\n\nLe programme complet DRIBBLE 30 (30 jours pour devenir shifty) : 👉 https://1cvkuk-kx.myshopify.com\n\n#basket #basketball #handles #basketballdrills #entrainementbasket #hooper #playground\n\n#Shorts",
   "at": "2026-12-04T18:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": null,
   "platforms": [
    "facebook",
    "youtube",
    "instagram"
-  ]
+  ],
+  "ids": {
+   "instagram": "17884021104631928",
+   "facebook": "1853141125718451",
+   "youtube": "jEMcHu5xvMs"
+  },
+  "reported": true
  },
  {
   "key": "action_kyrie_2016",
