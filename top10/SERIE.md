@@ -54,7 +54,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Joel Embiid — embiid.png (ajouté le 14/11 ; épisode du sam. 5 déc. 2026)
 - [x] Jayson Tatum — tatum.png (ajouté le 14/11 ; épisode du lun. 7 déc. 2026)
 - [x] Rudy Gobert — gobert.png (ajouté le 14/11, Français ; épisode du ven. 4 déc. 2026)
-- [ ] Ja Morant — morant.png (ajouté le 14/11)
+- [x] Ja Morant — morant.png (ajouté le 14/11 ; épisode du mar. 8 déc. 2026 ; Trail Blazers depuis le 29/06/2026 → `color` Blazers dans le JSON)
 - [ ] Devin Booker — booker.png (ajouté le 14/11)
 - [ ] Jaylen Brown — brown.png (ajouté le 14/11)
 - [ ] Trae Young — trae.png (ajouté le 14/11)
@@ -117,6 +117,35 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 16 — Ja Morant (« 5 trucs fous sur Ja Morant ») — programmé le mar. 8 déc. 2026, 12:30
+- Choix du joueur : **Morant**, 1er non coché du programme (pas de vote en cours : Gobert/Embiid posent un débat, pas un
+  choix de joueur). Équipe vérifiée : **Trail Blazers** (échangé le 29/06/2026 contre Jerami Grant + Kris Murray : ESPN,
+  NBA.com ; 14 pts / 4 pd dans la victoire 118-109 contre Utah le 3/12 : FanDuel Research). La photo fournie le montre
+  en maillot Memphis : OK (cf. Giannis). Couleur Blazers via `color` [224,58,62] (TEAM non modifiée). Sujets judiciaires
+  et suspensions volontairement laissés de côté (règle 3).
+- Faits : sauts sur des pneus de camion dans le jardin familial, terrain construit par son père (NBA.com 2019, Andscape) ;
+  24,4 pts / 10,2 pd à Murray State en 2018-19, 1er à 20 + 10 depuis que la NCAA compte les passes (1983-84) (SI,
+  NBA.com/AP) ; 52 pts contre les Spurs le 28/02/2022, record des Grizzlies (le sien, 46, deux jours avant) + dunk sur
+  Poeltl (2,13 m) (ESPN, AP via News4Jax) ; transfert à Portland (ESPN, NBA.com) ; n°1 : l'assistant de Murray State
+  James Kane part s'acheter « des Doritos et un soda » et entend un ballon dans le gymnase annexe (USA Today HSS via inkl,
+  Sportskeeda, Yahoo ; NBA.com pour le gymnase/la buvette). Écartés : père coéquipier de Ray Allen au lycée (sources
+  faibles : Fadeaway, Heavy), nombre exact d'offres de bourse (Yahoo : 2, USA Today : 6 → doute).
+- Amélioration testée (1) : **question de fin « A ou B » liée à un fait de la vidéo ET à l'actu** (« Ja à Portland : bon
+  ou mauvais transfert ? », le n°2) au lieu d'un duel avec un joueur absent des faits. Pourquoi : Socialinsider (benchmarks
+  2026, MAJ 19/10) : relier la question à ce que montre la vidéo, choix simple « l'un ou l'autre » ; le débat « X ou
+  Y ? » reste à 0 commentaire sur Gobert (29 / 0) et Embiid (36 / 0). Accroche « affirmation choc » avec chiffre
+  (« Cinquante-deux points en un match… et il doit tout à un paquet de Doritos ! ») et hashtags mixtes conservés.
+- Tendances relevées : Virlo listicles sport toujours au 19/11 (rien de neuf) ; Socialinsider : commentaires +3 % sur un
+  an, partages +13 %, surveiller le ratio commentaires/vues. Pas de changement de gabarit ni de code.
+- Stats Instagram (5 déc. ~14:15, 455 abonnés) : **les « 5 trucs » remontent** : Gobert **29 / 0** (~1 j), Embiid
+  **36 / 0** en ~2 h (meilleur départ depuis SGA) ; Kyrie resté à 3 / 1, Flagg 2 / 0. Le creux des 1er–2 déc. touchait
+  tout le compte (chiffre Jokić 2, drill 2) : **ce n'était pas le visuel arène** (Gobert, Embiid sont en arène).
+  Ailleurs : action LeBron 63 / 2, chiffre Wemby 40, Giannis 40, duels Kobe-Shaq 42 / 0, Iverson-Curry 25 / 2, drills 37.
+  Commentaires toujours ~0 sur la série malgré le débat → piste de cet épisode.
+- Rendu (arène) : **38,4 s** (142 mots de voix ; 1re version à 151 mots raccourcie avant rendu). Aucun débordement, pion
+  visible, cartes lisibles, emoji 🥤 bien rendu, avatar centré. Miniature OK (« MERCI LES DORITOS » ne touche pas l'emoji).
+- Pas d'alerte photos : 5 joueurs non traités avec photo (Booker, Brown, Trae, Brunson, Mitchell). Alerte au prochain
+  épisode (il en restera 4).
 ### Épisode 15 — Tatum (« 5 trucs fous sur Tatum ») — programmé le lun. 7 déc. 2026, 12:30
 - Choix du joueur : **Tatum**, 1er non coché du programme et l'autre nom du vote Kyrie (« Embiid ou Tatum ? »), promis
   au prochain créneau libre (sam. 5/12 = Embiid → lun. 7/12). Équipe vérifiée : Celtics, actif (ESPN, saison 2026-27 :
