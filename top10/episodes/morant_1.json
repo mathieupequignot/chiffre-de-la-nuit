@@ -1,0 +1,127 @@
+{
+  "file": "5_trucs_fous_morant",
+  "nba_id": "moranja01",
+  "photo": "morant.png",
+  "color": [
+    224,
+    58,
+    62
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR JA MORANT"
+  ],
+  "header": "5 TRUCS FOUS SUR JA MORANT",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "JA MORANT"
+  ],
+  "cover_tag": "MERCI LES DORITOS",
+  "hook": "[excited] Cinquante-deux points en un match… et il doit tout à un paquet de Doritos !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Petit, son père le fait sauter sur des pneus de camion, dans le jardin, pour sa détente !",
+      "visual": {
+        "type": "list",
+        "value": "PNEUS DE CAMION",
+        "label": "LE JARDIN DES MORANT",
+        "items": [
+          "UN TERRAIN FAIT PAR SON PÈRE",
+          "DES SAUTS SUR DES PNEUS",
+          "POUR SA DÉTENTE"
+        ]
+      },
+      "sources": [
+        "https://www.nba.com/article/2019/01/25/murray-state-ja-morant-diamond-rough",
+        "https://andscape.com/features/ja-morant-point-god-from-the-back-road/"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. À la fac, plus de vingt points et dix passes de moyenne : du jamais vu en NCAA depuis 1984 !",
+      "visual": {
+        "type": "big",
+        "value": "24,4",
+        "unit": " PTS",
+        "label": "ET 10,2 PASSES PAR MATCH",
+        "sub": "INÉDIT EN NCAA DEPUIS 1984"
+      },
+      "sources": [
+        "https://www.si.com/college/2019/03/24/ja-morant-points-assists-game-record-ncaa-history-murray-state",
+        "https://www.nba.com/news/murray-state-ja-morant-enter-nba-draft"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Reste jusqu'au bout ! Contre les Spurs, il plante cinquante-deux points, record des Grizzlies… avec un dunk par-dessus un pivot de 2,13 m !",
+      "visual": {
+        "type": "big",
+        "value": "52",
+        "unit": " PTS",
+        "label": "RECORD DES GRIZZLIES",
+        "sub": "DUNK SUR UN PIVOT DE 2,13 M"
+      },
+      "sources": [
+        "https://africa.espn.com/nba/story/_/id/33395730/ja-morant-breaks-own-memphis-grizzlies-record-52-points-dazzles-crowd-highlight-plays",
+        "https://www.news4jax.com/sports/2022/03/01/morant-dunks-over-7-footer-scores-52-as-grizzlies-top-spurs/"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Cet été, Memphis l'échange à Portland contre Jerami Grant et Kris Murray. Ja Morant est un Blazer !",
+      "visual": {
+        "type": "versus",
+        "no": "MEMPHIS",
+        "yes": "PORTLAND ✓",
+        "sub": "ÉCHANGÉ LE 29 JUIN 2026"
+      },
+      "sources": [
+        "https://www.espn.com/nba/story/_/id/49218970/sources-grizzlies-trading-star-ja-morant-trail-blazers",
+        "https://www.nba.com/news/blazers-grizzlies-ja-morant-trade"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. Un recruteur part s'acheter des Doritos et un soda… et entend un ballon dans le gymnase d'à côté : c'est Ja !",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🥤",
+        "top": "DÉCOUVERT GRÂCE AUX CHIPS",
+        "bottom": "DORITOS + SODA = NBA"
+      },
+      "sources": [
+        "https://www.inkl.com/news/a-murray-state-coach-went-for-doritos-and-soda-and-came-away-with-ja-morant",
+        "https://sportskeeda.com/college-basketball/news-dayton-coach-james-kane-recalls-doritos-made-accidentally-spot-ja-morant-just-minutes-watching-him-just-knew-special",
+        "https://sports.yahoo.com/hungry-coach-led-discovery-viral-college-sensation-ja-morant-020738543.html",
+        "https://www.nba.com/article/2019/01/25/murray-state-ja-morant-diamond-rough"
+      ]
+    }
+  ],
+  "outro": "[excited] Ja à Portland : bon ou mauvais transfert ? Dis-le en commentaire !",
+  "end": [
+    "JA À PORTLAND : BON OU",
+    "MAUVAIS TRANSFERT ?"
+  ],
+  "caption": "5 trucs fous sur Ja Morant 🤯 Le n°1 va te faire rire 🥤😂\nJa à Portland : bon ou mauvais transfert ? 👇",
+  "yt_title": "5 trucs fous sur Ja Morant 🤯",
+  "hashtags": [
+    "#NBA",
+    "#JaMorant",
+    "#Morant",
+    "#Blazers",
+    "#Portland",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "NBA.com",
+    "Andscape",
+    "Sports Illustrated",
+    "ESPN",
+    "AP",
+    "USA Today High School Sports",
+    "Sportskeeda",
+    "Yahoo Sports"
+  ]
+}
