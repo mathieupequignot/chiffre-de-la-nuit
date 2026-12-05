@@ -73,7 +73,7 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [ ] Bill Russell vs Wilt Chamberlain
 - [ ] Steve Nash vs Jason Kidd
 - [ ] LeBron James vs Stephen Curry (4 Finales face à face ; lebron.png ET curry.png existent)
-- [ ] Luka Dončić vs Shai Gilgeous-Alexander (doncic.png ET sga.png existent)
+- [x] Luka Dončić vs Shai Gilgeous-Alexander — programmé lun. 7 déc. 2026, 20:00 (passé devant : 2 photos, joueurs jamais vus dans un duel ; Shaq déjà dans les duels des 3 et 5 déc., Curry le 4)
 - [ ] Anthony Edwards vs Shai Gilgeous-Alexander (edwards.png ET sga.png existent)
 - [ ] Tim Duncan vs Kevin Garnett
 - [ ] Hakeem Olajuwon vs David Robinson
@@ -81,6 +81,22 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 14 — Dončić vs SGA — programmé le lun. 7 déc. 2026, 20:00
+- Préparé automatiquement le sam. 5 déc. Passé devant Jokić-Shaq (1er non coché : Shaq déjà dans les duels des 3 et 5 déc., Jokić le 1er),
+  et devant LeBron-Curry (Curry le 4 déc.) : doncic.png ET sga.png existent, deux joueurs jamais vus dans un duel. Pas de nouvelle photo dans top10/assets/.
+- Dončić = a (violet Lakers 100,45,155), SGA = b (bleu Thunder 0,125,195) : contraste correct, photos assorties (maillots Lakers / Thunder).
+- Accroche « tu » : « Shai a deux MVP, Luka zéro… et pourtant, tu vas voir, le score final va te surprendre ! », hook_tag « 2 MVP À 0… ET POURTANT ? ».
+  cover_tag « CHOC DES STARS » (14 car., OK avec la chèvre). Le « Č » de DONČIĆ s'affiche bien (vidéo + miniature).
+- Manches (palmarès + records, deux joueurs en activité) : record en un match 73 vs 55 (L : 26 janv. 2024 vs Hawks / 23 oct. 2025 à Indiana, 2 prol.),
+  MVP 0 vs 2 (S), meilleur marqueur 2 vs 1 (L : 2024 et 2026 / 2025), titres 0 vs 1 (S), Rookie de l'année 1 vs 0 (L, 2019),
+  adresse au tir 2025-26 47,6 % vs 55,3 % (S, `count: false`), All-NBA 1re équipe 6 vs 4 (L), MVP des Finales 0 vs 1 (S, 2025) → 4-4.
+  Écartés : points / triple-doubles en carrière (totaux mouvants), All-Star (2025-2026 non revérifiés).
+- Sources : NBA.com (communiqués Thunder MVP et All-NBA 2026, Lakers All-NBA 2026, 73 pts, meilleur marqueur 2025, Finales 2025), SI, CBS, Yahoo,
+  CTV/AP, Fox/AP, SportsGrid, On3, theScore + Mavs.com (ROY), Hoopsmatic (record de SGA toujours 55 au 2 déc. 2026).
+- Appris : attention, le record de SGA n'est plus 54 (Jazz, janv. 2025) mais 55 (Pacers, oct. 2025) : toujours vérifier qu'un « career high »
+  n'a pas été battu depuis. Les communiqués NBA.com des équipes (MVP, All-NBA) donnent stats de saison et compteurs (« fourth consecutive »).
+  Vidéo de 38,0 s à l'aperçu, 37,2 s en file. WebFetch : NBA.com, SI, CBS, Hoopsmatic, Land of Basketball lisibles.
+- Résultats : à relever.
 ### Duel 13 — Wemby vs Shaq (après 3 saisons) — programmé le sam. 5 déc. 2026, 20:00
 - Préparé automatiquement le jeu. 3 déc. 1er duel non coché. Shaq revient 2 jours après Kobe-Shaq (jeu. 3) : acceptable (pas 2 soirs de suite).
   wemby.png existe mais pas shaq.png (aucune nouvelle photo dans top10/assets/) → 2 silhouettes (nba_id 1641705 et 406), rendu OK.
