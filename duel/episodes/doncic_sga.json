@@ -1,0 +1,61 @@
+{
+  "format": "duel",
+  "file": "duel_doncic_sga",
+  "players": {
+    "a": {"name": "DONČIĆ", "photo": "doncic.png", "nba_id": 1629029, "color": [100, 45, 155]},
+    "b": {"name": "SGA", "photo": "sga.png", "nba_id": 1628983, "color": [0, 125, 195]}
+  },
+  "hook": "[excited] Shai a deux MVP, Luka zéro… et pourtant, tu vas voir, le score final va te surprendre !",
+  "hook_tag": "2 MVP À 0… ET POURTANT ?",
+  "rounds": [
+    {"label": "RECORD EN UN MATCH", "a": "73", "b": "55", "unit": "POINTS", "win": "a", "note": "LUKA : 73 PTS CONTRE ATLANTA EN 2024",
+     "voice": "Record en un match : soixante-treize points pour Luka ! Point Dončić !"},
+    {"label": "TITRES DE MVP", "a": "0", "b": "2", "win": "b", "note": "SHAI : 2025 ET 2026",
+     "voice": "Les MVP : deux de suite pour Shai. Égalité !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "2", "b": "1", "unit": "FOIS N°1 EN NBA", "win": "a",
+     "voice": "Meilleur marqueur de la NBA : deux fois Luka, une fois Shai. Point Luka !"},
+    {"label": "TITRES NBA", "a": "0", "b": "1", "win": "b", "note": "SHAI : CHAMPION AVEC OKC EN 2025",
+     "voice": "Les titres : Shai a sa bague, pas encore Luka. Deux partout !"},
+    {"label": "ROOKIE DE L'ANNÉE", "a": "1", "b": "0", "win": "a", "note": "LUKA ÉLU EN 2019",
+     "voice": "Rookie de l'année : Luka l'a été, pas Shai. Point Luka !"},
+    {"label": "ADRESSE AU TIR", "a": "47,6 %", "b": "55,3 %", "count": false, "unit": "SAISON 2025-26", "win": "b",
+     "voice": "L'adresse au tir la saison dernière : cinquante-cinq pour cent pour Shai ! Trois partout !"},
+    {"label": "ALL-NBA", "a": "6", "b": "4", "unit": "1RE ÉQUIPE", "win": "a",
+     "voice": "Meilleur cinq de la saison : six fois Luka, quatre fois Shai. Luka repasse devant !"},
+    {"label": "MVP DES FINALES", "a": "0", "b": "1", "win": "b", "note": "SHAI : FINALES 2025",
+     "voice": "[excited] Dernière manche, MVP des Finales : Shai l'a été en 2025… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "C'EST QUI LE MEILLEUR ? 👇",
+  "outro": "[surprised] Quatre partout ! Alors… Luka ou Shai ? Dis-le en commentaire !",
+  "cover_tag": "CHOC DES STARS",
+  "caption": "Luka ou Shai ? 8 stats, face à face ✨⚡ Le magicien des Lakers contre le double MVP du Thunder… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇",
+  "yt_title": "Dončić vs SGA : 8 stats, qui gagne ? 🔥",
+  "hashtags": ["#NBA", "#Doncic", "#SGA", "#Lakers", "#Thunder", "#LukaDoncic", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "doncic": [
+      "https://www.nba.com/news/luka-doncic-mavericks-record-73-points",
+      "https://sports.yahoo.com/luka-doncic-scores-73-points-vs-hawks-tied-for-fourth-most-in-nba-history-023607554.html",
+      "https://www.si.com/nba/lakers/onsi/lakers-luka-doncic-nba-history-1",
+      "https://www.nba.com/lakers/news/luka-doncic-earns-sixth-all-nba-first-team-honor",
+      "https://www.sportsgrid.com/nba/article/luka-doncic-earns-nba-scoring-title-in-first-full-season-for-lakers",
+      "https://www.cbsnews.com/texas/news/luka-doncic-nabs-fifth-consecutive-all-nba-first-team-selection/",
+      "https://www.thescore.com/nba/news/1782162",
+      "https://mavs.com/a-jubilant-luka-doncic-wins-the-nba-rookie-of-the-year-award-in-a-landslide"
+    ],
+    "sga": [
+      "https://www.nba.com/thunder/news/release-sgamvp2-260517",
+      "https://www.ctvnews.ca/sports/article/shai-gilgeous-alexander-of-the-thunder-becomes-the-14th-player-to-win-back-to-back-nba-mvps/",
+      "https://www.nba.com/thunder/news/release-allnba-260524",
+      "https://www.foxsports.com/articles/nba/gilgeousalexander-jokic-wembanyama-doncic-and-cunningham-make-firstteam-allnba",
+      "https://www.nba.com/news/2024-25-nba-scoring-champion-shai-gilgeous-alexander",
+      "https://www.on3.com/teams/kentucky-wildcats/news/shai-gilgeous-alexander-wins-2024-25-nba-scoring-title",
+      "https://nba.com/news/thunder-pacers-takeaways-game-7-2025-nba-finals",
+      "https://www.si.com/nba/thunder/onsi/news/okc-thunder-star-shai-gilgeous-alexander-wins-nba-finals-mvp",
+      "https://www.cbssports.com/nba/news/shai-gilgeous-alexanders-career-high-55-point-night-showed-why-hes-nbas-most-frustrating-player-to-guard",
+      "https://www.si.com/nba/shai-gilgeous-alexander-new-career-high-massive-game-double-ot-thriller",
+      "https://hoopsmatic.com/milestones/players/shai-gilgeous-alexander-1628983/"
+    ],
+    "note": "Saison régulière, au 5 déc. 2026. Record en un match : Luka 73 le 26 janv. 2024 vs Hawks (NBA.com + Yahoo), SGA 55 le 23 oct. 2025 à Indiana, 2 prol. (CBS + SI ; toujours son record au 2 déc. 2026 selon Hoopsmatic). MVP : SGA 2025 et 2026 (NBA.com Thunder + CTV/AP), Luka 0 (4e en 2026). Meilleur marqueur : Luka 2 (2023-24 et 2025-26 à 33,5 pts, « second time » : SI + NBA.com Lakers + SportsGrid), SGA 1 (2024-25 : NBA.com + On3). Titres / MVP des Finales : SGA 2025 vs Pacers (NBA.com + SI + ESPN) ; Luka 0 (finale perdue en 2024, titre 2026 : Knicks). Rookie de l'année : Luka 2019 (theScore + Mavs.com), SGA non. Adresse au tir 2025-26 : SGA 55,3 % (NBA.com Thunder, 2 communiqués), Luka 47,6 % (NBA.com Lakers + SI). All-NBA 1re équipe : Luka 6 (2020-2024 : CBS « fifth consecutive » ; 2026 : NBA.com Lakers + SI), SGA 4 de suite 2023-2026 (NBA.com Thunder « fourth consecutive » + Fox/AP). Écartés : points/triple-doubles en carrière (totaux de deux joueurs en activité), All-Star (non revérifié pour 2025-2026)."
+  }
+}
