@@ -358,5 +358,45 @@
   "titre": "Iverson vs Curry : 8 stats, qui gagne ? 🔥🎯",
   "accroche": "Iverson ou Curry ? 8 stats, face à face 🔥🎯 Deux meneurs légendaires… et le score final va faire débat 😳",
   "vues": {}
+ },
+ "chiffre_2026-12-05": {
+  "date": "2026-12-05",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Victor Wembanyama : 40 pts, 6 reb, 2 pd cette nuit",
+  "accroche": "Tu as vu ce que Wemby a fait cette nuit ? 🤯",
+  "vues": {
+   "youtube": 1446
+  }
+ },
+ "top5_5_trucs_fous_embiid": {
+  "date": "2026-12-05",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 trucs fous sur Joel Embiid",
+  "accroche": "5 trucs fous sur Joel Embiid 🤯 Le n°1 va te faire rire 🦁😂",
+  "vues": {
+   "youtube": 1107
+  }
+ },
+ "drill_attack-and-finish": {
+  "date": "2026-12-05",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Tes moves ne mènent à rien ? Exercice basket : Attack & Fini",
+  "accroche": "Tes moves ne mènent à rien ? 🏀 Attack & finish : move au plot, 2 dribbles, arrêt net et équilibré, prêt à tirer ou passer. 👇",
+  "vues": {
+   "youtube": 22
+  }
+ },
+ "duel_duel_wemby_shaq": {
+  "date": "2026-12-05",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "Wemby vs Shaq après 3 saisons : 8 stats, qui gagne ? 👽",
+  "accroche": "Wemby ou Shaq après 3 saisons ? 8 stats, face à face 👽🦍 Le score final va faire débat 😳",
+  "vues": {
+   "youtube": 1243
+  }
  }
 }
