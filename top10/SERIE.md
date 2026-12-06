@@ -55,7 +55,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Jayson Tatum — tatum.png (ajouté le 14/11 ; épisode du lun. 7 déc. 2026)
 - [x] Rudy Gobert — gobert.png (ajouté le 14/11, Français ; épisode du ven. 4 déc. 2026)
 - [x] Ja Morant — morant.png (ajouté le 14/11 ; épisode du mar. 8 déc. 2026 ; Trail Blazers depuis le 29/06/2026 → `color` Blazers dans le JSON)
-- [ ] Devin Booker — booker.png (ajouté le 14/11)
+- [x] Devin Booker — booker.png (ajouté le 14/11 ; épisode du mer. 9 déc. 2026)
 - [ ] Jaylen Brown — brown.png (ajouté le 14/11)
 - [ ] Trae Young — trae.png (ajouté le 14/11)
 - [ ] Jalen Brunson — brunson.png (ajouté le 14/11)
@@ -117,6 +117,36 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 17 — Booker (« 5 trucs fous sur Booker ») — programmé le mer. 9 déc. 2026, 12:30
+- Choix du joueur : **Booker**, 1er non coché du programme (pas de vote en cours). Équipe vérifiée : **Suns** (NBA.com Suns,
+  20/11/2026 : 24,8 pts de moyenne, Phoenix 7-7 ; CBS, journal de match 2026-27 : 23 pts à Utah le 29/11). Couleur Suns
+  via `color` [29,17,96] (TEAM non modifiée).
+- Faits : jamais titulaire à Kentucky (38 matchs, 6e homme de la SEC) puis 13e choix 2015 (NCAA.org, NBA.com) ; concours à
+  3 points 2018 : 28 pts en finale, record de Curry (2015) et Klay (2016, 27) battu (SI, ABC7, NBA.com) ; Kobe lui signe ses
+  chaussures « Be legendary » le 23/03/2016, devenu un tatouage (NBC Sports, Bleacher Report, NBA.com) ; 70 pts à Boston
+  le 24/03/2017 (un an et un jour plus tard), plus jeune à 70, défaite 130-120 (NBC Sports, NBA.com Suns, CBS) ; n°1 :
+  match 2 contre les Pelicans (19/04/2022), il tombe au bord du terrain et fait un check à un bébé, « What's good
+  homie? » (Arizona Sports, ClutchPoints, Pro Football Network). Écartés : histoire Redick « what a loser » (une seule
+  source, un podcast), emplacement exact du tatouage (une seule source), Melvin Booker en NBA (doublon d'idée, non
+  revérifié par 2 sources).
+- Amélioration testée (1) : **question de commentaire posée aussi au milieu** (fin du n°3, juste après « Be legendary » :
+  « Légende ou pas ? Dis-le en commentaire ! »), puis répétée en fin (« Booker : légende ou pas encore ? »). Pourquoi :
+  Crescitaly (MAJ 4/07/2026) : quand les commentaires sont faibles, avancer la question de débat ; chez nous la question
+  de fin seule reste à 0 commentaire (Gobert, Embiid). Accroche « affirmation choc » avec chiffre et hashtags mixtes conservés.
+- Tendances relevées : Virlo listicles sport toujours au 19/11 (rien de neuf) ; Hooked basket : actu des matchs, edits,
+  playoffs. Pas de changement de gabarit.
+- Stats Instagram (6 déc. ~14:15, 459 abonnés) : Embiid **43 / 0** (~1 j, meilleur « 5 trucs » depuis SGA), Gobert
+  **29 / 0** (2 j) ; action Kyrie 2016 39 / 0 en ~2 h ; drills 38–56 ; duels Wemby-Shaq 28 / 0, Iverson-Curry 25 / 2 ;
+  chiffre Wemby 40, autres ~2. → la série tient 29–43 likes en arène ; commentaires toujours nuls partout sauf duels.
+- Code : **carte vitrée de l'arène coupée en bas** depuis le passage à l'arène (30/11) : la 3e case des `list` et la
+  dernière barre des `bars` étaient rognées (recadrage limité à y=1290 dans `arena/engine.scaled_card`) → limite portée à
+  1440 (seul appelant : arena/top5.py ; taille max de la carte inchangée, contenu un peu réduit). Vérifié sur la carte
+  « bars » à 3 barres et la liste de cet épisode, et sur la carte barres de Tatum.
+- Rendu (arène) : 1er rendu à 169 mots = 43,7 s → texte ramené à 142 mots → **31,9 s**. Aucun débordement, pion visible,
+  cartes complètes, emoji 👶 bien rendu, avatar centré. Miniature OK (« UN CHECK À UN BÉBÉ »).
+- **Alerte photos envoyée à Mathieu le 6/12** (notification téléphone) : il reste 4 joueurs non traités avec photo
+  (Brown, Trae, Brunson, Mitchell). Proposition : Jordan, Kobe, Shaq, Iverson, Magic, Bird, Dirk, Tony Parker, Kawhi
+  Leonard, Anthony Davis. Ne pas relancer avant la semaine prochaine.
 ### Épisode 16 — Ja Morant (« 5 trucs fous sur Ja Morant ») — programmé le mar. 8 déc. 2026, 12:30
 - Choix du joueur : **Morant**, 1er non coché du programme (pas de vote en cours : Gobert/Embiid posent un débat, pas un
   choix de joueur). Équipe vérifiée : **Trail Blazers** (échangé le 29/06/2026 contre Jerami Grant + Kris Murray : ESPN,
