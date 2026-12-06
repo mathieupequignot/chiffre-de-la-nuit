@@ -2,16 +2,33 @@
   "file": "5_trucs_fous_booker",
   "nba_id": "bookede01",
   "photo": "booker.png",
-  "color": [29, 17, 96],
-  "title": ["5 TRUCS FOUS", "SUR DEVIN BOOKER"],
+  "color": [
+    29,
+    17,
+    96
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR DEVIN BOOKER"
+  ],
   "header": "5 TRUCS FOUS SUR BOOKER",
-  "cover": ["5 TRUCS", "FOUS SUR", "BOOKER"],
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "BOOKER"
+  ],
   "cover_tag": "UN CHECK À UN BÉBÉ",
   "hook": "[excited] Soixante-dix points à vingt ans… et un check à un bébé en plein match !",
   "facts": [
     {
-      "voice": "Numéro cinq. À la fac, à Kentucky, il n'a jamais été titulaire. Pas une seule fois ! Et Phoenix le drafte quand même.",
-      "visual": {"type": "big", "value": "0", "unit": " MATCH", "label": "COMME TITULAIRE À KENTUCKY", "sub": "PUIS 13E CHOIX DE LA DRAFT 2015"},
+      "voice": "Numéro cinq. À Kentucky, il n'a jamais été titulaire. Et Phoenix le drafte quand même.",
+      "visual": {
+        "type": "big",
+        "value": "0",
+        "unit": " MATCH",
+        "label": "COMME TITULAIRE À KENTUCKY",
+        "sub": "PUIS 13E CHOIX DE LA DRAFT 2015"
+      },
       "sources": [
         "https://www.ncaa.org/news/2024/7/31/olympics-team-usa-x-ncaa-fast-facts-devin-booker",
         "https://www.nba.com/news/devin-booker-10-things-to-know",
@@ -19,8 +36,32 @@
       ]
     },
     {
-      "voice": "Numéro quatre. Concours à trois points 2018 : vingt-huit points en finale. Il bat le record de Curry et de Klay Thompson !",
-      "visual": {"type": "bars", "value": "28", "label": "RECORD EN FINALE DU CONCOURS", "bars": [["BOOKER 2018", "28", 1.0, "accent"], ["CURRY 2015", "27", 0.96, "silver"], ["KLAY 2016", "27", 0.96, "silver"]]},
+      "voice": "Numéro quatre. Concours à trois points 2018 : vingt-huit points en finale, record de Curry et Klay battu !",
+      "visual": {
+        "type": "bars",
+        "value": "28",
+        "label": "RECORD EN FINALE DU CONCOURS",
+        "bars": [
+          [
+            "BOOKER 2018",
+            "28",
+            1.0,
+            "accent"
+          ],
+          [
+            "CURRY 2015",
+            "27",
+            0.96,
+            "silver"
+          ],
+          [
+            "KLAY 2016",
+            "27",
+            0.96,
+            "silver"
+          ]
+        ]
+      },
       "sources": [
         "https://www.si.com/nba/2018/02/17/devin-booker-3-point-contest-winner",
         "https://abc7ny.com/post/devin-booker-wins-3-point-contest-in-record-fashion;-spencer-dinwiddie-tops-skills-challenge/3101724/",
@@ -28,8 +69,17 @@
       ]
     },
     {
-      "voice": "Numéro trois. Reste jusqu'au bout ! Rookie, il reçoit des chaussures signées par Kobe : « Be legendary ». Il se le fait tatouer ! Alors, Booker : légende ou pas ? Dis-le en commentaire !",
-      "visual": {"type": "list", "value": "« BE LEGENDARY »", "label": "LE MESSAGE DE KOBE", "items": ["SIGNÉ SUR SES CHAUSSURES", "MARS 2016, IL EST ROOKIE", "DEVENU UN TATOUAGE"]},
+      "voice": "Numéro trois. Reste jusqu'au bout ! Kobe lui signe des chaussures : « Be legendary ». Booker se le fait tatouer ! Légende ou pas ? Dis-le en commentaire !",
+      "visual": {
+        "type": "list",
+        "value": "« BE LEGENDARY »",
+        "label": "LE MESSAGE DE KOBE",
+        "items": [
+          "SIGNÉ SUR SES CHAUSSURES",
+          "MARS 2016, IL EST ROOKIE",
+          "DEVENU UN TATOUAGE"
+        ]
+      },
       "sources": [
         "https://nbcsports.com/nba/news/devin-bookers-new-be-legendary-tattoo-a-tribute-to-kobe-bryant",
         "https://bleacherreport.com/articles/2627284-kobe-bryant-signs-shoes-for-suns-devin-booker-tells-rookie-to-be-legendary",
@@ -37,8 +87,14 @@
       ]
     },
     {
-      "voice": "Numéro deux. Un an et un jour plus tard, il plante soixante-dix points à Boston, à vingt ans : le plus jeune de l'histoire ! Et Phoenix perd quand même.",
-      "visual": {"type": "big", "value": "70", "unit": " PTS", "label": "LE PLUS JEUNE DE L'HISTOIRE", "sub": "À 20 ANS… ET DÉFAITE 130-120"},
+      "voice": "Numéro deux. Un an et un jour plus tard, soixante-dix points à Boston : le plus jeune de l'histoire ! Et Phoenix perd.",
+      "visual": {
+        "type": "big",
+        "value": "70",
+        "unit": " PTS",
+        "label": "LE PLUS JEUNE DE L'HISTOIRE",
+        "sub": "À 20 ANS… ET DÉFAITE 130-120"
+      },
       "sources": [
         "https://nbcsports.com/nba/news/devin-booker-70-points-phoenix-suns-boston-celtics-youngest-player",
         "https://www.nba.com/suns/history/devin-booker-scores-franchise-record-70-points",
@@ -46,8 +102,13 @@
       ]
     },
     {
-      "voice": "[laughs] Et numéro un. En playoffs, il tombe au bord du terrain… nez à nez avec un bébé. Booker lui fait un check : « Quoi de neuf, mon pote ? »",
-      "visual": {"type": "emoji", "emoji": "👶", "top": "UN CHECK À UN BÉBÉ", "bottom": "EN PLEIN MATCH DE PLAYOFFS"},
+      "voice": "[laughs] Et numéro un. Il tombe au bord du terrain, nez à nez avec un bébé. Il lui fait un check : « Quoi de neuf, mon pote ? »",
+      "visual": {
+        "type": "emoji",
+        "emoji": "👶",
+        "top": "UN CHECK À UN BÉBÉ",
+        "bottom": "EN PLEIN MATCH DE PLAYOFFS"
+      },
       "sources": [
         "https://arizonasports.com/story/3112785/phoenix-suns-devin-booker-fist-bumps-baby/",
         "https://clutchpoints.com/suns-devin-booker-hilariously-explains-viral-baby-fist-bump",
@@ -56,9 +117,35 @@
     }
   ],
   "outro": "[excited] Booker : légende ou pas encore ? Dis-le en commentaire !",
-  "end": ["BOOKER : LÉGENDE", "OU PAS ENCORE ?"],
+  "end": [
+    "BOOKER : LÉGENDE",
+    "OU PAS ENCORE ?"
+  ],
   "caption": "5 trucs fous sur Devin Booker 🤯 Le n°1 va te faire rire 👶😂\nBooker : légende ou pas encore ? 👇",
   "yt_title": "5 trucs fous sur Devin Booker 🤯",
-  "hashtags": ["#NBA", "#DevinBooker", "#Booker", "#Suns", "#Phoenix", "#basketball", "#NBAFrance", "#basket", "#lesaviezvous", "#pourtoi", "#fyp"],
-  "sources": ["NBA.com", "NCAA", "Sports Illustrated", "ABC7/ESPN", "NBC Sports", "Bleacher Report", "CBS Sports", "Arizona Sports", "ClutchPoints", "Pro Football Network"]
+  "hashtags": [
+    "#NBA",
+    "#DevinBooker",
+    "#Booker",
+    "#Suns",
+    "#Phoenix",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "NBA.com",
+    "NCAA",
+    "Sports Illustrated",
+    "ABC7/ESPN",
+    "NBC Sports",
+    "Bleacher Report",
+    "CBS Sports",
+    "Arizona Sports",
+    "ClutchPoints",
+    "Pro Football Network"
+  ]
 }
