@@ -31,8 +31,17 @@ jobs:
       - name: Attendre 21h00 (heure de Paris)
         if: github.event_name == 'schedule'
         run: |
+          # n'attendre que si l'on est dans les 3 h avant 21h (un cron parti après minuit attendait 19 h et était annulé : 4 et 5 déc.)
           now=$(TZ=Europe/Paris date +%s); target=$(TZ=Europe/Paris date -d "21:00" +%s)
-          [ $now -lt $target ] && sleep $((target - now)) || true
+          if [ $now -lt $target ] && [ $((target - now)) -lt 10800 ]; then sleep $((target - now)); fi
+      - name: Jour du rapport (cron en retard après minuit → l'avant-veille)
+        id: day
+        run: |
+          d="${{ inputs.date }}"
+          if [ -z "$d" ] && [ "${{ github.event_name }}" = "schedule" ] && [ $(TZ=Europe/Paris date +%-H) -lt 12 ]; then
+            d=$(TZ=Europe/Paris date -d "2 days ago" +%F)
+          fi
+          echo "arg=${d:+--date $d}" >> "$GITHUB_OUTPUT"
       - name: Rapport
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
@@ -46,7 +55,7 @@ jobs:
           SHOPIFY_CLIENT_SECRET: ${{ secrets.SHOPIFY_CLIENT_SECRET }}
           DISCORD_BOT_TOKEN: ${{ secrets.DISCORD_BOT_TOKEN }}
           DISCORD_CHANNEL_ID: ${{ secrets.DISCORD_CHANNEL_ID }}
-        run: python -m publish.report ${{ inputs.date && format('--date {0}', inputs.date) || '' }} ${{ inputs.test && '--no-post' || '' }}
+        run: python -m publish.report ${{ steps.day.outputs.arg }} ${{ inputs.test && '--no-post' || '' }}
       - name: Garder l'historique des abonnés
         if: ${{ !inputs.test }}
         run: |

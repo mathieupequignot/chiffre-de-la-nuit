@@ -34,8 +34,9 @@ def is_wemby(p):
 # Superstars que le grand public suit (labo d'optimisation, 25 nov. 2026) : nom de famille → début du prénom
 # (pour ne pas confondre Stephen et Seth Curry, LeBron et Bronny James…). Données Instagram 1er–25 nov. :
 # chiffre de la nuit sur une star ≈ 15 likes (médiane), sur un autre joueur ≈ 6, même avec 50 points.
+# 6 déc. 2026 : Flagg retiré (chiffre 4 et 2 likes, « 5 trucs » 2 likes, 2 vues YouTube : pas une star grand public en France).
 STARS = {"james": "le", "curry": "ste", "doncic": "lu", "antetokounmpo": "gi", "gilgeous-alexander": "sh",
-         "jokic": "ni", "edwards": "an", "durant": "ke", "tatum": "jay", "embiid": "jo", "flagg": "co",
+         "jokic": "ni", "edwards": "an", "durant": "ke", "tatum": "jay", "embiid": "jo",
          "irving": "ky", "morant": "ja", "booker": "de", "brown": "jay", "young": "tr", "brunson": "ja",
          "mitchell": "don", "harden": "ja", "davis": "ant", "leonard": "ka", "lillard": "da"}
 

@@ -44,7 +44,17 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
   231 vues à J+1 contre ~900 pour le chiffre de la nuit) ; Virlo (sports TikTok/Instagram, 6 oct.–16 nov. 2026) :
   accroches « tu » 27,6 % de vidéos à 2× les vues habituelles (meilleur type en sport) et « affirmation choc » 28,3 %
   (commentaire d'actu sport) ; étude Virlo d'octobre déjà notée dans top10/SERIE.md : question 25,2 % seulement.
-  Bilan prévu le dim. 6 déc. par le labo.
+  Bilan prévu le dim. 6 déc. par le labo. → **Bilan du 6 déc. : GARDÉ** (vues YouTube ~J+1 : Giannis-Jokić 409, Curry-Durant 632,
+  Kobe-Shaq 352, Wemby-Shaq 1 243 contre 231 et 181 avant ; likes Instagram médiane 25 contre 21,5). Consigne permanente.
+- **Test du 6 déc. 2026 — question finale « réponds en 1 mot »** (à partir du prochain duel préparé, donc pas LeBron-Curry
+  ni Dončić-SGA déjà en file) : les commentaires des duels se sont effondrés (Instagram : 4 commentaires sur les 5 duels du
+  29 nov. au 5 déc., contre 56 sur les 2 semaines d'avant, dont 36 pour Jordan-LeBron). On rend la réponse plus facile :
+  - `outro` : finir par « Alors… réponds en un mot en commentaire : X ou Y ? » (X, Y = noms courts des joueurs ; la phrase
+    sur le score qui précède ne change pas) ;
+  - `cta` : « RÉPONDS EN 1 MOT 👇 » (si un emoji gêne au rendu, sans emoji) ;
+  - `caption` : dernière ligne « Réponds en 1 mot : X ou Y ? 👇 » (au lieu de « C'est qui le meilleur pour toi ? 👇 »).
+  Rien d'autre ne change (accroche choc, manches, titre YouTube, hashtags). Vérifier à l'aperçu que le `cta` tient sur l'écran
+  de fin. Mesure : commentaires Instagram des duels (réf. 4 pour 5 duels) et vues YouTube (réf. médiane ~520). Bilan : dim. 13 déc.
 
 ## Fabriquer un épisode
 1. `duel/episodes/<slug>.json` (modèle : duel/episodes/jordan_lebron.json ; `"format": "duel"` obligatoire).

@@ -65,6 +65,47 @@ reste dans ce journal et dans le résumé de la session ; notification télépho
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 6 déc. 2026 (dim.) — 4e passage
+**Chaîne.** La publication repart (lancements manuels/tâches, vidéos à l'heure depuis le 3 déc.). Mais le **rapport de 21h n'a pas tourné
+les 4 et 5 déc.** : cron GitHub parti après minuit (02h05, 02h14) → l'étape « Attendre 21h » visait le 21h suivant (19 h d'attente) →
+annulé au bout de 15 min. Corrigé (report.yml : attente seulement dans les 3 h avant 21h ; un cron parti avant midi rapporte l'avant-veille).
+Rapports des 3, 4 et 5 déc. relancés par le labo → vues des 3–4 déc. relevées à J+2/J+3 (un peu gonflées) ; il manque chiffre/action/exercice
+du 3 déc. et le duel du 4 déc.
+**Mesure.** Abonnés : Instagram **459** (+11 depuis le 3 déc.), YouTube **50** (+6), Facebook 0, TikTok non relevé.
+- **YouTube (vues ~J+1)** : la chaîne décolle depuis le 4 déc. **Chiffre** 989 / 632 / 927 / **1 446** (titre explicite) contre 1 / 0 / 8 / 2 / 4
+  avant ; **« 5 trucs »** 253 / 271 puis **1 014 (Gobert) / 1 107 (Embiid)** contre ~250 ; **duel** 632 / 352 / **1 243** (Wemby-Shaq) ;
+  **exercice** 175, **854** (Cone zigzag, 1er titre « Exercice basket »), 22 (Attack & finish, relevé tôt ?) ; **action** Jordan 1998 : 211.
+- **Instagram, médiane des likes, 29 nov.–5 déc. vs 15–28 nov.** : chiffre **34 vs 15 (+127 %)** ; « 5 trucs » 29 vs 37 (−22 %, tiré par Flagg 2
+  et Kyrie 3 pendant le creux des 1er–2 déc. ; Gobert 29, Embiid 43 ensuite) ; duel 25 vs 21,5 (+16 %) mais **commentaires 4 vs 56** ;
+  exercice **30,5 vs 11 (+177 %)** ; **action 63 / 42 / 63 / 66** (Ray Allen, Jordan, LeBron 2016, Kyrie 2016) → meilleur format Instagram.
+  Le creux général des 1er–2 déc. (2–8 likes partout) est terminé : 25 à 63 likes sur toutes les vidéos des 3–5 déc.
+- Meilleures (7 j) : action Kyrie 66 et LeBron 63, exercice Attack & finish 57, Wemby 47 et 40, Embiid 43, Kobe-Shaq 42.
+  Pires : Jokić chiffre 2, Flagg 2, combo 2, Kyrie « 5 trucs » 3, Ausar Thompson 3 (6 déc., nuit sans star), Curry-Durant 4.
+- Effet joueur toujours fort (chiffre : Wemby/Giannis/Dončić 34–47 vs Siakam 15, Thompson 3) ; l'heure ne joue pas (créneaux fixes).
+**Verdicts.**
+1. *Chiffre — titre YouTube explicite* (bilan 6 déc.) : **GARDÉ**. Médiane ~960 vues contre ~2 (×400). Le problème venait bien du titre.
+2. *Duel — accroche « affirmation choc » en « tu »* (bilan 6 déc.) : **GARDÉ**. YouTube médiane ~500 (409 / 632 / 352 / 1 243) contre 206
+   (+140 %) ; Instagram +16 %. Revers : les commentaires ont disparu → expérience suivante (ci-dessous).
+3. *Exercice — titre « Exercice basket »* (bilan 13 déc.) : 854 puis 22, trop tôt.
+4. *Arène* : décision de Mathieu, bilan à partir du 7 déc. Premiers signes favorables (« 5 trucs » ×4 et duel Wemby-Shaq 1 243 sur YouTube,
+   Instagram revenu au niveau d'avant), mais à séparer de la hausse générale de la chaîne depuis le 4 déc.
+**Veille (6 déc.).** Virlo sports (6 oct.–16 nov., MAJ 19 nov., inchangé) : « tu » 27,6 %, histoire teasée 27,2 %, affirmation choc 27,1 %,
+**question 19,1 % (pire type d'accroche, mais une question en FIN reste l'appel au commentaire)** ; vidéos qui percent : 62 s de médiane.
+Reels (SocialPilot, MAJ sept. 2026, rien de neuf) : partages en DM = signal n°1, puis temps de visionnage ; légendes à mots-clés ; texte à l'écran.
+YouTube Shorts (MediaPost, Android Authority, Tubefilter, SEJ) : contenu original favorisé, réuploads pénalisés, fraîcheur + recherche.
+Facebook Reels : rien de nouveau. Pas d'étude récente sur les heures.
+**Changements (2).**
+1. *Chiffre — Flagg retiré des `STARS`* (chiffre/pick.py) : plus de bonus +5 pour lui (chiffre 4 et 2 likes, « 5 trucs » 2 likes, 2 vues
+   YouTube). Hypothèse : à perf proche, une vraie star fait 10× plus. Testé (is_star, build sur la nuit d'exemple). Rendu inchangé.
+   Mesure : likes Instagram du chiffre (réf. médiane 34) et vues YouTube (réf. ~960). À partir du chiffre du 7 déc. **Bilan : dim. 13 déc.**
+2. *Duel — question finale « réponds en 1 mot »* (duel/SERIE.md, « Consignes du labo ») : outro « Alors… réponds en un mot en commentaire :
+   X ou Y ? », `cta` « RÉPONDS EN 1 MOT 👇 », dernière ligne de légende « Réponds en 1 mot : X ou Y ? 👇 ». Hypothèse : une réponse sans
+   effort ramène les commentaires (4 sur 5 duels, contre 56 avant). Mesure : commentaires Instagram + vues YouTube (réf. ~500). À partir du
+   prochain duel préparé (après LeBron-Curry du 8 déc.). **Bilan : dim. 13 déc.** (ou dès 4 duels).
+**Non changé, volontairement.** « 5 trucs » et exercices : en forte hausse, expérience exercice en cours. Action : meilleur format, rythme décidé par Mathieu.
+**Idées en attente.** **Action : proposer à Mathieu un 4e créneau** (4 épisodes à 42–66 likes, condition du 29 nov. remplie) ; « 5 trucs » :
+titre YouTube avec mot-clé + année si l'exercice confirme ; exercices ~60 s ; vérifier les vues de l'exercice du 5 déc. (22) au prochain rapport.
+
 ### 2 déc. 2026 (mer.) — 3e passage
 **⚠️ Problème de chaîne (notifié à Mathieu).** Les crons GitHub ne partent presque plus depuis le 1er déc. : « Publication auto »
 seulement 2 passages programmés en 2 jours (1er déc. 08:19 UTC, 2 déc. 06:02 UTC) au lieu de toutes les 30 min ; les vidéos
