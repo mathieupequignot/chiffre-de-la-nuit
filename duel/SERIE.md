@@ -72,7 +72,7 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [ ] Nikola Jokić vs Shaquille O'Neal
 - [ ] Bill Russell vs Wilt Chamberlain
 - [ ] Steve Nash vs Jason Kidd
-- [ ] LeBron James vs Stephen Curry (4 Finales face à face ; lebron.png ET curry.png existent)
+- [x] LeBron James vs Stephen Curry — programmé mar. 8 déc. 2026, 20:00 (passé devant : 2 photos ; Shaq déjà dans les duels des 3 et 5 déc., SGA le 7 → pas Edwards-SGA le lendemain)
 - [x] Luka Dončić vs Shai Gilgeous-Alexander — programmé lun. 7 déc. 2026, 20:00 (passé devant : 2 photos, joueurs jamais vus dans un duel ; Shaq déjà dans les duels des 3 et 5 déc., Curry le 4)
 - [ ] Anthony Edwards vs Shai Gilgeous-Alexander (edwards.png ET sga.png existent)
 - [ ] Tim Duncan vs Kevin Garnett
@@ -81,6 +81,25 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 15 — LeBron vs Curry — programmé le mar. 8 déc. 2026, 20:00
+- Préparé automatiquement le dim. 6 déc. Passé devant Jokić-Shaq (1er non coché : Shaq déjà dans les duels des 3 et 5 déc., sans photo)
+  et devant Edwards-SGA (SGA dans le duel du lun. 7) : lebron.png ET curry.png existent. Curry revient 4 jours après Iverson-Curry (ven. 4) : acceptable.
+  Pas de nouvelle photo de joueur du programme dans top10/assets/.
+- LeBron = a (rouge 76ers 237,23,76 : il joue à Philadelphie, photo en maillot PHILA bleu), Curry = b (bleu Warriors 0,107,182) : bon contraste.
+- Accroche « tu » : « LeBron a marqué plus de seize mille points de plus que Curry… et pourtant, tu vas voir, le score va te surprendre ! »
+  (43 600+ − 26 806), hook_tag « +16 000 PTS… ET POURTANT ? ». cover_tag « CHOC AU SOMMET » (14 car., OK avec la chèvre).
+- Manches : points carrière « 43 600+ » vs « 26 800+ » (L), paniers à 3 pts « 2 500+ » vs « 4 290+ » (C), MVP 4 vs 2 (L), record en un match
+  61 vs 62 (C : 3 mars 2014 vs Charlotte / 3 janv. 2021 vs Portland), MVP des Finales 4 vs 1 (L), meilleur marqueur 1 vs 2 (C),
+  passes « 12 000+ » vs « 6 500+ » (L), Finales face à face 1 vs 3 (C : 2015, 2017, 2018 contre 2016) → 4-4.
+  Écartés : titres (4-4), All-Star (LeBron peut-être non sélectionné en 2026 : sa série de 21 s'arrête selon SI / EssentiallySports, non confirmé),
+  lancers francs (écart trop moqueur), All-NBA (2026 non relu).
+- Sources : olympics.com (43 766 au 4 déc.), BBR + theScore (duel 1), StatMuse (Curry : 26 806 pts, 4 291 3 pts, 6 782 passes),
+  Land of Basketball (comparaison Curry-LeBron, fin 2025-26), NBA.com + Arab News (2 500e 3 pts de LeBron, févr. 2025), SI + Fox/AP (61 pts),
+  NBA.com + Fox/AP + CNBC (Finales 2015-2018), duels 5, 6 et 9 pour le palmarès.
+- Appris : vidéo de 38,4 s à l'aperçu (haut de fourchette). Les planchers « + » ronds (« 2 500+ », « 6 500+ ») restent honnêtes quand la 2e source
+  est ancienne. La page Land of Basketball de comparaison était une copie de fin 2025-26 : bonne pour le palmarès, pas pour les totaux du jour.
+  WebFetch : Land of Basketball (saison 2027) refusé (robots), StatMuse « ask » parfois en erreur ; StatMuse (fiche joueur, career totals), olympics.com, NBA.com lisibles.
+- Résultats : à relever.
 ### Duel 14 — Dončić vs SGA — programmé le lun. 7 déc. 2026, 20:00
 - Préparé automatiquement le sam. 5 déc. Passé devant Jokić-Shaq (1er non coché : Shaq déjà dans les duels des 3 et 5 déc., Jokić le 1er),
   et devant LeBron-Curry (Curry le 4 déc.) : doncic.png ET sga.png existent, deux joueurs jamais vus dans un duel. Pas de nouvelle photo dans top10/assets/.
