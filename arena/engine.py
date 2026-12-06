@@ -89,7 +89,7 @@ def glass(c, box, alpha=1.0, accent=None, r=34):
         panel(c, [x0, y0, x0 + 14, y1], accent + (255,), alpha, r=7)
 
 
-def scaled_card(c, draw, cy_src=900, crop=(470, 1290), scale=0.8, cy_dst=1190, alpha=1.0, accent=None, pad=26):
+def scaled_card(c, draw, cy_src=900, crop=(470, 1440), scale=0.8, cy_dst=1190, alpha=1.0, accent=None, pad=26):
     """Dessine une carte « plein écran » (fonction draw(layer, cy)) sur un calque, la recadre et la réduit,
     puis la pose sur un panneau vitré entre le terrain et les sous-titres."""
     lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
