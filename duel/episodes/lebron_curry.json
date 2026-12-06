@@ -1,0 +1,59 @@
+{
+  "format": "duel",
+  "file": "duel_lebron_curry",
+  "players": {
+    "a": {"name": "LEBRON", "photo": "lebron.png", "nba_id": 2544, "color": [237, 23, 76]},
+    "b": {"name": "CURRY", "photo": "curry.png", "nba_id": 201939, "color": [0, 107, 182]}
+  },
+  "hook": "[excited] LeBron a marqué plus de seize mille points de plus que Curry… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "+16 000 PTS… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS EN CARRIÈRE", "a": "43 600+", "b": "26 800+", "count": false, "unit": "SAISON RÉGULIÈRE", "win": "a", "note": "LEBRON : RECORD DE L'HISTOIRE",
+     "voice": "Points en carrière : plus de quarante-trois mille pour LeBron. Point LeBron !"},
+    {"label": "PANIERS À 3 POINTS", "a": "2 500+", "b": "4 290+", "count": false, "unit": "EN CARRIÈRE", "win": "b", "note": "CURRY : RECORD DE L'HISTOIRE",
+     "voice": "Les paniers à trois points : plus de quatre mille deux cents pour Curry. Égalité !"},
+    {"label": "TITRES DE MVP", "a": "4", "b": "2", "win": "a",
+     "voice": "Les MVP : quatre contre deux. LeBron reprend la tête !"},
+    {"label": "RECORD EN UN MATCH", "a": "61", "b": "62", "unit": "POINTS", "win": "b", "note": "CURRY : 62 PTS CONTRE PORTLAND",
+     "voice": "Record en un match : soixante et un contre soixante-deux ! Deux partout !"},
+    {"label": "MVP DES FINALES", "a": "4", "b": "1", "win": "a",
+     "voice": "MVP des Finales : quatre pour LeBron, un pour Curry. Point LeBron !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "1", "b": "2", "unit": "FOIS N°1 EN NBA", "win": "b",
+     "voice": "Meilleur marqueur de la NBA : deux fois Curry, une fois LeBron. Trois partout !"},
+    {"label": "PASSES DÉCISIVES", "a": "12 000+", "b": "6 500+", "count": false, "unit": "EN CARRIÈRE", "win": "a",
+     "voice": "Les passes : plus de douze mille pour LeBron. Il repasse devant !"},
+    {"label": "FINALES FACE À FACE", "a": "1", "b": "3", "unit": "FINALES GAGNÉES", "win": "b", "note": "4 FINALES DE SUITE : 2015 À 2018",
+     "voice": "[excited] Dernière manche, leurs Finales face à face : trois victoires à une pour Curry… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "C'EST QUI LE MEILLEUR ? 👇",
+  "outro": "[surprised] Quatre partout ! Alors… LeBron ou Curry ? Dis-le en commentaire !",
+  "cover_tag": "CHOC AU SOMMET",
+  "caption": "LeBron ou Curry ? 8 stats, face à face 👑🎯 Quatre Finales de suite l'un contre l'autre… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇",
+  "yt_title": "LeBron vs Curry : 8 stats, qui gagne ? 🔥",
+  "hashtags": ["#NBA", "#LeBron", "#Curry", "#Sixers", "#Warriors", "#LeBronJames", "#StephenCurry", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "lebron": [
+      "https://www.basketball-reference.com/players/j/jamesle01.html",
+      "https://www.olympics.com/ioc/news/lebron-james-points-tracker-nba-all-time-top-scorer",
+      "https://www.statmuse.com/nba/player/james-1780",
+      "https://www.thescore.com/nba/news/3574278",
+      "https://www.nba.com/news/lebron-james-seventh-nba-player-2500-career-3-pointers",
+      "https://www.arabnews.com/node/2588701/amp",
+      "https://www.si.com/nba/2014/03/04/lebron-james-61-points-career-high-heat-bobcats",
+      "https://www.foxnews.com/sports/surreal-lebron-james-sets-career-high-heat-records-with-61-point-scoring-spree.amp",
+      "https://www.landofbasketball.com/player_comparison/stephen_curry_vs_lebron_james.htm"
+    ],
+    "curry": [
+      "https://www.statmuse.com/nba/ask/steph-career-totals",
+      "https://www.landofbasketball.com/player_comparison_rankings/all_time/stephen_curry_vs_lebron_james.htm",
+      "https://www.landofbasketball.com/player_comparison/stephen_curry_vs_lebron_james.htm"
+    ],
+    "finales": [
+      "https://www.nba.com/news/history-top-moments-warriors-cavaliers-four-straight-finals",
+      "https://www.foxnews.com/sports/warriors-sweep-cavs-for-3rd-nba-title-in-4-years",
+      "https://www.cnbc.com/2018/06/09/warriors-defeat-cavaliers-for-third-nba-title-in-four-years.html"
+    ],
+    "note": "Saison régulière, au 6 déc. 2026 (deux joueurs en activité → planchers « + »). Points : LeBron 43 628 (BBR, mi-nov.) puis 43 766 (olympics.com, 4 déc.) ; Curry 26 806 (StatMuse, blessé depuis le 12 nov.). 3 pts : Curry 4 291 (StatMuse, duels 6 et 9 : BBR + Wikipedia), LeBron 2 500e le 1er févr. 2025 (NBA.com + Arab News/AP) ; 2 559 fin 2024-25 (Land of Basketball). Passes : LeBron 12 081 au 13 nov. (BBR + theScore, duel 1) ; Curry 6 782 (StatMuse) et 6 599 (Land of Basketball, fin 2025-26). MVP 4 vs 2 et MVP des Finales 4 vs 1 : Land of Basketball + duels 5 et 9 (NBA.com, CBS). Record en un match : LeBron 61 le 3 mars 2014 vs Charlotte (SI + Fox/AP), Curry 62 le 3 janv. 2021 vs Portland (duels 6 et 9 : SI + StatMuse). Meilleur marqueur : Curry 2016 et 2021 (duel 9 : NBA.com + Land of Basketball), LeBron 2008 (duel 5). Finales : Warriors 2015, 2017, 2018, Cavaliers 2016 (NBA.com + Fox/AP + CNBC). Titres 4-4 écartés (égalité), All-Star écarté (sélection 2026 de LeBron non confirmée)."
+  }
+}
