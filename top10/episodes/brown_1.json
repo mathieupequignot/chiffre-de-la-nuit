@@ -1,0 +1,132 @@
+{
+  "file": "5_trucs_fous_brown",
+  "nba_id": "1627759",
+  "photo": "brown.png",
+  "color": [
+    0,
+    107,
+    182
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR JAYLEN BROWN"
+  ],
+  "header": "5 TRUCS FOUS SUR JAYLEN BROWN",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "J. BROWN"
+  ],
+  "cover_tag": "HUÉ PAR SES FANS",
+  "hook": "[excited] Hué par ses propres fans… et pourtant MVP des Finales ! Cinq trucs fous sur Jaylen Brown.",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Au lycée, il était capitaine… de l'équipe d'échecs ! Et en première année de fac, il suivait un cours de master.",
+      "visual": {
+        "type": "list",
+        "value": "UN CERVEAU",
+        "label": "AVANT LA NBA",
+        "items": [
+          "CAPITAINE AUX ÉCHECS",
+          "COURS DE MASTER EN 1RE ANNÉE",
+          "ÉTUDIANT À BERKELEY"
+        ]
+      },
+      "sources": [
+        "https://www.sfchronicle.com/sports/college/article/Cal-s-Jaylen-Brown-has-scholarly-ambitions-6878413.php",
+        "https://andscape.com/features/jaylen-brown-the-2016-nba-drafts-renaissance-man/"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. En 2023, Boston lui offre le plus gros contrat de l'histoire à l'époque : trois cent quatre millions de dollars !",
+      "visual": {
+        "type": "big",
+        "value": "304",
+        "unit": " M$",
+        "label": "RECORD DE L'HISTOIRE EN 2023",
+        "sub": "CONTRAT DE 5 ANS"
+      },
+      "sources": [
+        "https://www.nbcsports.com/nba/news/jaylen-brown-agrees-to-largest-contract-in-nba-history-with-celtics-five-years-304-million",
+        "https://www.pbs.org/newshour/arts/boston-celtics-jaylen-brown-agrees-to-5-year-supermax-deal-worth-up-to-304-million-the-biggest-in-nba-history"
+      ]
+    },
+    {
+      "voice": "Numéro trois. À vingt-deux ans, le célèbre MIT l'accueille dans son programme de fellows.",
+      "visual": {
+        "type": "versus",
+        "no": "JUSTE UN BASKETTEUR",
+        "yes": "FELLOW DU MIT ✓",
+        "sub": "MIT MEDIA LAB, 2019"
+      },
+      "sources": [
+        "https://news.mit.edu/2019/media-lab-directors-fellows-0701",
+        "https://nesn.com/2019/06/celtics-jaylen-brown-added-to-mits-directors-fellows-program/"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Cet été, après dix ans à Boston, il est échangé contre Paul George et quatre choix de draft. Le voilà coéquipier d'Embiid !",
+      "visual": {
+        "type": "list",
+        "value": "ÉCHANGÉ !",
+        "label": "JUILLET 2026 : PHILADELPHIE",
+        "items": [
+          "PAUL GEORGE À BOSTON",
+          "+ 4 CHOIX DE DRAFT",
+          "COÉQUIPIER D'EMBIID"
+        ]
+      },
+      "sources": [
+        "https://whyy.org/articles/jaylen-brown-philadelphia-76ers-paul-george/",
+        "https://www.aljazeera.com/news/2026/7/2/jaylen-brown-traded-to-philadelphia-76ers-from-boston-celtics",
+        "https://www.nba.com/sixers/news/76ers-acquire-5x-all-star-and-2x-all-nba-selection-jaylen-brown"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. Le soir de sa draft, en 2016, les fans des Celtics le huent ! Huit ans plus tard, il est MVP des Finales avec Boston.",
+      "visual": {
+        "type": "emoji",
+        "emoji": "😂",
+        "top": "HUÉ LE SOIR DE SA DRAFT",
+        "bottom": "PUIS MVP DES FINALES"
+      },
+      "sources": [
+        "https://africa.espn.com/nba/draft2016/story/_/id/16458663/2016-nba-draft-boston-celtics-select-jaylen-brown-no-3-overall-pick",
+        "https://www.cbssports.com/nba/news/jaylen-browns-journey-from-booed-celtics-draft-pick-to-franchise-star-culminates-with-2024-nba-finals-win",
+        "https://www.boston.com/sports/boston-celtics/2016/06/23/celtics-owner-fans-reaction-to-brown-pick-probably-the-worst-in-his-14-years"
+      ]
+    }
+  ],
+  "outro": "[excited] Qui a gagné l'échange : Boston ou Philly ? Dis-le en commentaire !",
+  "end": [
+    "QUI A GAGNÉ L'ÉCHANGE :",
+    "BOSTON OU PHILLY ?"
+  ],
+  "caption": "5 trucs fous sur Jaylen Brown 🤯 Le n°1 va te faire rire 😂\nQui a gagné l'échange : Boston ou Philly ? 👇",
+  "yt_title": "5 trucs fous sur Jaylen Brown 🤯",
+  "hashtags": [
+    "#NBA",
+    "#JaylenBrown",
+    "#Sixers",
+    "#76ers",
+    "#Celtics",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "ESPN",
+    "CBS Sports",
+    "NBC Sports",
+    "AP (PBS, WHYY, Al Jazeera)",
+    "NBA.com",
+    "MIT News",
+    "NESN",
+    "San Francisco Chronicle",
+    "Andscape",
+    "Boston.com"
+  ]
+}
