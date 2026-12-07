@@ -1,0 +1,1443 @@
+{
+ "file": "action_kawhi_2019",
+ "title": "Le tir aux 4 rebonds de Kawhi Leonard (match 7 contre les Sixers, 2019)",
+ "teams": {
+  "A": {
+   "code": "TOR",
+   "color": [
+    240,
+    240,
+    244
+   ],
+   "num": [
+    206,
+    17,
+    65
+   ],
+   "shorts": [
+    236,
+    236,
+    240
+   ]
+  },
+  "B": {
+   "code": "PHI",
+   "color": [
+    0,
+    95,
+    175
+   ],
+   "num": [
+    255,
+    255,
+    255
+   ],
+   "shorts": [
+    0,
+    80,
+    150
+   ]
+  }
+ },
+ "paint": [
+  186,
+  20,
+  58
+ ],
+ "floor_text": "PLAYOFFS NBA 2019",
+ "players": {
+  "kawhi": {
+   "team": "A",
+   "num": "2",
+   "label": "KAWHI",
+   "pos": [
+    2,
+    10
+   ]
+  },
+  "gasol": {
+   "team": "A",
+   "num": "33",
+   "label": "GASOL",
+   "pos": [
+    -26,
+    30
+   ]
+  },
+  "lowry": {
+   "team": "A",
+   "pos": [
+    -8,
+    13
+   ]
+  },
+  "siakam": {
+   "team": "A",
+   "pos": [
+    8,
+    22
+   ]
+  },
+  "t5": {
+   "team": "A",
+   "pos": [
+    -21,
+    4
+   ]
+  },
+  "simmons": {
+   "team": "B",
+   "num": "25",
+   "label": "SIMMONS",
+   "pos": [
+    0.5,
+    12.5
+   ]
+  },
+  "embiid": {
+   "team": "B",
+   "num": "21",
+   "label": "EMBIID",
+   "pos": [
+    6.5,
+    18.5
+   ]
+  },
+  "butler": {
+   "team": "B",
+   "num": "23",
+   "label": "BUTLER",
+   "pos": [
+    -8.5,
+    16
+   ]
+  },
+  "p4": {
+   "team": "B",
+   "pos": [
+    -18.5,
+    7
+   ]
+  },
+  "p5": {
+   "team": "B",
+   "pos": [
+    -21.5,
+    31
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "MATCH 7 · 90 – 90",
+   "big": "4,2 SECONDES",
+   "color": "yellow",
+   "voice": "[excited] Quatre secondes deux, match sept… et un ballon qui va rebondir quatre fois.",
+   "score": [
+    90,
+    90
+   ],
+   "clock": "0:04.2",
+   "cam": {
+    "from": [
+     [
+      -26,
+      66,
+      46
+     ],
+     [
+      -8,
+      20,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -12,
+      58,
+      38
+     ],
+     [
+      -7,
+      20,
+      2
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "kawhi",
+    "gasol"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "gasol",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "MAI 2019 · TORONTO – PHILADELPHIE",
+   "big": "90 – 90",
+   "color": "white",
+   "voice": "Mai 2019, Toronto contre Philadelphie. Jimmy Butler vient d'égaliser : quatre-vingt-dix partout.",
+   "score": [
+    90,
+    90
+   ],
+   "clock": "0:04.2",
+   "cam": {
+    "from": [
+     [
+      16,
+      64,
+      38
+     ],
+     [
+      -2,
+      18,
+      0
+     ],
+     1450
+    ],
+    "to": [
+     [
+      20,
+      58,
+      34
+     ],
+     [
+      -2,
+      19,
+      1
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "butler",
+    "kawhi",
+    "embiid"
+   ],
+   "glow": [
+    "butler"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "gasol",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "INB",
+   "small": "REMISE EN JEU DE GASOL",
+   "big": "SIMMONS COLLE",
+   "color": "red",
+   "voice": "Marc Gasol remet en jeu pour Kawhi Leonard. Ben Simmons le colle, loin du panier.",
+   "score": [
+    90,
+    90
+   ],
+   "clock": "0:04.2",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -34,
+      52,
+      30
+     ],
+     [
+      -10,
+      28,
+      2
+     ],
+     1450
+    ],
+    "to": [
+     [
+      -30,
+      48,
+      26
+     ],
+     [
+      -8,
+      29,
+      3
+     ],
+     1550
+    ]
+   },
+   "labels": [
+    "gasol",
+    "kawhi",
+    "simmons"
+   ],
+   "moves": {
+    "kawhi": {
+     "to": [
+      -4,
+      36
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "simmons": {
+     "to": [
+      -3,
+      32.5
+     ],
+     "p": [
+      0.05,
+      0.55
+     ]
+    },
+    "lowry": {
+     "to": [
+      -14,
+      23
+     ],
+     "p": [
+      0,
+      0.45
+     ]
+    },
+    "butler": {
+     "to": [
+      -12,
+      21
+     ],
+     "p": [
+      0.05,
+      0.5
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "gasol",
+     "h": 5,
+     "p": [
+      0,
+      0.45
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "gasol",
+     "to": "kawhi",
+     "apex": 3,
+     "p": [
+      0.45,
+      0.72
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "kawhi",
+     "h": 4.5,
+     "p": [
+      0.72,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE KAWHI",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Kawhi.",
+   "score": [
+    90,
+    90
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -14,
+      58,
+      22
+     ],
+     [
+      -3,
+      33,
+      4
+     ],
+     1500
+    ],
+    "to": [
+     [
+      -12,
+      54,
+      18
+     ],
+     [
+      -3,
+      33,
+      4
+     ],
+     1700
+    ]
+   },
+   "focus": [
+    "kawhi",
+    "simmons",
+    "embiid"
+   ],
+   "glow": [
+    "kawhi"
+   ],
+   "labels": [
+    "kawhi",
+    "simmons"
+   ],
+   "moves": {
+    "kawhi": {
+     "to": [
+      -1,
+      35
+     ],
+     "p": [
+      0,
+      1
+     ]
+    },
+    "simmons": {
+     "to": [
+      -0.5,
+      31.8
+     ],
+     "p": [
+      0,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kawhi"
+    }
+   ]
+  },
+  {
+   "cue": "DRIVE",
+   "small": "IL FONCE VERS LE COIN DROIT",
+   "big": "EMBIID ARRIVE",
+   "color": "red",
+   "voice": "Il fonce vers le coin droit… et Joel Embiid arrive sur lui.",
+   "score": [
+    90,
+    90
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -8,
+      48,
+      24
+     ],
+     [
+      6,
+      25,
+      3
+     ],
+     1450
+    ],
+    "to": [
+     [
+      -2,
+      42,
+      20
+     ],
+     [
+      11,
+      19,
+      3
+     ],
+     1500
+    ]
+   },
+   "focus": [
+    "kawhi",
+    "simmons",
+    "embiid"
+   ],
+   "labels": [
+    "kawhi",
+    "simmons",
+    "embiid"
+   ],
+   "moves": {
+    "kawhi": {
+     "to": [
+      14,
+      20
+     ],
+     "p": [
+      0,
+      0.9
+     ]
+    },
+    "simmons": {
+     "to": [
+      11,
+      23
+     ],
+     "p": [
+      0.05,
+      0.95
+     ]
+    },
+    "embiid": {
+     "to": [
+      13.5,
+      16.5
+     ],
+     "p": [
+      0.25,
+      0.95
+     ]
+    },
+    "siakam": {
+     "to": [
+      4,
+      14
+     ],
+     "p": [
+      0.3,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kawhi"
+    }
+   ]
+  },
+  {
+   "cue": "SHOT",
+   "small": "TIR EN RECULANT…",
+   "big": "AU BUZZER",
+   "color": "white",
+   "voice": "Tir en reculant, très haut, par-dessus Embiid… au buzzer.",
+   "score": [
+    90,
+    90
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      13,
+      37,
+      11
+     ],
+     [
+      11,
+      6,
+      7.5
+     ],
+     1200
+    ],
+    "to": [
+     [
+      12,
+      35,
+      11
+     ],
+     [
+      11,
+      6,
+      8
+     ],
+     1250
+    ]
+   },
+   "focus": [
+    "kawhi",
+    "embiid"
+   ],
+   "labels": [
+    "kawhi",
+    "embiid"
+   ],
+   "moves": {
+    "kawhi": {
+     "to": [
+      20.4,
+      6.2
+     ],
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    "embiid": {
+     "to": [
+      17.0,
+      7.4
+     ],
+     "p": [
+      0.03,
+      0.32
+     ]
+    },
+    "simmons": {
+     "to": [
+      2,
+      26
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "siakam": {
+     "to": [
+      -6,
+      14
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    }
+   },
+   "jumps": {
+    "kawhi": [
+     0.3,
+     0.6,
+     2.0
+    ],
+    "embiid": [
+     0.32,
+     0.6,
+     2.4
+    ]
+   },
+   "arms": {
+    "kawhi": [
+     0.28,
+     0.5
+    ],
+    "embiid": [
+     0.3,
+     0.62
+    ]
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kawhi",
+     "p": [
+      0,
+      0.28
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "kawhi",
+     "h": 8.2,
+     "p": [
+      0.28,
+      0.38
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "kawhi",
+     "hf": 8.8,
+     "to": [
+      0.25,
+      4.63,
+      10.45
+     ],
+     "apex": 10,
+     "p": [
+      0.38,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "BOUNCE",
+   "small": "LE BALLON TAPE LE CERCLE…",
+   "big": "UNE, DEUX, TROIS…",
+   "color": "yellow",
+   "voice": "Une fois… deux… trois… quatre…",
+   "score": [
+    90,
+    90
+   ],
+   "cut": true,
+   "cam": {
+    "from": [
+     [
+      15,
+      22,
+      14
+     ],
+     [
+      0,
+      5.3,
+      9.6
+     ],
+     1500
+    ],
+    "to": [
+     [
+      13,
+      20,
+      13
+     ],
+     [
+      0,
+      5.3,
+      9.6
+     ],
+     1600
+    ]
+   },
+   "labels": false,
+   "rim_shake": [
+    0,
+    0.95
+   ],
+   "sfx": [
+    [
+     "clang",
+     0.04
+    ],
+    [
+     "clang",
+     0.37
+    ],
+    [
+     "clang",
+     0.63
+    ],
+    [
+     "clang",
+     0.84
+    ]
+   ],
+   "steps": [
+    [
+     0.04,
+     "1",
+     [
+      -2.4,
+      4.6,
+      12.6
+     ]
+    ],
+    [
+     0.37,
+     "2",
+     [
+      -0.8,
+      4.6,
+      12.6
+     ]
+    ],
+    [
+     0.63,
+     "3",
+     [
+      0.8,
+      4.6,
+      12.6
+     ]
+    ],
+    [
+     0.84,
+     "4",
+     [
+      2.4,
+      4.6,
+      12.6
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "rimbounce",
+     "hops": [
+      2.4,
+      1.6,
+      1.0,
+      0.5
+     ],
+     "p": [
+      0.04,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS !",
+   "big": "92 – 90",
+   "color": "green",
+   "voice": "[excited] Dedans ! Quatre-vingt-douze, quatre-vingt-dix !",
+   "score": [
+    92,
+    90
+   ],
+   "clock": "0:00",
+   "cam": {
+    "from": [
+     [
+      0,
+      24,
+      15
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1600
+    ],
+    "to": [
+     [
+      0,
+      26,
+      16
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1450
+    ]
+   },
+   "labels": false,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "PAS UN HASARD",
+   "big": "SON ENDROIT",
+   "color": "yellow",
+   "voice": "Pas un hasard. Embiid est plus grand, alors Kawhi est allé chercher un endroit qu'il travaille.",
+   "score": [
+    92,
+    90
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      -2,
+      56,
+      76
+     ],
+     [
+      -2,
+      23,
+      0
+     ],
+     1150
+    ],
+    "to": [
+     [
+      -2,
+      54,
+      72
+     ],
+     [
+      -2,
+      23,
+      0
+     ],
+     1180
+    ]
+   },
+   "labels": [
+    "kawhi",
+    "embiid",
+    "gasol"
+   ],
+   "moves": {
+    "kawhi": {
+     "from": [
+      -4,
+      36
+     ],
+     "to": [
+      20.4,
+      6.2
+     ],
+     "p": [
+      0.12,
+      0.7
+     ]
+    },
+    "embiid": {
+     "from": [
+      6.5,
+      18.5
+     ],
+     "to": [
+      17.0,
+      7.4
+     ],
+     "p": [
+      0.3,
+      0.72
+     ]
+    },
+    "simmons": {
+     "from": [
+      -3,
+      32.5
+     ],
+     "to": [
+      2,
+      26
+     ],
+     "p": [
+      0.12,
+      0.75
+     ]
+    }
+   },
+   "arms": {
+    "kawhi": [
+     0.7,
+     0.82
+    ]
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       -26,
+       30
+      ],
+      [
+       -4,
+       36
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "pts": [
+      [
+       -4,
+       36
+      ],
+      [
+       6,
+       29
+      ],
+      [
+       14,
+       20
+      ],
+      [
+       20.4,
+       6.2
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0.12,
+      0.7
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.02,
+     "1 · REMISE",
+     [
+      -14,
+      40,
+      3
+     ]
+    ],
+    [
+     0.3,
+     "2 · LE COIN",
+     [
+      6,
+      32,
+      5
+     ]
+    ],
+    [
+     0.62,
+     "3 · TIR",
+     [
+      17,
+      15,
+      6
+     ]
+    ],
+    [
+     0.82,
+     "4 · 4 REBONDS",
+     [
+      2,
+      13,
+      3
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "pass",
+     "from": [
+      -26,
+      30,
+      5
+     ],
+     "to": "kawhi",
+     "apex": 3,
+     "p": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "kawhi",
+     "p": [
+      0.12,
+      0.7
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "kawhi",
+     "result": "make",
+     "apex": 9,
+     "p": [
+      0.7,
+      0.95
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "REC",
+   "small": "MATCH 7 · AU BUZZER",
+   "big": "UNE PREMIÈRE",
+   "color": "green",
+   "voice": "Le premier tir au buzzer de l'histoire qui gagne un match sept.",
+   "score": [
+    92,
+    90
+   ],
+   "clock": "FINAL",
+   "cam": {
+    "from": [
+     [
+      30,
+      30,
+      18
+     ],
+     [
+      18,
+      10,
+      4
+     ],
+     1500
+    ],
+    "to": [
+     [
+      28,
+      26,
+      14
+     ],
+     [
+      19,
+      9,
+      4
+     ],
+     1700
+    ]
+   },
+   "focus": [
+    "kawhi"
+   ],
+   "glow": [
+    "kawhi"
+   ],
+   "labels": [
+    "kawhi"
+   ],
+   "moves": {
+    "kawhi": {
+     "from": [
+      20.4,
+      6.2
+     ],
+     "to": [
+      18,
+      10
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "arms": {
+    "kawhi": [
+     0.1,
+     0.7
+    ]
+   },
+   "sfx": [
+    [
+     "roar",
+     0
+    ]
+   ]
+  },
+  {
+   "cue": "WIN",
+   "small": "QUELQUES SEMAINES PLUS TARD…",
+   "big": "1ER TITRE",
+   "color": "green",
+   "voice": "Toronto file en finale de conférence… puis décroche le premier titre de son histoire.",
+   "score": [
+    92,
+    90
+   ],
+   "clock": "FINAL",
+   "labels": false,
+   "confetti": true,
+   "celebrate": [
+    "kawhi",
+    "gasol",
+    "lowry",
+    "siakam",
+    "t5"
+   ],
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      60,
+      26
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      12,
+      56,
+      30
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ]
+   },
+   "moves": {
+    "kawhi": {
+     "to": [
+      -1,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "gasol": {
+     "to": [
+      -5,
+      32
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "lowry": {
+     "to": [
+      3,
+      33
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "siakam": {
+     "to": [
+      6,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "t5": {
+     "to": [
+      -3,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "simmons": {
+     "to": [
+      18,
+      14
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "embiid": {
+     "to": [
+      14,
+      8
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "butler": {
+     "to": [
+      -18,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "p4": {
+     "to": [
+      -10,
+      8
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "p5": {
+     "to": [
+      22,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "kawhi",
+     "h": 9
+    }
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "LE TIR LE PLUS FOU DE L'HISTOIRE ?",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Le tir le plus fou de l'histoire des playoffs : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    92,
+    90
+   ],
+   "cam": {
+    "from": [
+     [
+      -20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "kawhi"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "SHOT",
+  "p": 0.5,
+  "lines": [
+   "LE TIR QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "MATCH 7 · 90-90 · 4 REBONDS"
+ },
+ "caption": "Match 7, 90-90, 4,2 secondes… et un ballon qui rebondit 4 fois sur le cercle 😳 Le tir au buzzer de Kawhi Leonard contre les Sixers, playoffs NBA 2019 🏀\nLe tir le plus fou de l'histoire des playoffs : oui ou non ? 👇",
+ "yt_title": "Le tir aux 4 rebonds de Kawhi Leonard, match 7 en 2019 😳",
+ "hashtags": [
+  "#NBA",
+  "#KawhiLeonard",
+  "#Kawhi",
+  "#Raptors",
+  "#Sixers",
+  "#Embiid",
+  "#NBAPlayoffs",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "AP (6abc)",
+  "ESPN",
+  "NBA.com",
+  "CBC",
+  "Basketball-Reference",
+  "Slam",
+  "World Press Photo",
+  "Slate",
+  "CBS Sports",
+  "PBS"
+ ],
+ "sources": [
+  "https://6abc.com/post/leonard-hits-bouncer-at-buzzer-raptors-beat-76ers-in-game-7/5297162/",
+  "https://6abc.com/post/a-helluva-shot-inside-kawhi-leonards-historic-game-winner/5297266/",
+  "https://www.espn.com/nba/story/_/id/26735155/kawhi-ousts-sixers-unprecedented-shot",
+  "https://global.espn.com/nba/story/_/id/26734241/kawhi-leonard-historic-game-winner",
+  "https://www.nba.com/news/horry-scale-kawhi-leonard-historic-game-7-buzzer-beater",
+  "https://amp.cbc.ca/lite/story/1.5562847",
+  "https://Basketball-reference.com/boxscores/pbp/201905120TOR.html",
+  "https://slamonline.com/?p=533769",
+  "https://www.cbssports.com/nba/news/2019-nba-finals-kawhi-leonard-raptors-rejoice-celebrate-winning-first-championship-in-franchise-history",
+  "https://www.pbs.org/newshour/nation/toronto-raptors-capture-first-nba-title"
+ ]
+}

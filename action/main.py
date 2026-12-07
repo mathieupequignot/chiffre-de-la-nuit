@@ -148,7 +148,24 @@ def ball_state(pos, z, k, p):
         dst = RIM + ([0, 0, 0.6] if op.get("result", "make") == "make" else [-0.6, 0, 0.4])
         return arc(src, dst, op.get("apex", 9), u)
     if kind == "through": return lerp(RIM + [0, 0, 0.6], np.array([0, 5.25, op.get("floor", 2.0)]), u)
+    if kind == "rimbounce": return rim_bounce(op, u)
     return None
+
+
+def rim_contacts(op):
+    """Rebonds sur le cercle (`rimbounce`) : points de contact (alternés arrière/avant du cercle) et fractions de
+    l'opération où le ballon touche le fer — pour caler les « clang » et les étapes 1, 2, 3, 4."""
+    hops = op.get("hops", [2.4, 1.6, 1.0, 0.5])
+    pts = [RIM + [0.25 * (-1) ** j, (-0.62 if j % 2 == 0 else 0.62), 0.45] for j in range(len(hops))] + [RIM + [0, 0, 0.6]]
+    w = [math.sqrt(h) for h in hops]; cum = np.concatenate([[0], np.cumsum(w)]) / sum(w)
+    return pts, hops, cum
+
+
+def rim_bounce(op, u):
+    pts, hops, cum = rim_contacts(op)
+    j = min(len(hops) - 1, int(np.searchsorted(cum, u, side="right") - 1))
+    v = (u - cum[j]) / max(cum[j + 1] - cum[j], 1e-6)
+    return arc(pts[j], pts[j + 1], hops[j], v)
 
 
 # ---------------------------------------------------------------- textures (sol, tribunes)
@@ -396,7 +413,9 @@ def scoreboard(c, k):
     a_, b_ = S_["score"]; A, B = TEAM["A"], TEAM["B"]
     im = Image.new("RGBA", (560, 74), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     d.rounded_rectangle([0, 0, 559, 73], radius=18, fill=(12, 12, 16, 225))
-    d.rounded_rectangle([0, 0, 120, 73], radius=18, fill=A["color"] + (255,)); d.rectangle([60, 0, 120, 73], fill=A["color"] + (255,))
+    # une couleur très claire (maillot blanc) est assombrie, sinon le code blanc de l'équipe disparaît (TOR, GSW…)
+    acol = tuple(int(v * 0.4) for v in A["color"]) if sum(A["color"]) > 500 else A["color"]
+    d.rounded_rectangle([0, 0, 120, 73], radius=18, fill=acol + (255,)); d.rectangle([60, 0, 120, 73], fill=acol + (255,))
     bcol = tuple(int(v * 0.4) for v in B["color"]) if sum(B["color"]) > 500 else B["color"]
     d.rounded_rectangle([439, 0, 559, 73], radius=18, fill=bcol + (255,)); d.rectangle([439, 0, 500, 73], fill=bcol + (255,))
     for txt, x, s in [(A["code"], 60, 34), (f"{a_} – {b_}", 280, 44), (B["code"], 499, 34)]:
