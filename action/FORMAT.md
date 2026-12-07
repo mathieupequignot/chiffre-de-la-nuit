@@ -67,6 +67,10 @@ x = ±22 (jusqu'à y = 14), arc de rayon 23,75 ; raquette x ∈ [−8, 8], y ∈
   [x,y,z]]], `sfx` [["clang", p] | ["heartbeat"] | ["swish", p] | ["roar", p] | ["chord", p]].
 - Ballon : `{"do": "dribble"|"hold"|"pass"|"arc"|"shot"|"through"|"at", "p": [début, fin], …}` — `who`, `h`
   (hauteur de main), `from`/`to` (id de joueur, "rim" ou [x,y,z]), `apex`, `result` ("make"/"miss"), `at`.
+  `"rimbounce"` : rebonds sur le cercle, `hops` [hauteurs en pieds, une par rebond, ex. [2.4, 1.6, 1, 0.5]] ; le
+  ballon arrive au 1er contact (arrière du cercle, [0.25, 4.63, 10.45]) puis alterne arrière/avant et finit au
+  centre (enchaîner `through` à la scène suivante). Contacts à p ≈ 0, .34, .62, .84 de l'opération pour 4 rebonds
+  (caler `sfx` « clang » et `steps` 1, 2, 3, 4 dessus). `paint` [R,G,B] optionnel = couleur de la raquette.
 - Plans de caméra prêts : wide, wide_close, wide_left, wide_right, high_left, high_right, top, top_left, top_right,
   paint, rim, wing_left, wing_right, corner_left, corner_right, side_left, side_right, top_key, celebrate.
 - `cover` {`scene`, `p`, `lines` [2 lignes], `band`}, `caption`, `yt_title`, `hashtags`, `source_names`, `sources` (URLs).
@@ -77,7 +81,7 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] Michael Jordan, « The Last Shot », finale 1998 match 6 (interception sur Malone puis tir sur Russell) — mer. 2 déc. 2026
 - [x] LeBron James, le contre sur Iguodala, finale 2016 match 7 — jeu. 3 déc. 2026
 - [x] Kyrie Irving, le 3 points sur Curry, finale 2016 match 7 — dim. 6 déc. 2026
-- [ ] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers)
+- [x] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers) — mer. 9 déc. 2026
 - [ ] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5
 - [ ] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !)
 - [ ] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs)
@@ -92,6 +96,36 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 5 — Kawhi Leonard 2019 (le tir aux 4 rebonds) — programmé le mer. 9 déc. 2026, 20:00
+- Faits : 12 mai 2019, match 7 de demi-finale de conférence Est à Toronto (AP, NBA.com) ; lay-up de Jimmy Butler pour
+  90-90 à 4,2 s (AP, NBA.com, ESPN, Basketball-Reference) → `clock` 0:04.2 avant la remise en jeu ; remise en jeu de
+  Marc Gasol (NBA.com + ESPN/6abc) ; Simmons sur Kawhi, loin du panier (ESPN, 6abc, NBA.com) ; Kawhi part vers le
+  coin droit (AP + ESPN) ; Embiid arrive sur lui (ESPN « pursued him », 6abc, NBA.com) ; tir en reculant, très haut,
+  par-dessus Embiid (ESPN « fadeaway », « I knew I had to shoot it high » ; AP « high-arching… over Joel Embiid ») ;
+  au buzzer (ESPN, NBA.com, Basketball-Reference 0:00.0) ; 4 rebonds sur le cercle (NBA.com, CBC, ESPN) ; 92-90
+  (AP, ESPN) ; « plus grand, alors un endroit que je travaille » (ESPN ×2 + Slam) ; premier tir au buzzer gagnant
+  de l'histoire en match 7 (ESPN, AP, NBA.com) ; Toronto en finale de conférence puis 1er titre de son histoire
+  (AP ; CBS Sports + PBS).
+  Écartés : distance du tir (15 pieds pour Basketball-Reference, 21 pour ESPN) ; « dernier temps mort » de Toronto
+  (AP seul, absent du play-by-play) ; « Embiid quitte Siakam » (une seule origine, ESPN) ; Lowry 1re option (Nurse,
+  une source) ; détail des rebonds (haut de la planche pour AP) ; photo de Kawhi accroupi primée au World Press Photo
+  (vérifiée WPP + Slate, coupée pour rester sous 150 mots — piste pour un autre épisode) ; 41 points (coupé).
+  Couleurs : Toronto en blanc (domicile), Philadelphie en bleu — non trouvées noir sur blanc dans les sources ;
+  raquette rouge (`paint`).
+- Mise en scène : accroche sur « 4,2 s + un ballon qui va rebondir quatre fois » ; tir filmé depuis l'avant de la
+  ligne de fond (Kawhi et Embiid côte à côte, cercle à gauche) ; scène BOUNCE en gros plan sur le cercle, comptage
+  « Une fois… deux… trois… quatre… » calé sur les rebonds (étiquettes 1-2-3-4 + « clang ») : synchro parfaite à
+  l'aperçu. Miniature au lâcher du ballon au-dessus d'Embiid.
+- Améliorations testées : (1) moteur — opération ballon `rimbounce` (rebonds sur le cercle) pour le geste clé ;
+  (2) correctif — une équipe A en blanc avait son code (TOR) invisible dans le tableau de score : sa case est
+  maintenant assombrie comme celle de l'équipe B.
+- Durée : 39,9 s (130 mots) — dans la fourchette basse ; ne pas descendre sous 125 mots.
+- Résultats (Instagram, relevé du 7 déc.) : Kyrie 2016 = **77 likes, 0 commentaire** en un jour, meilleur post de la
+  semaine ; LeBron 2016 = 63/2 ; Jordan 1998 = 42/0 (mercredi soir). En comparaison : drills 11–57, « 5 trucs fous »
+  29–43, duels 25–42, chiffre de la nuit 1–40. Les 4 épisodes « action » restent en tête ; les commentaires restent
+  rares (0–2) malgré la question oui/non → piste : une question plus clivante ou nominative. Vues toujours
+  indisponibles (permission insights refusée).
+
 ### Épisode 4 — Kyrie Irving 2016 (le 3 points sur Curry) — programmé le dim. 6 déc. 2026, 12:30
 - Faits : 699-699 au cumul de la série au moment du temps mort (NBA.com + News 5 Cleveland) ; 89-89 (AP, Fox, WKYC,
   News 5) ; plus aucun panier depuis plus de trois minutes (Fox « over three and a half minutes », NBA.com « since the
