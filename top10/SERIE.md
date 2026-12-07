@@ -56,7 +56,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Rudy Gobert — gobert.png (ajouté le 14/11, Français ; épisode du ven. 4 déc. 2026)
 - [x] Ja Morant — morant.png (ajouté le 14/11 ; épisode du mar. 8 déc. 2026 ; Trail Blazers depuis le 29/06/2026 → `color` Blazers dans le JSON)
 - [x] Devin Booker — booker.png (ajouté le 14/11 ; épisode du mer. 9 déc. 2026)
-- [ ] Jaylen Brown — brown.png (ajouté le 14/11)
+- [x] Jaylen Brown — brown.png (ajouté le 14/11 ; épisode du ven. 11 déc. 2026 ; 76ers depuis juillet 2026 → `color` Sixers dans le JSON)
 - [ ] Trae Young — trae.png (ajouté le 14/11)
 - [ ] Jalen Brunson — brunson.png (ajouté le 14/11)
 - [ ] Donovan Mitchell — mitchell.png (ajouté le 14/11)
@@ -117,6 +117,35 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 18 — Jaylen Brown (« 5 trucs fous sur Jaylen Brown ») — programmé le ven. 11 déc. 2026, 12:30
+- Choix du joueur : **Brown**, 1er non coché du programme (pas de vote en cours). Créneau : mer. 9/12 pris (Booker) → ven. 11/12.
+  Équipe vérifiée : **76ers** (échangé contre Paul George + 4 choix de draft, accord du 1/07/2026 : WHYY/AP, Al Jazeera/AP,
+  NBA.com Sixers 6/07 ; journal de match ESPN 2026-27 avec Philadelphie, dernier match le 25/11, blessé depuis
+  (ischio/genou selon PhillyVoice, Bleacher Report : non utilisé dans la vidéo)). La photo le montre en maillot Celtics :
+  OK (cf. Giannis, Morant). Couleur Sixers via `color` [0,107,182] (TEAM non modifiée). `nba_id` = 1627759 (NBA direct).
+- Faits : capitaine de l'équipe d'échecs du lycée (Wheeler, Géorgie) + cours de niveau master dès sa 1re année à Cal
+  (SF Chronicle 2016, Andscape) ; supermax de 304 M$ en 2023, plus gros contrat de l'histoire à l'époque (NBC Sports,
+  PBS/AP) ; Director's Fellow du MIT Media Lab à 22 ans en 2019 (MIT News, NESN) ; échange à Philadelphie, coéquipier
+  d'Embiid (WHYY/AP, Al Jazeera, NBA.com) ; n°1 : hué par les fans des Celtics à la soirée draft du TD Garden en 2016,
+  MVP des Finales 2024 avec Boston (ESPN, CBS Sports, Boston.com : « probablement la pire réaction » d'après Grousbeck).
+  Écartés : visite payée de sa poche à Cal et regards « comme s'il s'était trompé de salle » au cours d'échecs (une seule
+  source chacun : Andscape), langues apprises (sources vagues).
+- Amélioration testée (1) : **2e mesure de la question de fin « A ou B » liée à un fait de la vidéo ET à l'actu**
+  (« Qui a gagné l'échange : Boston ou Philly ? », le n°2), comme Morant (mar. 8/12) ; **pas** de question au milieu
+  (pour isoler l'effet testé sur Booker, mer. 9/12). Pourquoi : Tatum (débat « X ou Y » relié au n°3) = **1er commentaire
+  de la série depuis Durant** ; GoFaceless (MAJ 17/10/2026) : tester une seule variable et publier plusieurs exemples
+  avant de trancher. Accroche « affirmation choc » (« Hué par ses propres fans… et pourtant MVP des Finales ! ») et
+  hashtags mixtes conservés. Le n°2 rappelle l'épisode Embiid (coéquipier) : lien entre épisodes de la série.
+- Tendances relevées : Virlo listicles sport toujours au 19/11 (rien de neuf : voix off sans visage 25,2 % > face caméra,
+  texte dès la 1re image) ; GoFaceless : vues TikTok −31 % sur un an (Metricool), juger une vidéo par rapport à la même
+  série. Pas de changement de gabarit ni de code.
+- Stats Instagram (7 déc. ~14:15, 458 abonnés) : **Tatum 29 / 1** en ~2 h (meilleur départ de la série, 1er commentaire
+  depuis Durant), Embiid **43 / 0** (2 j) ; action Kyrie 2016 **77 / 0** (1 j, record du compte) ; duel Wemby-Shaq 35 / 0 ;
+  drills 11–57 ; chiffre Wemby 40, autres 2–3. → la série tient 29–43 likes et l'« action » reste le format n°1.
+- Rendu (arène) : **38,8 s** (143 mots de voix), aucun débordement, pion visible, cartes complètes (3 cases des listes),
+  emoji 😂 bien rendu, avatar centré. Miniature OK (« HUÉ PAR SES FANS » ne touche pas l'emoji, nom « J. BROWN »).
+- Photos : il reste **3** joueurs non traités avec photo (Trae, Brunson, Mitchell). Mathieu a déjà été prévenu le 6/12
+  (notification) → pas de relance cette fois ; relancer à partir du 13/12 si aucune nouvelle photo n'est arrivée.
 ### Épisode 17 — Booker (« 5 trucs fous sur Booker ») — programmé le mer. 9 déc. 2026, 12:30
 - Choix du joueur : **Booker**, 1er non coché du programme (pas de vote en cours). Équipe vérifiée : **Suns** (NBA.com Suns,
   20/11/2026 : 24,8 pts de moyenne, Phoenix 7-7 ; CBS, journal de match 2026-27 : 23 pts à Utah le 29/11). Couleur Suns
