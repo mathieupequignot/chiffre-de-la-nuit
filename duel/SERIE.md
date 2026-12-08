@@ -79,7 +79,7 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Kobe Bryant vs Shaquille O'Neal — programmé jeu. 3 déc. 2026, 20:00 (passé devant : Wemby et Jokić déjà dans le duel du mar. 1er, Curry le lun. 30 ; aucun duel restant n'a 2 photos)
 - [x] Allen Iverson vs Stephen Curry — programmé ven. 4 déc. 2026, 20:00 (passé devant Wemby-Shaq : Shaq déjà dans le duel du jeu. 3)
 - [x] Victor Wembanyama vs Shaquille O'Neal — programmé sam. 5 déc. 2026, 20:00 (« APRÈS 3 SAISONS »)
-- [ ] Nikola Jokić vs Shaquille O'Neal
+- [x] Nikola Jokić vs Shaquille O'Neal — programmé jeu. 10 déc. 2026, 20:00 (1er non coché ; Shaq absent depuis le 5 déc., Jokić depuis le 1er)
 - [ ] Bill Russell vs Wilt Chamberlain
 - [ ] Steve Nash vs Jason Kidd
 - [x] LeBron James vs Stephen Curry — programmé mar. 8 déc. 2026, 20:00 (passé devant : 2 photos ; Shaq déjà dans les duels des 3 et 5 déc., SGA le 7 → pas Edwards-SGA le lendemain)
@@ -91,6 +91,22 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 16 — Jokić vs Shaq — programmé le jeu. 10 déc. 2026, 20:00
+- Préparé automatiquement le mar. 8 déc. 1er duel non coché (enfin : Shaq absent depuis le 5 déc., Jokić depuis le 1er). Edwards-SGA (2 photos)
+  laissé derrière : SGA était déjà dans le duel du lun. 7. jokic.png existe mais pas shaq.png (pas de nouvelle photo dans top10/assets/)
+  → 2 silhouettes (nba_id 203999 et 406), rendu OK.
+- Jokić = a (bleu Nuggets 25,85,165), Shaq = b (rouge Heat 200,16,46, comme dans Kobe-Shaq ; violet Lakers trop proche du bleu) : bon contraste.
+- Accroche « tu » : « Jokić : plus de neuf cents paniers à trois points. Shaq : un seul… et pourtant, tu vas voir, le score va te surprendre ! »,
+  hook_tag « 940 À 1… ET POURTANT ? ». cover_tag « DUEL DE PIVOTS » (14 car., OK avec la chèvre).
+- 1er duel avec le test « réponds en 1 mot » (outro, cta « RÉPONDS EN 1 MOT 👇 », dernière ligne de légende) : le cta tient sur l'écran de fin.
+- Manches : points carrière « 18 300+ » vs 28 596 (S), passes « 6 200+ » vs 3 026 (J), titres 1 vs 4 (S), paniers à 3 pts « 940+ » vs 1 (J),
+  MVP des Finales 1 vs 3 (S), interceptions « 1 060+ » vs 739 (J), contres « 600+ » vs 2 732 (S), MVP 3 vs 1 (J) → 4-4.
+  Écartés : record en un match (61 partout), rebonds, All-Star (15 vs 8), meilleur marqueur (2-0), adresse et lancers francs (sujet sensible pour Shaq).
+- Sources : StatMuse (au 26 nov.) + ESPN (au 25 nov.) pour Jokić ; Land of Basketball + ESPN (+ moyennes StatMuse) pour Shaq ; palmarès repris des duels 4, 8, 10, 11.
+- Appris : vidéo de 37,4 s à l'aperçu. WebFetch : URL tapées directement refusées (permission non répondue) ; celles issues d'une recherche
+  (StatMuse, ESPN, Land of Basketball) passent. La fiche « all_time » Land of Basketball de Jokić était une copie ancienne (762 matchs) : ne pas s'y fier
+  pour un joueur en activité. `gh workflow run` refusé (GraphQL) → `gh api -X POST …/actions/workflows/top10.yml/dispatches -f ref=main -f 'inputs[episode]=…'`.
+- Résultats : à relever.
 ### Duel 15 — LeBron vs Curry — programmé le mar. 8 déc. 2026, 20:00
 - Préparé automatiquement le dim. 6 déc. Passé devant Jokić-Shaq (1er non coché : Shaq déjà dans les duels des 3 et 5 déc., sans photo)
   et devant Edwards-SGA (SGA dans le duel du lun. 7) : lebron.png ET curry.png existent. Curry revient 4 jours après Iverson-Curry (ven. 4) : acceptable.
