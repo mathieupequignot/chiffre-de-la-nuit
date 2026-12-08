@@ -1,0 +1,50 @@
+{
+  "format": "duel",
+  "file": "duel_jokic_shaq",
+  "players": {
+    "a": {"name": "JOKIĆ", "nba_id": 203999, "color": [25, 85, 165]},
+    "b": {"name": "SHAQ", "nba_id": 406, "color": [200, 16, 46]}
+  },
+  "hook": "[excited] Jokić : plus de neuf cents paniers à trois points. Shaq : un seul… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "940 À 1… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS EN CARRIÈRE", "a": "18 300+", "b": "28 596", "count": false, "unit": "SAISON RÉGULIÈRE", "win": "b",
+     "voice": "Points en carrière : vingt-huit mille six cents pour Shaq. Point Shaq !"},
+    {"label": "PASSES DÉCISIVES", "a": "6 200+", "b": "3 026", "count": false, "unit": "EN CARRIÈRE", "win": "a",
+     "voice": "Les passes : plus du double pour Jokić. Égalité !"},
+    {"label": "TITRES NBA", "a": "1", "b": "4", "win": "b",
+     "voice": "Les titres : quatre bagues contre une. Shaq reprend la tête !"},
+    {"label": "PANIERS À 3 POINTS", "a": "940+", "b": "1", "count": false, "unit": "EN CARRIÈRE", "win": "a",
+     "voice": "Les paniers à trois points : plus de neuf cents… contre un seul ! Deux partout !"},
+    {"label": "MVP DES FINALES", "a": "1", "b": "3", "win": "b", "note": "SHAQ : 2000, 2001 ET 2002",
+     "voice": "Les MVP des Finales : trois pour Shaq. Il repasse devant !"},
+    {"label": "INTERCEPTIONS", "a": "1 060+", "b": "739", "count": false, "unit": "EN CARRIÈRE", "win": "a",
+     "voice": "Les interceptions : plus de mille pour Jokić. Trois partout !"},
+    {"label": "CONTRES", "a": "600+", "b": "2 732", "count": false, "unit": "EN CARRIÈRE", "win": "b",
+     "voice": "Les contres : plus de quatre fois plus pour Shaq. Point Shaq !"},
+    {"label": "TITRES DE MVP", "a": "3", "b": "1", "win": "a", "note": "JOKIĆ : 2021, 2022 ET 2024",
+     "voice": "[excited] Dernière manche, les MVP : trois pour Jokić, un pour Shaq… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Jokić ou Shaq ?",
+  "cover_tag": "DUEL DE PIVOTS",
+  "caption": "Jokić ou Shaq ? 8 stats, face à face 🃏💪 Le génie de Denver contre la force de la nature… et le score final va faire débat 😳\nRéponds en 1 mot : Jokić ou Shaq ? 👇",
+  "yt_title": "Jokić vs Shaq : 8 stats, qui gagne ? 🃏💪",
+  "hashtags": ["#NBA", "#Jokic", "#Shaq", "#NikolaJokic", "#ShaquilleONeal", "#Nuggets", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "jokic": [
+      "https://www.statmuse.com/nba/ask/jokic-career-totals",
+      "https://www.espn.com/nba/player/stats/_/id/3112335",
+      "https://www.nba.com/news/2025-2026-regular-season-awards",
+      "https://www.denvergazette.com/2026/01/19/nikola-jokic-named-starter-for-nba-all-star-game-nuggets-stars-eighth-selection/"
+    ],
+    "shaq": [
+      "https://www.landofbasketball.com/nba_players_rankings/all_time/shaquille_oneal.htm",
+      "https://www.espn.com/nba/player/stats/_/id/614",
+      "https://www.statmuse.com/nba/ask/shaq-totals",
+      "https://basketball.realgm.com/player/wd/Summary/755"
+    ],
+    "note": "Saison régulière, carrière entière. Jokić (en activité, Nuggets) : planchers vérifiés fin nov. 2026 — StatMuse (826 matchs, au 26 nov.) : 18 403 pts, 6 223 passes, 1 065 interceptions, 604 contres, 946 paniers à 3 pts ; ESPN (825 matchs, au 25 nov.) : 18 385, 6 218, 1 064, 604, 945. Shaq (retraité) : 28 596 pts, 3 026 passes, 739 interceptions, 2 732 contres, 1 panier à 3 pts (1/22) — Land of Basketball + ESPN (+ moyennes StatMuse cohérentes sur 1 207 matchs). Palmarès déjà vérifiés par 2 sources aux duels précédents : Shaq 4 titres (2000, 2001, 2002, 2006), 3 MVP des Finales (2000-2002), 1 MVP (2000) (StatMuse + RealGM, duels 4 et 11) ; Jokić 1 titre et 1 MVP des Finales (2023), 3 MVP (2021, 2022, 2024 ; SGA MVP 2025 et 2026, titre 2026 : Knicks) (NBA.com + AP, duels 8 et 10). Écartés : record en un match (61 partout), rebonds, All-Star (15 vs 8), meilleur marqueur (2-0), adresse et lancers francs (sujet sensible pour Shaq)."
+  }
+}
