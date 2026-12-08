@@ -396,5 +396,33 @@
   "titre": "Wemby vs Shaq après 3 saisons : 8 stats, qui gagne ? 👽",
   "accroche": "Wemby ou Shaq après 3 saisons ? 8 stats, face à face 👽🦍 Le score final va faire débat 😳",
   "vues": {}
+ },
+ "chiffre_2026-12-06": {
+  "date": "2026-12-06",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Ausar Thompson : 18 pts, 13 reb, 10 pd cette nuit",
+  "accroche": "Triple-double pour Thompson, et quel triple-double ! 🤯",
+  "vues": {
+   "youtube": 877
+  }
+ },
+ "action_kyrie_2016": {
+  "date": "2026-12-06",
+  "heure": "12:30",
+  "format": "action",
+  "titre": "Le 3 points de Kyrie Irving sur Curry, finale NBA 2016 😳",
+  "accroche": "699 points partout après 7 matchs de finale… et Kyrie Irving face à Stephen Curry 😳 Le 3 points qui a offert le titre à Cleveland, finale NBA 2016 🏀",
+  "vues": {}
+ },
+ "drill_two-ball-alterne": {
+  "date": "2026-12-06",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Ta main faible ne suit pas ? Exercice basket : Two-Ball · Al",
+  "accroche": "Ta main faible ne suit pas ? 🏀 Two-ball alterné : un ballon dans chaque main, quand l'un touche le sol l'autre est en haut. 👇",
+  "vues": {
+   "youtube": 193
+  }
  }
 }
