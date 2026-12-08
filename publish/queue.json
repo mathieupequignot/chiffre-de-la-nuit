@@ -26,32 +26,6 @@
   "reported": true
  },
  {
-  "key": "duel_duel_wemby_shaq",
-  "video": "duel_duel_wemby_shaq.mp4",
-  "cover": "duel_duel_wemby_shaq.jpg",
-  "instagram": "Wemby ou Shaq après 3 saisons ? 8 stats, face à face 👽🦍 Le score final va faire débat 😳\nC'est qui le plus fort pour toi ? 👇\n\nAbonne-toi pour le prochain duel 🔔\n\n#NBA #Wembanyama #Wemby #Shaq #ShaquilleONeal #Spurs #OrlandoMagic #basketball #NBAFrance #basket",
-  "yt_title": "Wemby vs Shaq après 3 saisons : 8 stats, qui gagne ? 👽 #Shorts",
-  "yt_desc": "Wemby ou Shaq après 3 saisons ? 8 stats, face à face 👽🦍 Le score final va faire débat 😳\nC'est qui le plus fort pour toi ? 👇\n\n#Shorts #NBA #Wembanyama #Wemby #Shaq #ShaquilleONeal #Spurs #OrlandoMagic #basketball #NBAFrance #basket",
-  "at": "2026-12-05T20:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Wemby ou Shaq après 3 saisons ? 8 stats, face à face 👽🦍 Le score final va faire débat 😳\nC'est qui le plus fort pour toi ? 👇\n\n#NBA #Wembanyama #Wemby #Shaq #ShaquilleONeal #Spurs #OrlandoMagic #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_wemby_shaq_discord.mp4",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7715896735041832982",
-   "instagram": "17957579997325861",
-   "facebook": "1758145555282250",
-   "youtube": "lBc9zc2G_M4"
-  },
-  "tiktok_sent": true,
-  "reported": true
- },
- {
   "key": "action_kyrie_2016",
   "video": "action_kyrie_2016.mp4",
   "cover": "action_kyrie_2016.jpg",
@@ -201,9 +175,22 @@
   "yt_desc": "LeBron ou Curry ? 8 stats, face à face 👑🎯 Quatre Finales de suite l'un contre l'autre… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #LeBron #Curry #Sixers #Warriors #LeBronJames #StephenCurry #basketball #NBAFrance #basket",
   "at": "2026-12-08T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "LeBron ou Curry ? 8 stats, face à face 👑🎯 Quatre Finales de suite l'un contre l'autre… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #LeBron #Curry #Sixers #Warriors #LeBronJames #StephenCurry #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_lebron_curry_discord.mp4"
+  "discord_video": "duel_duel_lebron_curry_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7717010155778361366",
+   "instagram": "18182779130112279",
+   "facebook": "1908569983911900",
+   "youtube": "FYyKFKwsPYQ"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "chiffre_2026-12-07",
