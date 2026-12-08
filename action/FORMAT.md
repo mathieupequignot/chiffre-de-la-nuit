@@ -70,7 +70,7 @@ x = ±22 (jusqu'à y = 14), arc de rayon 23,75 ; raquette x ∈ [−8, 8], y ∈
   `"rimbounce"` : rebonds sur le cercle, `hops` [hauteurs en pieds, une par rebond, ex. [2.4, 1.6, 1, 0.5]] ; le
   ballon arrive au 1er contact (arrière du cercle, [0.25, 4.63, 10.45]) puis alterne arrière/avant et finit au
   centre (enchaîner `through` à la scène suivante). Contacts à p ≈ 0, .34, .62, .84 de l'opération pour 4 rebonds
-  (caler `sfx` « clang » et `steps` 1, 2, 3, 4 dessus). `paint` [R,G,B] optionnel = couleur de la raquette.
+  (caler `sfx` « clang » et `steps` 1, 2, 3, 4 dessus). `paint` [R,G,B] optionnel = couleur de la raquette ; `center` [R,G,B] optionnel = rond central rempli (le « logo », sans logo).
 - Plans de caméra prêts : wide, wide_close, wide_left, wide_right, high_left, high_right, top, top_left, top_right,
   paint, rim, wing_left, wing_right, corner_left, corner_right, side_left, side_right, top_key, celebrate.
 - `cover` {`scene`, `p`, `lines` [2 lignes], `band`}, `caption`, `yt_title`, `hashtags`, `source_names`, `sources` (URLs).
@@ -82,7 +82,7 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] LeBron James, le contre sur Iguodala, finale 2016 match 7 — jeu. 3 déc. 2026
 - [x] Kyrie Irving, le 3 points sur Curry, finale 2016 match 7 — dim. 6 déc. 2026
 - [x] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers) — mer. 9 déc. 2026
-- [ ] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5
+- [x] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5 — jeu. 10 déc. 2026
 - [ ] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !)
 - [ ] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs)
 - [ ] Reggie Miller, 8 points en 9 secondes au Madison Square Garden, 1995
@@ -96,6 +96,32 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 6 — Damian Lillard 2019 (le tir du logo contre OKC) — programmé le jeu. 10 déc. 2026, 12:30
+- Faits : 23 avril 2019, match 5 du 1er tour à Portland (AP via Fox News) ; 115-115 (CBS, Yahoo, B/R) ; lay-up raté de
+  Westbrook à 18,3 s → `clock` 0:18.3 (ESPN + AP) ; OKC menait de 15 points dans le dernier quart (ESPN, AP, Yahoo) ;
+  série « tendue » (ESPN « contentious » + Lillard dans Yahoo « a lot of back and forth, a lot of talk ») ; Lillard
+  laisse filer le temps près du logo (ESPN « held his dribble near the logo », CBS « waited until the last second »,
+  Yahoo « logo area ») ; Paul George en défense (ESPN + Bleacher Report) ; pas de recul (CBS + B/R) ; 37 pieds ≈ 11 m
+  (ESPN, AP, Sky, Yahoo) ; au buzzer, 118-115 (AP, CBS, Sky) ; il se retourne et fait au revoir au banc d'OKC (ESPN,
+  AP, Sky, B/R) ; série 4-1 (AP, Sky, CBS) ; 50 points, record du club en playoffs (AP + Yahoo) ; 2014 : déjà un
+  3 points au buzzer qui élimine Houston (ESPN 2019 + SI 2014) ; Paul George « bad shot » (AP + Sky).
+  Écartés : « pas de temps mort » et « franchit le milieu à 10 s » (ESPN seul) ; chrono et score du +15 (7:55 pour
+  ESPN, 105-90 à 7:45 pour AP) → score 115-115 laissé affiché ; 10 trois points (AP + Sky, coupé pour la durée) ;
+  0,9 s en 2014 (une seule source lue) ; 8/12 à plus de 30 pieds (Second Spectrum via ESPN seul) ; Nurkic sur le banc ;
+  « Dame Time » ; couleurs des maillots (Portland en blanc, OKC en bleu — non vérifié noir sur blanc).
+- Mise en scène : premier tir pris loin du panier → le lay-up de Westbrook est joué au même panier puis coupe (`cut`),
+  et Lillard remonte depuis l'autre moitié jusqu'au rond central ; tir filmé de trois-quarts arrière gauche (Lillard
+  et George côte à côte, panier à gauche, arc du ballon abaissé `apex` 8 pour rester sous les titres) ; plan de profil
+  abandonné (pions minuscules). Question de débat nominative et clivante : « Paul George a dit "mauvais tir". Il avait
+  raison : oui ou non ? » (piste du carnet : les duels « c'est qui le meilleur » font 7 commentaires).
+- Amélioration testée : moteur — champ `center` (rond central rempli d'une couleur unie, ici rouge foncé) pour rendre
+  « le logo » lisible sans logo. Un noir plein écrasait l'image → rouge foncé proche de la raquette.
+- Durée : 39,7 s (135 mots) — juste au-dessus du minimum ; viser 140+ mots la prochaine fois.
+- Résultats (Instagram, relevé du 8 déc.) : Kyrie 2016 = **79 likes, 0 commentaire** ; à côté, « 5 trucs fous » Tatum =
+  87/1 (nouveau record du compte), duel Doncic–SGA = 62/7 (le plus commenté), duel Wemby–Shaq 36/0, drills 8–11,
+  chiffre de la nuit 3–4. Les « action » restent dans le haut du panier mais ne font toujours pas commenter ; Kawhi
+  pas encore publié (mer. 9 déc.). Vues toujours indisponibles (permission insights refusée).
+
 ### Épisode 5 — Kawhi Leonard 2019 (le tir aux 4 rebonds) — programmé le mer. 9 déc. 2026, 20:00
 - Faits : 12 mai 2019, match 7 de demi-finale de conférence Est à Toronto (AP, NBA.com) ; lay-up de Jimmy Butler pour
   90-90 à 4,2 s (AP, NBA.com, ESPN, Basketball-Reference) → `clock` 0:04.2 avant la remise en jeu ; remise en jeu de
