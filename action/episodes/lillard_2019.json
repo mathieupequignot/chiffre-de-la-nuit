@@ -1,0 +1,1486 @@
+{
+ "file": "action_lillard_2019",
+ "title": "Le tir de Damian Lillard au buzzer contre OKC (playoffs 2019, match 5)",
+ "teams": {
+  "A": {
+   "code": "POR",
+   "color": [
+    240,
+    240,
+    244
+   ],
+   "num": [
+    206,
+    17,
+    47
+   ],
+   "shorts": [
+    236,
+    236,
+    240
+   ]
+  },
+  "B": {
+   "code": "OKC",
+   "color": [
+    0,
+    90,
+    170
+   ],
+   "num": [
+    255,
+    255,
+    255
+   ],
+   "shorts": [
+    0,
+    76,
+    150
+   ]
+  }
+ },
+ "paint": [
+  190,
+  30,
+  45
+ ],
+ "center": [
+  150,
+  32,
+  42
+ ],
+ "floor_text": "PLAYOFFS NBA 2019",
+ "players": {
+  "lillard": {
+   "team": "A",
+   "num": "0",
+   "label": "LILLARD",
+   "pos": [
+    2,
+    58
+   ]
+  },
+  "mccollum": {
+   "team": "A",
+   "pos": [
+    -18,
+    26
+   ]
+  },
+  "b3": {
+   "team": "A",
+   "pos": [
+    18,
+    20
+   ]
+  },
+  "b4": {
+   "team": "A",
+   "pos": [
+    3,
+    10
+   ]
+  },
+  "b5": {
+   "team": "A",
+   "pos": [
+    -12,
+    12
+   ]
+  },
+  "george": {
+   "team": "B",
+   "num": "13",
+   "label": "PAUL GEORGE",
+   "pos": [
+    1,
+    52
+   ]
+  },
+  "westbrook": {
+   "team": "B",
+   "num": "0",
+   "label": "WESTBROOK",
+   "pos": [
+    -8,
+    40
+   ]
+  },
+  "o3": {
+   "team": "B",
+   "pos": [
+    15,
+    25
+   ]
+  },
+  "o4": {
+   "team": "B",
+   "pos": [
+    -3,
+    14
+   ]
+  },
+  "o5": {
+   "team": "B",
+   "pos": [
+    -15,
+    18
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "115 – 115 · IL RESTE",
+   "big": "18 SECONDES",
+   "color": "yellow",
+   "voice": "[excited] Cent-quinze partout, dix-huit secondes… et Damian Lillard va tirer de beaucoup trop loin.",
+   "score": [
+    115,
+    115
+   ],
+   "clock": "0:18.3",
+   "cam": {
+    "from": [
+     [
+      -26,
+      78,
+      40
+     ],
+     [
+      0,
+      40,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -12,
+      72,
+      32
+     ],
+     [
+      0,
+      42,
+      2
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "lillard",
+    "george"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "lillard"
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "AVRIL 2019 · PLAYOFFS",
+   "big": "UNE SÉRIE TENDUE",
+   "color": "white",
+   "voice": "Avril 2019, Portland contre Oklahoma City, une série très tendue.",
+   "score": [
+    115,
+    115
+   ],
+   "cam": {
+    "from": [
+     [
+      20,
+      76,
+      44
+     ],
+     [
+      0,
+      30,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      24,
+      70,
+      40
+     ],
+     [
+      0,
+      30,
+      0
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "lillard",
+    "george",
+    "westbrook"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "lillard"
+    }
+   ]
+  },
+  {
+   "cue": "LEAD",
+   "small": "DANS LE DERNIER QUART",
+   "big": "OKC +15",
+   "color": "red",
+   "voice": "Le Thunder menait de quinze points dans le dernier quart.",
+   "score": [
+    115,
+    115
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      84,
+      60
+     ],
+     [
+      0,
+      34,
+      0
+     ],
+     1300
+    ],
+    "to": [
+     [
+      0,
+      80,
+      54
+     ],
+     [
+      0,
+      32,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "westbrook",
+    "george"
+   ],
+   "glow": [
+    "westbrook",
+    "george"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "lillard"
+    }
+   ]
+  },
+  {
+   "cue": "MISS",
+   "small": "WESTBROOK ATTAQUE…",
+   "big": "LAY-UP RATÉ",
+   "color": "red",
+   "voice": "Westbrook attaque le cercle… lay-up raté, à dix-huit secondes.",
+   "score": [
+    115,
+    115
+   ],
+   "clock": "0:18.3",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cut": true,
+   "cam": {
+    "from": [
+     [
+      16,
+      34,
+      16
+     ],
+     [
+      2,
+      10,
+      5
+     ],
+     1350
+    ],
+    "to": [
+     [
+      14,
+      30,
+      14
+     ],
+     [
+      1,
+      8,
+      6
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "westbrook"
+   ],
+   "focus": [
+    "westbrook",
+    "lillard"
+   ],
+   "moves": {
+    "westbrook": {
+     "from": [
+      6,
+      24
+     ],
+     "to": [
+      1.5,
+      8
+     ],
+     "p": [
+      0,
+      0.55
+     ]
+    },
+    "lillard": {
+     "from": [
+      -4,
+      22
+     ],
+     "to": [
+      -3.5,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "george": {
+     "from": [
+      -14,
+      18
+     ],
+     "to": [
+      -14,
+      18
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "o3": {
+     "from": [
+      18,
+      10
+     ],
+     "to": [
+      18,
+      10
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "o4": {
+     "from": [
+      -4,
+      6
+     ],
+     "to": [
+      -4,
+      6
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "o5": {
+     "from": [
+      -20,
+      6
+     ],
+     "to": [
+      -20,
+      6
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "mccollum": {
+     "from": [
+      -12,
+      15
+     ],
+     "to": [
+      -12,
+      15
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b3": {
+     "from": [
+      15,
+      13
+     ],
+     "to": [
+      15,
+      13
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b4": {
+     "from": [
+      2,
+      8
+     ],
+     "to": [
+      2,
+      8
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b5": {
+     "from": [
+      -18,
+      9
+     ],
+     "to": [
+      -18,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "westbrook",
+     "p": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "westbrook",
+     "result": "miss",
+     "apex": 2.5,
+     "hf": 9,
+     "p": [
+      0.55,
+      0.8
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      -2.5,
+      5.5,
+      9.5
+     ],
+     "p": [
+      0.8,
+      0.9
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      -3,
+      7,
+      6
+     ],
+     "p": [
+      0.9,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "clang",
+     0.8
+    ]
+   ],
+   "jumps": {
+    "westbrook": [
+     0.5,
+     0.8,
+     2.2
+    ]
+   },
+   "arms": {
+    "westbrook": [
+     0.5,
+     0.72
+    ]
+   }
+  },
+  {
+   "cue": "UP",
+   "small": "LILLARD REMONTE…",
+   "big": "IL LAISSE FILER",
+   "color": "yellow",
+   "voice": "Lillard remonte le ballon… et laisse filer le temps, près du logo, face à Paul George.",
+   "score": [
+    115,
+    115
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cut": true,
+   "cam": {
+    "from": [
+     [
+      -30,
+      74,
+      30
+     ],
+     [
+      0,
+      44,
+      2
+     ],
+     1400
+    ],
+    "to": [
+     [
+      -24,
+      68,
+      26
+     ],
+     [
+      0,
+      43,
+      3
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "lillard",
+    "george"
+   ],
+   "moves": {
+    "lillard": {
+     "from": [
+      4,
+      60
+     ],
+     "to": [
+      -1,
+      45
+     ],
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    "george": {
+     "from": [
+      2,
+      40
+     ],
+     "to": [
+      -0.5,
+      40.5
+     ],
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    "westbrook": {
+     "from": [
+      -6,
+      30
+     ],
+     "to": [
+      -8,
+      30
+     ],
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    "o3": {
+     "from": [
+      14,
+      26
+     ],
+     "to": [
+      15,
+      25
+     ],
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    "o4": {
+     "from": [
+      -3,
+      14
+     ],
+     "to": [
+      -3,
+      14
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "o5": {
+     "from": [
+      -15,
+      18
+     ],
+     "to": [
+      -15,
+      18
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "mccollum": {
+     "from": [
+      -18,
+      26
+     ],
+     "to": [
+      -18,
+      26
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b3": {
+     "from": [
+      18,
+      20
+     ],
+     "to": [
+      18,
+      20
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b4": {
+     "from": [
+      3,
+      10
+     ],
+     "to": [
+      3,
+      10
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b5": {
+     "from": [
+      -12,
+      12
+     ],
+     "to": [
+      -12,
+      12
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "lillard"
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE LILLARD",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Lillard.",
+   "score": [
+    115,
+    115
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -10,
+      66,
+      16
+     ],
+     [
+      0,
+      42,
+      4
+     ],
+     1500
+    ],
+    "to": [
+     [
+      -8,
+      62,
+      13
+     ],
+     [
+      0,
+      42,
+      4
+     ],
+     1700
+    ]
+   },
+   "focus": [
+    "lillard",
+    "george"
+   ],
+   "glow": [
+    "lillard"
+   ],
+   "labels": [
+    "lillard",
+    "george"
+   ],
+   "moves": {
+    "lillard": {
+     "to": [
+      -1,
+      44
+     ],
+     "p": [
+      0,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "lillard"
+    }
+   ]
+  },
+  {
+   "cue": "SHOT",
+   "small": "UN PAS EN ARRIÈRE…",
+   "big": "À 11 MÈTRES",
+   "color": "white",
+   "voice": "Un dribble, un pas en arrière… tir à onze mètres, au buzzer !",
+   "score": [
+    115,
+    115
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      -27,
+      62,
+      15
+     ],
+     [
+      0,
+      31,
+      8
+     ],
+     1000
+    ],
+    "to": [
+     [
+      -26,
+      60,
+      15
+     ],
+     [
+      0,
+      31,
+      8
+     ],
+     1030
+    ]
+   },
+   "focus": [
+    "lillard",
+    "george"
+   ],
+   "labels": [
+    "lillard",
+    "george"
+   ],
+   "moves": {
+    "lillard": {
+     "to": [
+      -1,
+      46
+     ],
+     "p": [
+      0.1,
+      0.3
+     ]
+    },
+    "george": {
+     "to": [
+      -0.6,
+      42.4
+     ],
+     "p": [
+      0.25,
+      0.45
+     ]
+    }
+   },
+   "jumps": {
+    "lillard": [
+     0.32,
+     0.6,
+     1.8
+    ],
+    "george": [
+     0.38,
+     0.62,
+     2.2
+    ]
+   },
+   "arms": {
+    "lillard": [
+     0.3,
+     0.48
+    ],
+    "george": [
+     0.36,
+     0.62
+    ]
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "lillard",
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "lillard",
+     "h": 8.2,
+     "p": [
+      0.3,
+      0.4
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "lillard",
+     "hf": 8.8,
+     "to": [
+      0,
+      5.25,
+      10.6
+     ],
+     "apex": 8,
+     "p": [
+      0.4,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS !",
+   "big": "118 – 115",
+   "color": "green",
+   "voice": "[excited] Dedans ! Cent-dix-huit, cent-quinze !",
+   "score": [
+    118,
+    115
+   ],
+   "clock": "0:00",
+   "cam": {
+    "from": [
+     [
+      0,
+      24,
+      15
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1600
+    ],
+    "to": [
+     [
+      0,
+      26,
+      16
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1450
+    ]
+   },
+   "cut": true,
+   "labels": false,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WAVE",
+   "small": "IL SE RETOURNE…",
+   "big": "AU REVOIR",
+   "color": "yellow",
+   "voice": "Lillard se retourne… et fait au revoir au banc d'Oklahoma City. Série terminée, quatre à un.",
+   "score": [
+    118,
+    115
+   ],
+   "clock": "FINAL",
+   "cam": {
+    "from": [
+     [
+      22,
+      66,
+      20
+     ],
+     [
+      -6,
+      44,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      18,
+      64,
+      17
+     ],
+     [
+      -6,
+      44,
+      4
+     ],
+     1400
+    ]
+   },
+   "focus": [
+    "lillard"
+   ],
+   "glow": [
+    "lillard"
+   ],
+   "labels": [
+    "lillard"
+   ],
+   "moves": {
+    "lillard": {
+     "to": [
+      -3,
+      47
+     ],
+     "p": [
+      0,
+      0.4
+     ]
+    },
+    "george": {
+     "to": [
+      -14,
+      44
+     ],
+     "p": [
+      0,
+      0.8
+     ]
+    },
+    "westbrook": {
+     "to": [
+      -18,
+      40
+     ],
+     "p": [
+      0,
+      0.8
+     ]
+    }
+   },
+   "arms": {
+    "lillard": [
+     0.3,
+     0.95
+    ]
+   }
+  },
+  {
+   "cue": "WHY",
+   "small": "PAS UN HASARD",
+   "big": "DÉJÀ EN 2014",
+   "color": "yellow",
+   "voice": "Pas un hasard : en 2014 déjà, il avait éliminé Houston au buzzer, sur un trois points.",
+   "score": [
+    118,
+    115
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      -2,
+      64,
+      84
+     ],
+     [
+      -1,
+      28,
+      0
+     ],
+     1150
+    ],
+    "to": [
+     [
+      -2,
+      62,
+      80
+     ],
+     [
+      -1,
+      28,
+      0
+     ],
+     1180
+    ]
+   },
+   "labels": [
+    "lillard",
+    "george"
+   ],
+   "moves": {
+    "lillard": {
+     "from": [
+      4,
+      60
+     ],
+     "to": [
+      -1,
+      46
+     ],
+     "p": [
+      0.02,
+      0.55
+     ]
+    },
+    "george": {
+     "from": [
+      2,
+      40
+     ],
+     "to": [
+      -0.6,
+      42.4
+     ],
+     "p": [
+      0.3,
+      0.65
+     ]
+    }
+   },
+   "arms": {
+    "lillard": [
+     0.62,
+     0.78
+    ]
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       4,
+       60
+      ],
+      [
+       2,
+       52
+      ],
+      [
+       -1,
+       45
+      ],
+      [
+       -1,
+       46
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0.02,
+      0.55
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.02,
+     "1 · REMONTÉE",
+     [
+      10,
+      60,
+      4
+     ]
+    ],
+    [
+     0.3,
+     "2 · LE LOGO",
+     [
+      9,
+      48,
+      4
+     ]
+    ],
+    [
+     0.55,
+     "3 · RECUL",
+     [
+      9,
+      40,
+      5
+     ]
+    ],
+    [
+     0.78,
+     "4 · 11 MÈTRES",
+     [
+      8,
+      22,
+      6
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "lillard",
+     "p": [
+      0.02,
+      0.62
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "lillard",
+     "result": "make",
+     "apex": 13,
+     "p": [
+      0.62,
+      0.95
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "REC",
+   "small": "CE SOIR-LÀ",
+   "big": "50 POINTS",
+   "color": "green",
+   "voice": "Cinquante points ce soir-là, record du club en playoffs.",
+   "score": [
+    118,
+    115
+   ],
+   "clock": "FINAL",
+   "confetti": true,
+   "cam": {
+    "from": [
+     [
+      0,
+      66,
+      28
+     ],
+     [
+      -2,
+      42,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      10,
+      62,
+      30
+     ],
+     [
+      -2,
+      42,
+      4
+     ],
+     1300
+    ]
+   },
+   "labels": [
+    "lillard"
+   ],
+   "glow": [
+    "lillard"
+   ],
+   "celebrate": [
+    "lillard",
+    "mccollum",
+    "b3",
+    "b4",
+    "b5"
+   ],
+   "moves": {
+    "mccollum": {
+     "to": [
+      -6,
+      45
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b3": {
+     "to": [
+      2,
+      49
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b4": {
+     "to": [
+      1,
+      43
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b5": {
+     "to": [
+      -5,
+      50
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "lillard": {
+     "to": [
+      -2,
+      47
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    }
+   },
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "PAUL GEORGE : « MAUVAIS TIR »",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Paul George a dit : « mauvais tir ». Il avait raison : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    118,
+    115
+   ],
+   "cam": {
+    "from": [
+     [
+      -22,
+      80,
+      46
+     ],
+     [
+      0,
+      32,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      22,
+      80,
+      46
+     ],
+     [
+      0,
+      32,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "george"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "SHOT",
+  "p": 0.45,
+  "lines": [
+   "LE TIR QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "BUZZER · 11 MÈTRES · 50 PTS"
+ },
+ "caption": "115-115, le chrono qui défile… et Damian Lillard qui tire du logo, à 11 mètres, au buzzer 😳 Puis il fait au revoir au banc d'Oklahoma City 👋 Playoffs NBA 2019 🏀\nPaul George a dit « mauvais tir » : il avait raison, oui ou non ? 👇",
+ "yt_title": "Le tir du logo de Damian Lillard au buzzer contre OKC (2019) 😳",
+ "hashtags": [
+  "#NBA",
+  "#DamianLillard",
+  "#Lillard",
+  "#DameTime",
+  "#Blazers",
+  "#Thunder",
+  "#PaulGeorge",
+  "#NBAPlayoffs",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "ESPN",
+  "AP (Fox News)",
+  "Yahoo Sports",
+  "Bleacher Report",
+  "CBS Sports",
+  "Sky Sports",
+  "NBA.com",
+  "Sports Illustrated"
+ ],
+ "sources": [
+  "https://global.espn.com/nba/story/_/id/26592185/lillard-37-foot-buzzer-shot-last-word",
+  "https://www.foxnews.com/sports/nba-playoffs-2019-trail-blazers-thunder-game-5",
+  "https://sports.yahoo.com/thunder-blazers-game-4damian-lillard-050514554.html",
+  "https://bleacherreport.com/articles/2832718-that-was-the-last-word-inside-damian-lillards-epic-game-winner-for-the-ages",
+  "https://www.cbssports.com/nba/news/nba-playoffs-2019-blazers-damian-lillard-scores-50-points-sinks-buzzer-beating-3-pointer-to-win-series-over-thunder",
+  "https://www.skysports.com/nba/news/36244/11702168/damian-lillard-waves-oklahoma-city-thunder-off-court-after-series-clinching-buzzer-beater",
+  "https://www.nba.com/blazers/news/lillard-ends-another-series-buzzer-beater-time-versus-oklahoma-city",
+  "https://www.si.com/nba/2014/05/03/damian-lillard-buzzer-beater-blazers-rockets-nba-playoffs"
+ ]
+}

@@ -190,7 +190,8 @@ def _floor_tex():
     d.arc([*P(-23.75, 5.25 - 23.75), *P(23.75, 5.25 + 23.75)], ang, 180 - ang, fill=L, width=lw)
     d.rectangle([*P(-25, 0), *P(25, 62)], outline=L, width=lw)
     d.line([P(-25, 47), P(25, 47)], fill=L, width=lw)
-    d.ellipse([*P(-6, 41), *P(6, 53)], outline=L, width=lw)
+    # rond central : rempli d'une couleur unie (`center` [R,G,B], le « logo » sans logo) quand l'action passe par là
+    d.ellipse([*P(-6, 41), *P(6, 53)], outline=L, width=lw, fill=(col(EP["center"]) + (255,)) if EP.get("center") else None)
     t = text_img(EP.get("floor_text", EP.get("brand", "L'ACTION QUI A TOUT CHANGÉ")), "Black", 64, (255, 255, 255)).rotate(90, expand=True)
     im.alpha_composite(t, (int(P(-29.5, 0)[0]), int(P(0, 12)[1])))
     im.alpha_composite(t.rotate(180), (int(P(26.6, 0)[0]), int(P(0, 12)[1])))
