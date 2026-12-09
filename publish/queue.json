@@ -190,9 +190,22 @@
   "yt_desc": "Match 7, 90-90, 4,2 secondes… et un ballon qui rebondit 4 fois sur le cercle 😳 Le tir au buzzer de Kawhi Leonard contre les Sixers, playoffs NBA 2019 🏀\nLe tir le plus fou de l'histoire des playoffs : oui ou non ? 👇\n\n#Shorts #NBA #KawhiLeonard #Kawhi #Raptors #Sixers #Embiid #NBAPlayoffs #basketball #NBAFrance #basket #pourtoi #fyp",
   "at": "2026-12-09T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Match 7, 90-90, 4,2 secondes… et un ballon qui rebondit 4 fois sur le cercle 😳 Le tir au buzzer de Kawhi Leonard contre les Sixers, playoffs NBA 2019 🏀\nLe tir le plus fou de l'histoire des playoffs : oui ou non ? 👇\n\n#NBA #KawhiLeonard #Kawhi #Raptors #Sixers #Embiid #NBAPlayoffs #basketball #NBAFrance #basket #pourtoi #fyp",
-  "discord_video": "action_kawhi_2019_discord.mp4"
+  "discord_video": "action_kawhi_2019_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7717381088489883670",
+   "instagram": "18401004355207680",
+   "facebook": "2226612864948398",
+   "youtube": "EUMjh7pp1mc"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "top5_5_trucs_fous_brown",
