@@ -1,0 +1,127 @@
+{
+  "file": "5_trucs_fous_trae",
+  "nba_id": "1629027",
+  "photo": "trae.png",
+  "color": [
+    227,
+    25,
+    55
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR TRAE YOUNG"
+  ],
+  "header": "5 TRUCS FOUS SUR TRAE YOUNG",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "TRAE YOUNG"
+  ],
+  "cover_tag": "VIRÉ DU CATCH !",
+  "hook": "[excited] Il a fait taire Madison Square Garden… puis il s'est fait sortir d'un show de catch !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. À la fac, il finit premier du pays aux points ET aux passes. Une grande première !",
+      "visual": {
+        "type": "big",
+        "value": "27,4",
+        "unit": " PTS",
+        "label": "+ 8,7 PASSES PAR MATCH",
+        "sub": "N°1 DU PAYS DANS LES DEUX"
+      },
+      "sources": [
+        "https://www.nba.com/article/2018/04/30/oklahoma-point-guard-trae-young-nba-draft",
+        "https://www.cbssports.com/college-basketball/news/oklahomas-trae-young-wins-usbwas-wayman-tisdale-freshman-of-the-year/"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. Le soir de la draft 2018, Atlanta choisit… Luka Dončić ! Et l'échange aussitôt contre lui.",
+      "visual": {
+        "type": "versus",
+        "no": "LUKA DONCIC",
+        "yes": "TRAE YOUNG ✓",
+        "sub": "ÉCHANGÉS LE SOIR DE LA DRAFT"
+      },
+      "sources": [
+        "https://www.cbssports.com/nba/news/2018-nba-draft-trade-mavericks-move-up-to-take-luka-doncic-hawks-move-down-for-trae-young",
+        "https://www.si.com/nba/2018/06/21/luka-doncic-trae-young-trade-hawks-mavericks-draft"
+      ]
+    },
+    {
+      "voice": "Numéro trois. À Portland, il plante cinquante-six points et quatorze passes… et il perd quand même !",
+      "visual": {
+        "type": "big",
+        "value": "56",
+        "unit": " PTS",
+        "label": "+ 14 PASSES",
+        "sub": "ET UNE DÉFAITE 136-131"
+      },
+      "sources": [
+        "https://www.espn.com/nba/story/_/id/32989904",
+        "https://www.si.com/nba/2022/01/04/trae-young-makes-history-56-points-hawks-trail-blazers"
+      ]
+    },
+    {
+      "voice": "Numéro deux. En janvier, Atlanta l'envoie aux Wizards. L'accord tombe en plein match… pendant qu'il est sur le banc, en civil !",
+      "visual": {
+        "type": "list",
+        "value": "ÉCHANGÉ !",
+        "label": "JANVIER 2026 : WASHINGTON",
+        "items": [
+          "EN PLEIN MATCH DES HAWKS",
+          "ASSIS SUR LE BANC",
+          "EN CIVIL"
+        ]
+      },
+      "sources": [
+        "https://www.si.com/nba/trae-young-trade-news-broke-sitting-on-bench-during-hawks-game",
+        "https://www.ajc.com/sports/2026/01/hawks-trade-trae-young-to-wizards/",
+        "https://www.nbcnewyork.com/nba/wizards-trade-trae-young-hawks/6440781/"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. En 2021, il élimine les Knicks avec une révérence au public. Trois mois plus tard, il revient au Garden… pour un show de catch ! Hué, il attaque Rey Mysterio et se fait expulser !",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🤼",
+        "top": "RÉVÉRENCE AUX KNICKS",
+        "bottom": "PUIS EXPULSÉ DU CATCH"
+      },
+      "sources": [
+        "https://global.espn.com/nba/story/_/id/31557376/trae-young-takes-bow-atlanta-hawks-finish-new-york-knicks-know-do-show-over",
+        "https://www.cbssports.com/nba/news/hawks-knicks-trae-young-eliminates-new-york-with-a-bow-joins-michael-jordan-in-madison-square-garden-lore",
+        "https://www.cbssports.com/nba/news/trae-young-gets-booed-by-madison-square-garden-crowd-as-he-makes-guest-appearance-at-wwe-smackdown",
+        "https://www.nba.com/news/trae-young-booed-in-new-york-return-for-wwe-smackdown",
+        "https://www.si.com/wrestling/2021/09/11/trae-young-thrown-out-for-interference-in-wwe-smackdown"
+      ]
+    }
+  ],
+  "outro": "[excited] Trae ou Luka : qui a gagné l'échange ? Dis-le en commentaire !",
+  "end": [
+    "TRAE OU LUKA :",
+    "QUI A GAGNÉ L'ÉCHANGE ?"
+  ],
+  "caption": "5 trucs fous sur Trae Young 🤯 Le n°1 va te faire rire 😂\nTrae ou Luka : qui a gagné l'échange de 2018 ? 👇",
+  "yt_title": "5 trucs fous sur Trae Young 🤯",
+  "hashtags": [
+    "#NBA",
+    "#TraeYoung",
+    "#Wizards",
+    "#Hawks",
+    "#Knicks",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "ESPN",
+    "CBS Sports",
+    "Sports Illustrated",
+    "NBA.com",
+    "Atlanta Journal-Constitution",
+    "NBC New York"
+  ]
+}
