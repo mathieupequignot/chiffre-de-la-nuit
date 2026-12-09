@@ -1,0 +1,67 @@
+{
+  "format": "duel",
+  "file": "duel_edwards_sga",
+  "players": {
+    "a": {"name": "EDWARDS", "photo": "edwards.png", "nba_id": 1630162, "color": [35, 97, 160]},
+    "b": {"name": "SGA", "photo": "sga.png", "nba_id": 1628983, "color": [239, 59, 36]}
+  },
+  "hook": "[excited] Dix paniers à trois points en un match pour Edwards, six au mieux pour Shai… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "10 À 6… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS EN CARRIÈRE", "a": "10 980+", "b": "13 800+", "count": false, "unit": "SAISON RÉGULIÈRE", "win": "b",
+     "voice": "Points en carrière : plus de treize mille huit cents pour Shai. Point Shai !"},
+    {"label": "PANIERS À 3 POINTS", "a": "1 330+", "b": "750+", "count": false, "unit": "EN CARRIÈRE", "win": "a",
+     "voice": "Les paniers à trois points : plus de mille trois cents pour Ant. Égalité !"},
+    {"label": "TITRES DE MVP", "a": "0", "b": "2", "win": "b", "note": "SHAI : 2025 ET 2026",
+     "voice": "Les MVP : deux de suite pour Shai. Il reprend la tête !"},
+    {"label": "CHOIX DE DRAFT", "a": "N°1", "b": "N°11", "count": false, "unit": "RANG À LA DRAFT", "win": "a", "note": "ANT : 1ER CHOIX EN 2020",
+     "voice": "La draft : Ant, premier choix ! Shai, onzième. Deux partout !"},
+    {"label": "TITRES NBA", "a": "0", "b": "1", "win": "b", "note": "SHAI : CHAMPION AVEC OKC EN 2025",
+     "voice": "Les titres : Shai a sa bague, pas encore Ant. Point Shai !"},
+    {"label": "3 PTS EN UN MATCH", "a": "10", "b": "6", "unit": "RECORD PERSONNEL", "win": "a",
+     "voice": "Le record de trois points en un match : dix pour Ant ! Trois partout !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "0", "b": "1", "unit": "FOIS N°1 EN NBA", "win": "b", "note": "SHAI : SAISON 2024-25",
+     "voice": "Meilleur marqueur de la NBA : Shai l'a été. Il repasse devant !"},
+    {"label": "MÉDAILLES D'OR", "a": "1", "b": "0", "unit": "AUX JEUX OLYMPIQUES", "win": "a", "note": "ANT : CHAMPION OLYMPIQUE À PARIS EN 2024",
+     "voice": "[excited] Dernière manche, l'or olympique : Ant l'a gagné à Paris… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Ant ou Shai ?",
+  "cover_tag": "CHOC À L'OUEST",
+  "caption": "Ant ou Shai ? 8 stats, face à face 🐺⚡ Le champion olympique de Minnesota contre le double MVP du Thunder… et le score final va faire débat 😳\nRéponds en 1 mot : Ant ou Shai ? 👇",
+  "yt_title": "Edwards vs SGA : 8 stats, qui gagne ? 🔥",
+  "hashtags": ["#NBA", "#AnthonyEdwards", "#SGA", "#Timberwolves", "#Thunder", "#ShaiGilgeousAlexander", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "edwards": [
+      "https://www.statmuse.com/nba/ask/anthony-edwards-3s-career",
+      "https://www.espn.com/nba/player/stats/_/id/4594268/anthony-edwards",
+      "https://www.nba.com/news/edwards-becomes-youngest-with-10-3-pointer-in-game",
+      "https://www.landofbasketball.com/nba_players_stats/top_3pm/anthony_edwards.htm",
+      "https://old.statmuse.com/nba/ask/anthony-edwards-most-threes-in-a-game",
+      "https://www.nba.com/news/timberwolves-select-edwards-with-overall-no-1-pick",
+      "https://www.thescore.com/nba/news/2052124",
+      "https://www.si.com/nba/timberwolves/minnesota-timberwolves-news/anthony-edwards-team-usa-beat-rudy-gobert-france-for-olympic-gold-01j4z0qmtnfx",
+      "https://www.wabe.org/bulldogs-player-and-atlanta-native-anthony-edwards-wins-olympic-gold-with-us-mens-basketball-team/",
+      "https://www.si.com/nba/timberwolves/onsi/minnesota-timberwolves-news/ant-battles-with-wemby-erupts-career-high-brilliant-performance",
+      "https://www.cbssports.com/fantasy/basketball/news/timberwolves-anthony-edwards-drops-career-high-55-points-in-loss/"
+    ],
+    "sga": [
+      "https://www.statmuse.com/nba/ask/shai-totals-career",
+      "https://africa.espn.com/nba/player/stats/_/id/4278073/shai-gilgeous-alexander",
+      "https://www.statmuse.com/nba/ask/shai-most-3s-made",
+      "https://www.landofbasketball.com/nba_players_stats/top_3pm/shai_gilgeous_alexander_rs.htm",
+      "https://www.nba.com/thunder/news/release-sgamvp2-260517",
+      "https://www.ctvnews.ca/sports/article/shai-gilgeous-alexander-of-the-thunder-becomes-the-14th-player-to-win-back-to-back-nba-mvps/",
+      "https://nba.com/news/thunder-pacers-takeaways-game-7-2025-nba-finals",
+      "https://www.si.com/nba/thunder/onsi/news/okc-thunder-star-shai-gilgeous-alexander-wins-nba-finals-mvp",
+      "https://www.nba.com/news/2024-25-nba-scoring-champion-shai-gilgeous-alexander",
+      "https://www.on3.com/teams/kentucky-wildcats/news/shai-gilgeous-alexander-wins-2024-25-nba-scoring-title",
+      "https://www.nba.com/clippers/la-clippers-acquire-draft-rights-shai-gilgeous-alexander",
+      "https://www.cbc.ca/sports/basketball/nba/canadian-gilgeous-alexander-nba-draft-1.4717462",
+      "https://www.cbc.ca/1.7286731",
+      "https://www.cbssports.com/olympics/news/canada-mens-basketball-falls-short-of-medal-potential-team-usa-matchup-at-2024-paris-olympics-it-hurts-us"
+    ],
+    "note": "Saison régulière, au 9 déc. 2026. Points / 3 pts en carrière : Edwards 10 987 pts et 1 332 paniers à 3 pts en 446 matchs (StatMuse + ESPN identiques ; blessé au genou droit, absent depuis fin oct. 2026, 4 matchs joués en 2026-27) ; SGA 13 652 pts / 750 à 3 pts au 4 nov. (StatMuse) et 13 807 / 758 au 14 nov. (ESPN) → planchers. Record de 3 pts en un match : Edwards 10 (15-16 déc. 2021 à Denver et 4 janv. 2025 à Detroit : NBA.com + Land of Basketball + StatMuse), SGA 6 (24 févr. 2021 vs Spurs : StatMuse + Land of Basketball). Draft : Edwards n°1 en 2020 (NBA.com + theScore), SGA n°11 en 2018 par Charlotte, échangé aux Clippers (NBA.com Clippers + CBC). MVP SGA 2025 et 2026, titre et MVP des Finales 2025, meilleur marqueur 2024-25 (sources du duel Dončić-SGA) ; Edwards : 0 MVP, 0 titre (2025 : OKC, 2026 : Knicks), jamais meilleur marqueur (2025-26 : Dončić). Or olympique : Edwards avec les États-Unis à Paris 2024 (SI + WABE) ; Canada de SGA éliminé en quart par la France (CBC + CBS). Écarté : record de points en un match (55 partout : Edwards 17 janv. 2026 vs Spurs, SGA 23 oct. 2025 à Indiana), All-Star (égalité probable), meilleur marqueur à 3 pts (2025-26 non vérifié)."
+  }
+}
