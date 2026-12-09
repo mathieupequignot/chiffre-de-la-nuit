@@ -84,13 +84,30 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [ ] Steve Nash vs Jason Kidd
 - [x] LeBron James vs Stephen Curry — programmé mar. 8 déc. 2026, 20:00 (passé devant : 2 photos ; Shaq déjà dans les duels des 3 et 5 déc., SGA le 7 → pas Edwards-SGA le lendemain)
 - [x] Luka Dončić vs Shai Gilgeous-Alexander — programmé lun. 7 déc. 2026, 20:00 (passé devant : 2 photos, joueurs jamais vus dans un duel ; Shaq déjà dans les duels des 3 et 5 déc., Curry le 4)
-- [ ] Anthony Edwards vs Shai Gilgeous-Alexander (edwards.png ET sga.png existent)
+- [x] Anthony Edwards vs Shai Gilgeous-Alexander — programmé ven. 11 déc. 2026, 20:00 (passé devant Russell-Chamberlain et Nash-Kidd : 2 photos ; SGA absent depuis le lun. 7)
 - [ ] Tim Duncan vs Kevin Garnett
 - [ ] Hakeem Olajuwon vs David Robinson
 - [ ] Michael Jordan vs Magic Johnson
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 17 — Edwards vs SGA — programmé le ven. 11 déc. 2026, 20:00
+- Préparé automatiquement le mer. 9 déc. Passé devant Russell-Chamberlain et Nash-Kidd (sans photo) : edwards.png ET sga.png existent.
+  SGA revient 4 jours après Dončić-SGA (lun. 7) : acceptable. Pas de nouvelle photo dans top10/assets/.
+- Edwards = a (bleu Wolves 35,97,160), SGA = b (orange Thunder 239,59,36 ; le bleu Thunder serait trop proche du bleu Wolves) : très bon contraste.
+  Photo de SGA en maillot bleu du Thunder sur fond orange : acceptable.
+- Accroche « tu » : « Dix paniers à trois points en un match pour Edwards, six au mieux pour Shai… et pourtant, tu vas voir, le score va te surprendre ! »,
+  hook_tag « 10 À 6… ET POURTANT ? ». cover_tag « CHOC À L'OUEST » (14 car., OK avec la chèvre). Test « réponds en 1 mot » appliqué (« Ant ou Shai ? »).
+- Manches : points carrière « 10 980+ » vs « 13 800+ » (S), paniers à 3 pts « 1 330+ » vs « 750+ » (E), MVP 0 vs 2 (S), choix de draft N°1 vs N°11 (E, `count: false`),
+  titres 0 vs 1 (S), 3 pts en un match 10 vs 6 (E), meilleur marqueur 0 vs 1 (S, 2024-25), médailles d'or aux JO 1 vs 0 (E, Paris 2024 ; Canada éliminé en quart) → 4-4.
+  Écartés : record de points en un match (55 partout ! Edwards 17 janv. 2026 vs Spurs, SGA 23 oct. 2025), All-Star (égalité probable), MVP des Finales (redondant avec le titre),
+  meilleur marqueur à 3 pts (Edwards 2024-25 avec 320, mais 2025-26 non vérifié).
+- Sources : StatMuse + ESPN (totaux ; Edwards opéré du genou droit, absent depuis fin oct. après 4 matchs → 10 987 pts / 1 332 à 3 pts figés), NBA.com + LoB + StatMuse
+  (10 et 6 paniers à 3 pts), NBA.com + theScore / NBA.com Clippers + CBC (draft), SI + WABE / CBC + CBS (JO 2024), duel 14 pour le palmarès de SGA.
+- Appris : vidéo de 36,9 s à l'aperçu, 37,9 s en file. Un « N°1 » / « N°11 » avec `count: false` s'affiche bien. Pour deux joueurs en activité sans long palmarès,
+  les records en un match et la draft donnent des manches sûres. WebFetch : ESPN (fiche SGA en .com) refusé (permission), africa.espn.com lisible ;
+  statz.ai en erreur ; StatMuse, LoB, NBA.com, SI, CBS lisibles.
+- Résultats : à relever.
 ### Duel 16 — Jokić vs Shaq — programmé le jeu. 10 déc. 2026, 20:00
 - Préparé automatiquement le mar. 8 déc. 1er duel non coché (enfin : Shaq absent depuis le 5 déc., Jokić depuis le 1er). Edwards-SGA (2 photos)
   laissé derrière : SGA était déjà dans le duel du lun. 7. jokic.png existe mais pas shaq.png (pas de nouvelle photo dans top10/assets/)
