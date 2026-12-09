@@ -424,5 +424,45 @@
   "vues": {
    "youtube": 193
   }
+ },
+ "chiffre_2026-12-07": {
+  "date": "2026-12-07",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Nikola Jokic : 30 pts, 13 reb, 10 pd cette nuit",
+  "accroche": "Jokic a tout fait cette nuit. 🤯",
+  "vues": {
+   "youtube": 325
+  }
+ },
+ "top5_5_trucs_fous_tatum": {
+  "date": "2026-12-07",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 trucs fous sur Jayson Tatum",
+  "accroche": "5 trucs fous sur Jayson Tatum 🤯 Le n°1 va te faire rire 😂",
+  "vues": {
+   "youtube": 558
+  }
+ },
+ "drill_eyes-up": {
+  "date": "2026-12-07",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Tu regardes ton ballon ? Exercice basket : Eyes Up 🏀",
+  "accroche": "Tu regardes ton ballon ? 🏀 Eyes up : dribble en lisant des chiffres au mur. Trop dur ? Ralentis le dribble, pas la lecture. 👇",
+  "vues": {
+   "youtube": 549
+  }
+ },
+ "duel_duel_doncic_sga": {
+  "date": "2026-12-07",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "Dončić vs SGA : 8 stats, qui gagne ? 🔥",
+  "accroche": "Luka ou Shai ? 8 stats, face à face ✨⚡ Le magicien des Lakers contre le double MVP du Thunder… et le score final va faire débat 😳",
+  "vues": {
+   "youtube": 527
+  }
  }
 }
