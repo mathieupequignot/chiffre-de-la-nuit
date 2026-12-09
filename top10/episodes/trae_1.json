@@ -18,10 +18,10 @@
     "TRAE YOUNG"
   ],
   "cover_tag": "VIRÉ DU CATCH !",
-  "hook": "[excited] Il a fait taire Madison Square Garden… puis il s'est fait sortir d'un show de catch !",
+  "hook": "[excited] Il a fait taire Madison Square Garden… puis s'est fait sortir d'un show de catch !",
   "facts": [
     {
-      "voice": "Numéro cinq. À la fac, il finit premier du pays aux points ET aux passes. Une grande première !",
+      "voice": "Numéro cinq. À la fac, il finit premier du pays aux points ET aux passes. Une première !",
       "visual": {
         "type": "big",
         "value": "27,4",
@@ -48,7 +48,7 @@
       ]
     },
     {
-      "voice": "Numéro trois. À Portland, il plante cinquante-six points et quatorze passes… et il perd quand même !",
+      "voice": "Numéro trois. À Portland, il plante cinquante-six points et quatorze passes… et il perd !",
       "visual": {
         "type": "big",
         "value": "56",
@@ -62,7 +62,7 @@
       ]
     },
     {
-      "voice": "Numéro deux. En janvier, Atlanta l'envoie aux Wizards. L'accord tombe en plein match… pendant qu'il est sur le banc, en civil !",
+      "voice": "Numéro deux. En janvier, il part aux Wizards. L'accord tombe en plein match… pendant qu'il est sur le banc, en civil !",
       "visual": {
         "type": "list",
         "value": "ÉCHANGÉ !",
@@ -80,7 +80,7 @@
       ]
     },
     {
-      "voice": "[laughs] Et numéro un. En 2021, il élimine les Knicks avec une révérence au public. Trois mois plus tard, il revient au Garden… pour un show de catch ! Hué, il attaque Rey Mysterio et se fait expulser !",
+      "voice": "[laughs] Et numéro un. En 2021, il élimine les Knicks avec une révérence. Trois mois plus tard, il revient au Garden… pour du catch ! Hué, il attaque Rey Mysterio et se fait expulser !",
       "visual": {
         "type": "emoji",
         "emoji": "🤼",
