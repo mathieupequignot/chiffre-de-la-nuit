@@ -78,31 +78,6 @@
   "reported": true
  },
  {
-  "key": "drill_two-ball-alterne",
-  "video": "drill_two-ball-alterne.mp4",
-  "cover": "drill_two-ball-alterne.jpg",
-  "instagram": "Ta main faible ne suit pas ? 🏀 Two-ball alterné : un ballon dans chaque main, quand l'un touche le sol l'autre est en haut. 👇\n\nEnregistre pour ta prochaine séance 📌\n\nLe programme complet DRIBBLE 30 (30 jours pour devenir shifty) : lien en bio 🔗\n\n#basket #basketball #handles #basketballdrills #entrainementbasket #hooper #playground",
-  "yt_title": "Ta main faible ne suit pas ? Exercice basket : Two-Ball · Alterné 🏀 #Shorts",
-  "yt_desc": "Ta main faible ne suit pas ? 🏀 Two-ball alterné : un ballon dans chaque main, quand l'un touche le sol l'autre est en haut. 👇\n\nEnregistre pour ta prochaine séance 📌\n\nLe programme complet DRIBBLE 30 (30 jours pour devenir shifty) : lien en bio 🔗\n\n#basket #basketball #handles #basketballdrills #entrainementbasket #hooper #playground\n\n#Shorts",
-  "at": "2026-12-06T18:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Ta main faible ne suit pas ? 🏀 Two-ball alterné : un ballon dans chaque main, quand l'un touche le sol l'autre est en haut. 👇\n\nEnregistre pour ta prochaine séance 📌\n\nLe programme complet DRIBBLE 30 (30 jours pour devenir shifty) : lien en bio 🔗\n\n#basket #basketball #handles #basketballdrills #entrainementbasket #hooper #playground",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7716237001654585366",
-   "instagram": "18174170236468443",
-   "facebook": "1131813682819218",
-   "youtube": "QHWo5AxZDNw"
-  },
-  "tiktok_sent": true,
-  "reported": true
- },
- {
   "key": "top5_5_trucs_fous_booker",
   "video": "top5_5_trucs_fous_booker.mp4",
   "cover": "top5_5_trucs_fous_booker.jpg",
@@ -344,13 +319,23 @@
   "yt_desc": "Ta main guide dévie tes tirs ? 🏀 Form shooting deux mains : main guide sur le côté, elle tient le ballon mais ne pousse jamais. 👇\n\nEnregistre pour ta prochaine séance 📌\n\nLe programme complet SHOOT 30 (30 jours pour devenir un shooter fiable) : 👉 https://1cvkuk-kx.myshopify.com\n\n#basket #basketball #shooting #basketballdrills #entrainementbasket #shooter #playground\n\n#Shorts",
   "at": "2026-12-09T18:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": null,
   "platforms": [
    "facebook",
    "youtube",
    "instagram"
-  ]
+  ],
+  "ids": {
+   "instagram": "18124393819983598",
+   "facebook": "3926350510839160",
+   "youtube": "DYNRiTu8pXk"
+  },
+  "reported": true
  },
  {
   "key": "top5_5_trucs_fous_trae",
