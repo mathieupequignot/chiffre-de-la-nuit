@@ -57,7 +57,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Ja Morant — morant.png (ajouté le 14/11 ; épisode du mar. 8 déc. 2026 ; Trail Blazers depuis le 29/06/2026 → `color` Blazers dans le JSON)
 - [x] Devin Booker — booker.png (ajouté le 14/11 ; épisode du mer. 9 déc. 2026)
 - [x] Jaylen Brown — brown.png (ajouté le 14/11 ; épisode du ven. 11 déc. 2026 ; 76ers depuis juillet 2026 → `color` Sixers dans le JSON)
-- [ ] Trae Young — trae.png (ajouté le 14/11)
+- [x] Trae Young — trae.png (ajouté le 14/11 ; épisode du sam. 12 déc. 2026 ; Wizards depuis janvier 2026 → `color` Wizards dans le JSON)
 - [ ] Jalen Brunson — brunson.png (ajouté le 14/11)
 - [ ] Donovan Mitchell — mitchell.png (ajouté le 14/11)
 (Photos aussi présentes mais jugées pas assez « grand public » pour la série : banchero, coulibaly, cunningham, maxey,
@@ -117,6 +117,32 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 19 — Trae Young (« 5 trucs fous sur Trae Young ») — programmé le sam. 12 déc. 2026, 12:30
+- Choix du joueur : **Trae Young**, 1er non coché du programme (pas de vote en cours). Créneau : ven. 11/12 pris (Brown)
+  → sam. 12/12. Équipe vérifiée : **Wizards** (échangé contre CJ McCollum + Corey Kispert, accord du 7/01/2026 :
+  NBC New York, AJC, SI ; matchs avec Washington les 3 et 6/12/2026 : FanDuel Research, CBS). La photo le montre en
+  maillot Atlanta : OK (cf. Giannis, Morant, Brown). Couleur Wizards via `color` [227,25,55] (TEAM non modifiée).
+  `nba_id` = 1629027 (NBA direct).
+- Faits : 1er de l'histoire de la D1 à mener la NCAA aux points (27,4) et aux passes (8,7) en 2017-18 (NBA.com, CBS) ;
+  draft 2018 : Atlanta prend Dončić puis l'échange contre lui (CBS, SI) ; 56 pts + 14 pd et défaite 136-131 à Portland le
+  3/01/2022 (ESPN, SI) ; transfert aux Wizards conclu pendant Hawks-Pelicans du 7/01/2026, lui sur le banc en civil (SI,
+  AJC) ; n°1 : révérence au public du Garden en éliminant les Knicks (match 5, 2/06/2021 : ESPN, CBS), puis 3 mois plus
+  tard hué à WWE SmackDown au Garden, s'en prend à Rey Mysterio et se fait expulser (CBS, NBA.com, SI).
+  Écartés : « chut » au public du match 1 (non confirmé par ESPN), geste « scénarisé » (une seule source), record
+  « points + passes en totaux » 2024-25 (formulation Wikipédia confuse).
+- Amélioration testée (1) : **n°1 raconté en mini-histoire en deux temps (« storytime » : révérence → retour au Garden
+  pour du catch)**. Pourquoi : Virlo (listicles sport, MAJ 19/11) : le format « storytime » a le meilleur taux de percée
+  (34,4 %) devant les listicles (20,5 %) ; on l'injecte seulement dans le n°1. Conservés : question de fin « A ou B » liée
+  à un fait de la vidéo (« Trae ou Luka : qui a gagné l'échange ? », le n°4), accroche « affirmation choc », hashtags mixtes.
+- Stats Instagram (9 déc. ~14:15, 465 abonnés) : **Morant 131 / 2** (record de la série, question « A ou B » liée à
+  l'actu), **Tatum 94 / 1**, Booker 18 / 0 en ~2 h (question au milieu, à revoir dans 2 jours) ; duels LeBron-Curry
+  101 / 8, Luka-SGA 79 / 8 ; chiffre Wemby 33, autres 7 ; drills 1–20. → la question « A ou B » liée à un fait de la
+  vidéo est la piste qui marche : on la garde par défaut.
+- Rendu (arène) : 1er rendu 41,9 s (144 mots) → texte ramené à 136 mots → **40,1 s**. Aucun débordement, pion visible,
+  cartes complètes (3 cases de la liste), emoji 🤼 bien rendu, avatar centré. Miniature OK (« VIRÉ DU CATCH ! »).
+- **Alerte photos envoyée à Mathieu le 9/12** (notification téléphone, nouvelle semaine) : il ne reste que **2** joueurs
+  non traités avec photo (Brunson, Mitchell) → stock épuisé vers le 14–15/12. Proposition : Jordan, Kobe, Shaq, Iverson,
+  Magic, Bird, Dirk, Tony Parker, Kawhi Leonard, Anthony Davis. Ne pas relancer avant le 14/12.
 ### Épisode 18 — Jaylen Brown (« 5 trucs fous sur Jaylen Brown ») — programmé le ven. 11 déc. 2026, 12:30
 - Choix du joueur : **Brown**, 1er non coché du programme (pas de vote en cours). Créneau : mer. 9/12 pris (Booker) → ven. 11/12.
   Équipe vérifiée : **76ers** (échangé contre Paul George + 4 choix de draft, accord du 1/07/2026 : WHYY/AP, Al Jazeera/AP,
