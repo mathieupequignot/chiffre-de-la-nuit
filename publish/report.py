@@ -285,9 +285,11 @@ def save_perf(day, rows):
         h = {}
     for r in rows:
         e = r["e"]
+        # un relevé raté (compteur public YouTube parfois illisible) n'efface plus une vue déjà relevée (Wemby-Shaq, 7 déc.)
+        vues = dict(h.get(e["key"], {}).get("vues", {}))
+        vues.update({k: v for k, v in r["v"].items() if isinstance(v, int)})
         h[e["key"]] = dict(date=str(day), heure=r["at"].strftime("%H:%M"), format=r["kind"], titre=r["title"],
-                           accroche=(e.get("instagram") or "").split("\n")[0][:150],
-                           vues={k: v for k, v in r["v"].items() if isinstance(v, int)})
+                           accroche=(e.get("instagram") or "").split("\n")[0][:150], vues=vues)
     json.dump(h, open(PERF, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 

@@ -642,8 +642,11 @@ def schedule(video, cover_path, at):
             finally:
                 if os.path.exists(light): os.remove(light)
     key = "top5_" + EP["file"]
-    queue.add(key, video, cover_path, f"{base}\n\nAbonne-toi pour la suite 🔔\n\n{tags}", f"{yt_title} #Shorts",
-              f"{base}\n\n#Shorts {tags}", at, mid, f"{base}\n\n{tags}")
+    # Labo (OPTIMISATION.md, test du 9 déc. 2026) : appel au partage en DM (1er signal Reels pour toucher les non-abonnés).
+    # Instagram, Facebook, TikTok ; la description YouTube ne change pas. Bilan le mer. 23 déc.
+    share = J.get("share", "📩 Envoie-la à un pote fan de NBA")
+    queue.add(key, video, cover_path, f"{base}\n{share}\n\nAbonne-toi pour la suite 🔔\n\n{tags}", f"{yt_title} #Shorts",
+              f"{base}\n\n#Shorts {tags}", at, mid, f"{base}\n{share}\n\n{tags}")
     print("Programmé :", key, at)
 
 

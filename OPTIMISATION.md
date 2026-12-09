@@ -65,6 +65,45 @@ reste dans ce journal et dans le résumé de la session ; notification télépho
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 9 déc. 2026 (mer.) — 5e passage
+**Chaîne.** OK : toutes les vidéos du 7 au 9 déc. publiées sur les 4 réseaux (action Kawhi 2019 partie à 20:00). Rapport quotidien : tourne,
+mais part en retard (cron vers 04h–06h → rapporte l'avant-veille) ; le rapport des vidéos du 8 déc. n'est pas encore passé.
+**Correctif de mesure** : les vues YouTube viennent du compteur public (l'API refuse : « insufficient authentication scopes », jeton à
+re-autoriser par Mathieu s'il le souhaite) et ce compteur est parfois illisible ; un relevé raté écrasait alors une vue déjà notée
+(Wemby-Shaq 1 243 → vide le 7 déc.). `save_perf` (publish/report.py) garde désormais les vues déjà relevées ; Wemby-Shaq 1 243 restauré.
+Restent sans vue YouTube : duel Iverson-Curry et action Kyrie 2016 (vidéos bien en ligne d'après la file, compteur jamais lu).
+**Mesure.** Abonnés : Instagram **467** (+8 depuis le 6 déc.), YouTube **57** (+7), Facebook 1, TikTok non relevé.
+- **YouTube, médiane des vues ~J+1, 2–8 déc. vs 18 nov.–1er déc.** : « 5 trucs » **786 vs 250 (×3)** (271 / 1 014 / 1 118 / 558) ;
+  duel **527 vs 320 (+65 %)** (352 / 1 243 / 527) ; chiffre **877** (632 / 927 / 1 457 / 877 / 325) vs ~2 avant le titre explicite ;
+  exercice **371 vs 259 (+43 %)** (854 / 22 / 193 / 549) ; action : Jordan 211 seulement (pas de 2e mesure).
+- **Instagram, médiane des likes, mêmes périodes** : « 5 trucs » **44 vs 29,5 (+49 %)** (Morant **134**, Tatum **95**, records) ;
+  duel **43 vs 17,5 (+146 %)**, commentaires 19 vs 10 (LeBron-Curry 119 / 9 com., Dončić-SGA 80 / 8) ; exercice 28,5 vs 17,5 (+63 %) ;
+  chiffre 15 vs 6 (+150 %) ; **action 64** (Kyrie 81, LeBron 64, Jordan 42) = meilleur format par vidéo.
+- Meilleures : Morant 134, LeBron-Curry 119, Tatum 95, action Kyrie 81, Dončić-SGA 80. Pires : exercice Tennis ball **1** (J+1),
+  chiffre Thompson 3, Jokić 4, Curry 7 (6–8 déc.), « 5 trucs » Kyrie 3. Effet joueur toujours dominant ; heure : créneaux fixes, illisible.
+**Verdicts.**
+1. *Arène* (décision de Mathieu, bilan à partir du 7 déc.) : **GARDÉE**. Formats arène en hausse nette sur les 2 réseaux mesurables
+   (« 5 trucs » YouTube ×3 / Instagram +49 % ; duel +65 % / +146 %), plus que l'exercice resté en visuel classique (+43 % / +63 %),
+   qui mesure la hausse générale de la chaîne. Aucune raison de revenir au rendu « classic ».
+2. Flagg retiré des `STARS`, duel « réponds en 1 mot », exercice « Exercice basket » : bilans le dim. 13 déc. (pas encore échus).
+   Exercice : 854 / 22 / 193 / 549 vues YouTube jusqu'ici ; Instagram en baisse sur les 2 derniers (Tennis ball 1, Form shooting 3 à 4 h).
+**Veille (9 déc.).** YouTube (AIR Media-Tech, mois par mois) : **séries de Shorts en ligne partout depuis le 19 nov.** (saisons/épisodes,
+badge « Nouvelle vidéo » 24 h) → conseil : regrouper les Shorts d'une série et garder un jour fixe ; rien de spécifique aux Shorts le 4 déc.
+Reels (SocialPilot, MAJ 23 sept., rien depuis) : temps de visionnage, likes/portée, **partages en DM/portée (1er signal pour les
+non-abonnés)**. TikTok (Buffer) : partages et revisionnages > likes ; 3–5 hashtags ; 2–3 mots-clés dans légende + texte à l'écran ;
+légendes qui lancent la conversation. Facebook (Social Media Examiner, avr. 2026) : originalité (1er uploader suivi), pertinence de niche.
+**Changement (1).**
+1. *« 5 trucs » — appel au partage en DM* (top10/main.py `schedule()`, consigne dans top10/SERIE.md) : ligne « 📩 Envoie-la à un pote
+   fan de NBA » sous la légende Instagram, Facebook et TikTok (YouTube inchangé). Hypothèse : les partages en DM sont le 1er signal de
+   diffusion des Reels hors abonnés ; un appel explicite en déclenche plus. Mesure : médiane likes + commentaires Instagram (réf. 44) et
+   vues YouTube (témoin, réf. ~790). À partir du 1er épisode mis en file après le 9 déc. (pas Brown ni Trae, déjà en file).
+   **Bilan : mer. 23 déc.** Pas de changement de rendu (légende seulement) → pas d'aperçu vidéo nécessaire.
+**Non changé, volontairement.** Chiffre, duel, exercice : une expérience en cours chacun (bilans 13 déc.). Action : meilleur format,
+rythme décidé par Mathieu.
+**Idées en attente.** **Action : proposer à Mathieu un 4e créneau** (7 épisodes, 42–81 likes) ; **séries YouTube Shorts** (regrouper
+« 5 trucs », duels, actions en séries dans YouTube Studio : réglage de la chaîne → à faire par Mathieu) ; re-autoriser le jeton YouTube
+avec la portée « lecture des stats » pour des vues fiables (Mathieu) ; « 5 trucs » ~60 s (Virlo) ; exercice : surveiller la baisse Instagram.
+
 ### 6 déc. 2026 (dim.) — 4e passage
 **Chaîne.** La publication repart (lancements manuels/tâches, vidéos à l'heure depuis le 3 déc.). Mais le **rapport de 21h n'a pas tourné
 les 4 et 5 déc.** : cron GitHub parti après minuit (02h05, 02h14) → l'étape « Attendre 21h » visait le 21h suivant (19 h d'attente) →

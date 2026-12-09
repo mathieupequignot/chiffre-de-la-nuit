@@ -30,6 +30,15 @@ caméra qui suit le joueur, titres en deux lignes, cartes vitrées avec les visu
 `"style": "classic"` remet l'ancien rendu. La miniature ne change pas. À l'aperçu, vérifier aussi : pion visible
 au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 
+## Consignes du labo (OPTIMISATION.md — à appliquer tant qu'elles sont là)
+- **Test du 9 déc. 2026 — appel au partage en DM** : `schedule()` (top10/main.py) ajoute automatiquement, juste sous la
+  légende, la ligne « 📩 Envoie-la à un pote fan de NBA » (Instagram, Facebook, TikTok ; description YouTube inchangée).
+  Rien à faire dans le JSON (champ optionnel `share` pour une autre phrase : ne pas l'utiliser pendant le test). Ne PAS
+  ajouter d'autre appel au partage dans `caption`. Pourquoi : les partages en DM sont le 1er signal des Reels pour toucher
+  les non-abonnés (SocialPilot ; Buffer pour TikTok). À partir du 1er épisode mis en file après le 9 déc. (donc pas Brown
+  ni Trae). Mesure : likes + commentaires Instagram (réf. médiane 44 likes, 7 j au 8 déc.) et vues YouTube (réf. ~790).
+  Bilan : mer. 23 déc.
+
 ## Miniature (v2, 10/11)
 Fond aux couleurs de l'équipe (table TEAM dans top10/main.py, ou champ JSON `color`), rayons, joueur détouré avec contour blanc
 + ombre, badge rond « 5 », nom géant jaune incliné, bandeau rouge (champ JSON optionnel `cover_tag`, défaut « LE N°1 VA TE CHOQUER »).
