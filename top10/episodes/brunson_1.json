@@ -21,7 +21,7 @@
   "hook": "[excited] MVP de la Coupe NBA… et il a cassé l'orteil d'une star de la télé !",
   "facts": [
     {
-      "voice": "Numéro cinq. Meilleur joueur universitaire du pays, deux titres NCAA… et choisi seulement trente-troisième à la draft !",
+      "voice": "Numéro cinq. Meilleur joueur universitaire du pays, deux titres NCAA… et seulement trente-troisième à la draft !",
       "visual": {
         "type": "big",
         "value": "33",
@@ -50,7 +50,7 @@
       ]
     },
     {
-      "voice": "Numéro trois. Il prolonge pour cent cinquante-six millions, alors qu'il pouvait en toucher deux cent soixante-neuf. Cent treize millions laissés aux Knicks !",
+      "voice": "Numéro trois. Il signe pour cent cinquante-six millions au lieu de deux cent soixante-neuf. Cent treize millions laissés aux Knicks !",
       "visual": {
         "type": "bars",
         "value": "113 M$",
@@ -78,7 +78,7 @@
       ]
     },
     {
-      "voice": "Numéro deux. En finale de la Coupe NBA, il bat les Spurs de Wemby et repart MVP. Première Coupe de l'histoire des Knicks !",
+      "voice": "Numéro deux. En finale de la Coupe NBA, il bat les Spurs de Wemby et finit MVP. Une première pour les Knicks !",
       "visual": {
         "type": "list",
         "value": "MVP !",
@@ -96,7 +96,7 @@
       ]
     },
     {
-      "voice": "[laughs] Et numéro un. En playoffs, il tombe dans le public sur Martha Stewart, star de la cuisine américaine, venue en sandales. Il lui casse l'orteil ! Son dédommagement : un ballon.",
+      "voice": "[laughs] Et numéro un. En playoffs, il tombe dans le public sur Martha Stewart, star de la cuisine américaine, en sandales. Il lui casse l'orteil ! Dédommagement : un ballon.",
       "visual": {
         "type": "emoji",
         "emoji": "🦶",
