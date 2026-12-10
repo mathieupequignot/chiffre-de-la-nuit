@@ -1,0 +1,60 @@
+{
+  "format": "duel",
+  "file": "duel_russell_chamberlain",
+  "players": {
+    "a": {"name": "RUSSELL", "nba_id": 78049, "color": [0, 122, 51]},
+    "b": {"name": "WILT", "nba_id": 76375, "color": [237, 23, 76]}
+  },
+  "hook": "[excited] Wilt a marqué cent points en un seul match… et pourtant, tu vas voir, le score final va te surprendre !",
+  "hook_tag": "100 POINTS… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS EN CARRIÈRE", "a": "14 522", "b": "31 419", "unit": "SAISON RÉGULIÈRE", "win": "b",
+     "voice": "Points en carrière : plus du double pour Wilt. Point Wilt !"},
+    {"label": "TITRES NBA", "a": "11", "b": "2", "win": "a", "note": "RECORD DE L'HISTOIRE POUR RUSSELL",
+     "voice": "Les titres : onze bagues contre deux. Égalité !"},
+    {"label": "RECORD EN UN MATCH", "a": "37", "b": "100", "unit": "POINTS", "win": "b", "note": "LE RECORD ABSOLU DE LA NBA",
+     "voice": "Record de points en un match : cent pour Wilt ! Il reprend la tête !"},
+    {"label": "TITRES DE MVP", "a": "5", "b": "4", "win": "a",
+     "voice": "Les MVP : cinq contre quatre. Deux partout !"},
+    {"label": "REBONDS PAR MATCH", "a": "22,5", "b": "22,9", "unit": "MOYENNE EN CARRIÈRE", "win": "b", "note": "LES DEUX MEILLEURS DE L'HISTOIRE",
+     "voice": "Rebonds par match : vingt-deux virgule neuf pour Wilt, de très peu. Point Wilt !"},
+    {"label": "MÉDAILLES D'OR", "a": "1", "b": "0", "unit": "AUX JEUX OLYMPIQUES", "win": "a", "note": "RUSSELL : MELBOURNE 1956",
+     "voice": "L'or olympique : Russell à Melbourne, en cinquante-six. Trois partout !"},
+    {"label": "MVP DES FINALES", "a": "0", "b": "1", "win": "b", "note": "LE TROPHÉE PORTE LE NOM DE RUSSELL",
+     "voice": "MVP des Finales : un pour Wilt, zéro pour Russell. Wilt repasse devant !"},
+    {"label": "SÉRIES DE PLAYOFFS", "a": "7", "b": "1", "unit": "GAGNÉES FACE À FACE", "win": "a", "note": "8 SÉRIES ENTRE EUX DE 1960 À 1969",
+     "voice": "[excited] Dernière manche, leurs séries de playoffs : sept sur huit pour Russell… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Russell ou Wilt ?",
+  "cover_tag": "DUEL DE GÉANTS",
+  "caption": "Russell ou Wilt ? 8 stats, face à face 🏆💯 Les 11 bagues contre les 100 points… et le score final va faire débat 😳\nRéponds en 1 mot : Russell ou Wilt ? 👇",
+  "yt_title": "Russell vs Chamberlain : 8 stats, qui gagne ? 🏆💯",
+  "hashtags": ["#NBA", "#BillRussell", "#WiltChamberlain", "#Celtics", "#Sixers", "#GOAT", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "russell": [
+      "https://www.nbcsportsboston.com/nba/boston-celtics/revisit-bill-russells-career-stats-highlights-and-records/284621/",
+      "https://www.cbssports.com/nba/news/bill-russell-dies-at-88-a-look-at-the-celtics-legends-illustrious-nba-career-by-the-numbers",
+      "https://www.espn.ph/nba/story/_/id/34324029/bill-russell-legendary-career-numbers",
+      "https://www.nba.com/history/legends/profiles/bill-russell",
+      "https://old.statmuse.com/nba/ask/bill-russell-most-points-in-a-game"
+    ],
+    "chamberlain": [
+      "https://www.nba.com/sixers/76ers-alumni/wilt-chamberlain",
+      "https://abc7.com/post/how-many-nba-records-does-wilt-chamberlain-hold-top-stats/18152008/",
+      "https://bleacherreport.com/articles/1276498-top-10-college-basketball-players-who-never-played-for-team-usa-in-the-olympics",
+      "https://fadeawayworld.net/the-greatest-nba-stars-who-never-won-an-olympic-gold-medal"
+    ],
+    "both": [
+      "https://www.landofbasketball.com/player_comparison_rankings/all_time/wilt_chamberlain_vs_bill_russell.htm",
+      "https://nesn.com/2026/01/bill-russell-vs-wilt-chamberlain-the-nbas-defining-rivalry-and-what-the-numbers-miss",
+      "https://nba.com/news/history-finals-mvp-winners",
+      "https://www.nba.com/celtics/news/sidebar/misc-20211220-celtics-decade-night-recapping-1960s",
+      "https://www.nba.com/history/season-recap/1963-64",
+      "https://inquirer.com/sixers/sixers-celtics-bill-russell-wilt-chamberlain-20220801.html",
+      "https://www.basketball-reference.com/boxscores/196204050BOS.html"
+    ],
+    "note": "Saison régulière, carrière entière (deux retraités). Points 14 522 vs 31 419 et rebonds/match 22,45 vs 22,89 : Land of Basketball + CBS + NBA.com 76ers (+ NBC, ESPN : Wilt 1er, Russell 2e de l'histoire). Titres 11 vs 2 (1967, 1972) : NBC + CBS + ESPN / NBA.com 76ers + ABC7. MVP 5 vs 4 : NBC + CBS + NESN / NBA.com 76ers + ABC7. Record en un match : Russell 37 (NBC + StatMuse), Wilt 100 le 2 mars 1962 vs Knicks (NBA.com 76ers + ABC7). Or olympique : Russell 1956 (ESPN + NBA.com), Wilt jamais aux JO (Bleacher Report + Fadeaway World). MVP des Finales : Wilt 1972, Russell jamais (trophée « Bill Russell NBA Finals MVP Award », 1969 = Jerry West) : NBA.com + NBA.com 76ers + ABC7. Séries de playoffs face à face 7 sur 8 pour Russell : NBC Sports Boston (« won 7 of 8 series matchups ») + reconstitution série par série (1960, 1962, 1964, 1965, 1966, 1968, 1969 Celtics ; 1967 76ers) via NBA.com Celtics, NBA.com 1963-64, Inquirer, BBR. Écartés : rebonds en carrière (redondant), All-Star (12 vs 13, trop serré), rebonds en un match (51 vs 55, redondant)."
+  }
+}
