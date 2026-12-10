@@ -5,7 +5,7 @@
     "a": {"name": "RUSSELL", "nba_id": 78049, "color": [0, 122, 51]},
     "b": {"name": "WILT", "nba_id": 76375, "color": [237, 23, 76]}
   },
-  "hook": "[excited] Wilt a marqué cent points en un seul match… et pourtant, tu vas voir, le score final va te surprendre !",
+  "hook": "[excited] Wilt a marqué cent points en un match… et pourtant, tu vas voir, le score va te surprendre !",
   "hook_tag": "100 POINTS… ET POURTANT ?",
   "rounds": [
     {"label": "POINTS EN CARRIÈRE", "a": "14 522", "b": "31 419", "unit": "SAISON RÉGULIÈRE", "win": "b",
@@ -13,17 +13,17 @@
     {"label": "TITRES NBA", "a": "11", "b": "2", "win": "a", "note": "RECORD DE L'HISTOIRE POUR RUSSELL",
      "voice": "Les titres : onze bagues contre deux. Égalité !"},
     {"label": "RECORD EN UN MATCH", "a": "37", "b": "100", "unit": "POINTS", "win": "b", "note": "LE RECORD ABSOLU DE LA NBA",
-     "voice": "Record de points en un match : cent pour Wilt ! Il reprend la tête !"},
+     "voice": "Record en un match : cent points pour Wilt ! Il reprend la tête !"},
     {"label": "TITRES DE MVP", "a": "5", "b": "4", "win": "a",
      "voice": "Les MVP : cinq contre quatre. Deux partout !"},
     {"label": "REBONDS PAR MATCH", "a": "22,5", "b": "22,9", "unit": "MOYENNE EN CARRIÈRE", "win": "b", "note": "LES DEUX MEILLEURS DE L'HISTOIRE",
-     "voice": "Rebonds par match : vingt-deux virgule neuf pour Wilt, de très peu. Point Wilt !"},
+     "voice": "Rebonds par match : Wilt, de très peu. Point Wilt !"},
     {"label": "MÉDAILLES D'OR", "a": "1", "b": "0", "unit": "AUX JEUX OLYMPIQUES", "win": "a", "note": "RUSSELL : MELBOURNE 1956",
-     "voice": "L'or olympique : Russell à Melbourne, en cinquante-six. Trois partout !"},
+     "voice": "L'or olympique : Russell, en cinquante-six. Trois partout !"},
     {"label": "MVP DES FINALES", "a": "0", "b": "1", "win": "b", "note": "LE TROPHÉE PORTE LE NOM DE RUSSELL",
-     "voice": "MVP des Finales : un pour Wilt, zéro pour Russell. Wilt repasse devant !"},
+     "voice": "MVP des Finales : un à zéro. Wilt repasse devant !"},
     {"label": "SÉRIES DE PLAYOFFS", "a": "7", "b": "1", "unit": "GAGNÉES FACE À FACE", "win": "a", "note": "8 SÉRIES ENTRE EUX DE 1960 À 1969",
-     "voice": "[excited] Dernière manche, leurs séries de playoffs : sept sur huit pour Russell… et il égalise !"}
+     "voice": "[excited] Dernière manche, les séries entre eux : sept sur huit pour Russell… il égalise !"}
   ],
   "verdict": "ÉGALITÉ PARFAITE !",
   "cta": "RÉPONDS EN 1 MOT 👇",
