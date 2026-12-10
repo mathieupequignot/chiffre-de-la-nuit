@@ -1,0 +1,143 @@
+{
+  "file": "5_trucs_fous_brunson",
+  "nba_id": "1628973",
+  "photo": "brunson.png",
+  "color": [
+    0,
+    107,
+    182
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR JALEN BRUNSON"
+  ],
+  "header": "5 TRUCS FOUS SUR BRUNSON",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "BRUNSON"
+  ],
+  "cover_tag": "ORTEIL CASSÉ !",
+  "hook": "[excited] MVP de la Coupe NBA… et il a cassé l'orteil d'une star de la télé !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Meilleur joueur universitaire du pays, deux titres NCAA… et choisi seulement trente-troisième à la draft !",
+      "visual": {
+        "type": "big",
+        "value": "33",
+        "unit": "E",
+        "label": "CHOIX DE LA DRAFT 2018",
+        "sub": "APRÈS 2 TITRES NCAA"
+      },
+      "sources": [
+        "https://www.britannica.com/biography/Jalen-Brunson",
+        "https://www.thescore.com/nba/news/1556634/mavs-get-ncaa-player-of-the-year-brunson-in-2-nd-round",
+        "https://www.nba.com/mavs/mavericks-select-guard-jalen-brunson-with-33rd-overall-pick"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. Au concours à trois points, quelqu'un lui hurle « espèce de nul ! ». Son propre père !",
+      "visual": {
+        "type": "versus",
+        "no": "UN FAN ?",
+        "yes": "SON PÈRE ✓",
+        "sub": "« ESPÈCE DE NUL ! »"
+      },
+      "sources": [
+        "https://www.cbssports.com/nba/news/knicks-jalen-brunson-says-his-dad-was-heckling-him-during-3-point-contest-at-2024-all-star-weekend",
+        "https://www.si.com/nba/2024/02/23/jalen-brunson-heard-rick-brunson-heckling-nba-three-point-contest",
+        "https://www.foxsports.com/stories/nba/knicks-jalen-brunson-was-heckled-by-his-dad-during-all-star-3-point-contest"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Il prolonge pour cent cinquante-six millions, alors qu'il pouvait en toucher deux cent soixante-neuf. Cent treize millions laissés aux Knicks !",
+      "visual": {
+        "type": "bars",
+        "value": "113 M$",
+        "label": "LAISSÉS AUX KNICKS",
+        "bars": [
+          [
+            "MAX POSSIBLE",
+            "269 M$",
+            1.0,
+            "silver"
+          ],
+          [
+            "BRUNSON SIGNE",
+            "156,5 M$",
+            0.58,
+            "accent"
+          ]
+        ],
+        "note": "POUR AIDER SON ÉQUIPE"
+      },
+      "sources": [
+        "https://www.nba.com/news/jalen-brunson-knicks-extension",
+        "https://www.nbcsports.com/nba/news/jalen-brunson-reportedly-agrees-to-four-year-156-5-million-sweetheart-extension-with-knicks",
+        "https://www.espn.com/nba/story/_/id/40547744/knicks-jalen-brunson-accepts-1565m-113m-less-25-deal"
+      ]
+    },
+    {
+      "voice": "Numéro deux. En finale de la Coupe NBA, il bat les Spurs de Wemby et repart MVP. Première Coupe de l'histoire des Knicks !",
+      "visual": {
+        "type": "list",
+        "value": "MVP !",
+        "label": "COUPE NBA 2025",
+        "items": [
+          "124-113 CONTRE LES SPURS",
+          "25 POINTS EN FINALE",
+          "1RE COUPE DES KNICKS"
+        ]
+      },
+      "sources": [
+        "https://www.nbcnews.com/sports/nba/knicks-win-nba-cup-rallying-beat-spurs-124-113-rcna249637",
+        "https://bleacherreport.com/articles/25330854-jalen-brunson-named-mvp-2025-nba-cup-bracket-knicks-win-championship-vs-spurs",
+        "https://www.nbcnewyork.com/nba/knicks-spurs-nba-cup-final/"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. En playoffs, il tombe dans le public sur Martha Stewart, star de la cuisine américaine, venue en sandales. Il lui casse l'orteil ! Son dédommagement : un ballon.",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🦶",
+        "top": "IL CASSE L'ORTEIL",
+        "bottom": "DE MARTHA STEWART"
+      },
+      "sources": [
+        "https://www.nbcnewyork.com/entertainment/entertainment-news/martha-stewart-broken-toe-knicks-game/6432223/",
+        "https://wjla.com/news/entertainment/how-did-martha-stewart-end-up-with-a-broken-toe-at-a-knicks-game",
+        "https://www.newsweek.com/sports/nba/martha-stewart-confronts-knicks-jalen-brunson-about-breaking-her-toe-11751675"
+      ]
+    }
+  ],
+  "outro": "[excited] Cent treize millions laissés : génie ou folie ? Dis-le en commentaire !",
+  "end": [
+    "113 M$ LAISSÉS :",
+    "GÉNIE OU FOLIE ?"
+  ],
+  "caption": "5 trucs fous sur Jalen Brunson 🤯 Le n°1 va te faire rire 🦶😂\n113 millions laissés pour aider les Knicks : génie ou folie ? 👇",
+  "yt_title": "5 trucs fous sur Jalen Brunson 🤯",
+  "hashtags": [
+    "#NBA",
+    "#JalenBrunson",
+    "#Brunson",
+    "#Knicks",
+    "#NewYork",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "ESPN",
+    "NBA.com",
+    "CBS Sports",
+    "Sports Illustrated",
+    "NBC Sports",
+    "NBC News",
+    "Britannica",
+    "Newsweek"
+  ]
+}
