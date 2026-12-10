@@ -67,7 +67,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Devin Booker — booker.png (ajouté le 14/11 ; épisode du mer. 9 déc. 2026)
 - [x] Jaylen Brown — brown.png (ajouté le 14/11 ; épisode du ven. 11 déc. 2026 ; 76ers depuis juillet 2026 → `color` Sixers dans le JSON)
 - [x] Trae Young — trae.png (ajouté le 14/11 ; épisode du sam. 12 déc. 2026 ; Wizards depuis janvier 2026 → `color` Wizards dans le JSON)
-- [ ] Jalen Brunson — brunson.png (ajouté le 14/11)
+- [x] Jalen Brunson — brunson.png (ajouté le 14/11 ; épisode du lun. 14 déc. 2026)
 - [ ] Donovan Mitchell — mitchell.png (ajouté le 14/11)
 (Photos aussi présentes mais jugées pas assez « grand public » pour la série : banchero, coulibaly, cunningham, maxey,
 reaves, risacher, sarr, towns — à utiliser seulement s'ils font l'actualité.)
@@ -126,6 +126,37 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 20 — Jalen Brunson (« 5 trucs fous sur Jalen Brunson ») — programmé le lun. 14 déc. 2026, 12:30
+- Choix du joueur : **Brunson**, 1er non coché du programme (pas de vote en cours). Créneau : sam. 12/12 pris (Trae)
+  → lun. 14/12. Équipe vérifiée : **Knicks** (NBC Sports, 6/12/2026 : 37 pts contre Washington, 5e défaite de suite ;
+  CBS). Couleur Knicks via `color` [0,107,182] (TEAM non modifiée). `nba_id` = 1628973 (NBA direct).
+- Faits : joueur de l'année NCAA et 2 titres avec Villanova (2016, 2018), puis seulement 33e choix (Britannica, theScore,
+  NBA.com Mavs) ; hué « You effing bum! » par son propre père au concours à 3 points 2024 (CBS, SI, Fox) ; prolongation
+  de 156,5 M$ au lieu de 269 M$ possibles, ~113 M$ laissés aux Knicks (NBA.com, NBC Sports, ESPN) ; MVP de la Coupe NBA
+  2025, 124-113 contre les Spurs de Wemby, 1re Coupe des Knicks (NBC News, Bleacher Report, NBC New York) ; n°1 : match 1
+  de la finale de conférence 2025 contre Indiana, il tombe sur Martha Stewart (84 ans, en sandales) au bord du terrain et
+  lui casse l'orteil ; elle reçoit un ballon pour son petit-fils (NBC New York, WJLA, Newsweek). Écartés : « 1er trophée
+  depuis 1973 » (une seule source : NBC News), Rick Brunson encore assistant des Knicks (non revérifié depuis le
+  changement de coach), ballon « dédicacé » (Newsweek ne le dit pas).
+- Amélioration testée (1) : **question de fin « A ou B » sur une décision du joueur (« 113 M$ laissés : génie ou
+  folie ? », le n°3)** au lieu d'un transfert d'actualité ; **pas** de question au milieu. Pourquoi : la question au
+  milieu de Booker n'a rien donné (49 / 0) alors que les « A ou B » liées à un fait font 2 commentaires (Morant) et les
+  duels « X ou Y ? » 8–9 ; on teste si un choix moral/argent déclenche autant de débat qu'un transfert. Accroche
+  « affirmation choc » (« MVP de la Coupe NBA… et il a cassé l'orteil d'une star de la télé ! »), Wemby cité au n°2 pour
+  le public FR. 1er épisode de la série avec la ligne « 📩 Envoie-la à un pote fan de NBA » (test labo du 9/12, ajoutée
+  automatiquement, vérifiée dans la file).
+- Tendances relevées : Virlo sans visage (MAJ 19/11, inchangé : affirmation choc 31,3 %, story tease 27,9 %, médiane 24 s,
+  texte dès la 1re image) ; rien de neuf ailleurs. Pas de changement de gabarit ni de code.
+- Stats Instagram (10 déc. ~14:15, 466 abonnés) : **Morant 137 / 2**, Tatum 95 / 1, **Booker 49 / 0** (question au
+  milieu : 0 commentaire → abandonnée), Embiid 44 / 0, Gobert 29 / 0 ; duels LeBron-Curry 122 / 9, Luka-SGA 81 / 8 ;
+  actions Kawhi 16, Lillard 11 (quelques heures) ; chiffre Wemby 33. → les « A ou B » liées à un fait restent la piste.
+- Rendu (arène) : 1er rendu 41,9 s (145 mots) → texte ramené à 139 mots → **37,9 s**. Aucun débordement, pion visible,
+  cartes complètes (2 barres + note, 3 cases), emoji 🦶 bien rendu, avatar centré. Miniature OK (« ORTEIL CASSÉ ! »).
+  Incident : 1er lancement de top10.yml en échec (« Unable to locate package ffmpeg » sur l'image ubuntu-26.04), relancé
+  tel quel → OK : passager, rien modifié. À surveiller si ça se répète (piste : `runs-on: ubuntu-24.04`).
+- Photos : il ne reste que **1** joueur non traité avec photo (Mitchell) → stock épuisé après le prochain épisode.
+  Mathieu a déjà été prévenu le 9/12 (cette semaine) → pas de relance ; **relancer à partir du lun. 14/12** si aucune
+  nouvelle photo n'est arrivée (et proposer de prendre en attendant banchero/towns/maxey… si l'un fait l'actu).
 ### Épisode 19 — Trae Young (« 5 trucs fous sur Trae Young ») — programmé le sam. 12 déc. 2026, 12:30
 - Choix du joueur : **Trae Young**, 1er non coché du programme (pas de vote en cours). Créneau : ven. 11/12 pris (Brown)
   → sam. 12/12. Équipe vérifiée : **Wizards** (échangé contre CJ McCollum + Corey Kispert, accord du 7/01/2026 :
