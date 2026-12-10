@@ -26,32 +26,6 @@
   "reported": true
  },
  {
-  "key": "duel_duel_doncic_sga",
-  "video": "duel_duel_doncic_sga.mp4",
-  "cover": "duel_duel_doncic_sga.jpg",
-  "instagram": "Luka ou Shai ? 8 stats, face à face ✨⚡ Le magicien des Lakers contre le double MVP du Thunder… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\nAbonne-toi pour le prochain duel 🔔\n\n#NBA #Doncic #SGA #Lakers #Thunder #LukaDoncic #basketball #NBAFrance #basket",
-  "yt_title": "Dončić vs SGA : 8 stats, qui gagne ? 🔥 #Shorts",
-  "yt_desc": "Luka ou Shai ? 8 stats, face à face ✨⚡ Le magicien des Lakers contre le double MVP du Thunder… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#Shorts #NBA #Doncic #SGA #Lakers #Thunder #LukaDoncic #basketball #NBAFrance #basket",
-  "at": "2026-12-07T20:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Luka ou Shai ? 8 stats, face à face ✨⚡ Le magicien des Lakers contre le double MVP du Thunder… et le score final va faire débat 😳\nC'est qui le meilleur pour toi ? 👇\n\n#NBA #Doncic #SGA #Lakers #Thunder #LukaDoncic #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_doncic_sga_discord.mp4",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7716638938529712150",
-   "instagram": "18649444153060060",
-   "facebook": "1016456474850019",
-   "youtube": "SF-Udr1V7uw"
-  },
-  "tiktok_sent": true,
-  "reported": true
- },
- {
   "key": "top5_5_trucs_fous_booker",
   "video": "top5_5_trucs_fous_booker.mp4",
   "cover": "top5_5_trucs_fous_booker.jpg",
@@ -229,9 +203,22 @@
   "yt_desc": "Jokić ou Shaq ? 8 stats, face à face 🃏💪 Le génie de Denver contre la force de la nature… et le score final va faire débat 😳\nRéponds en 1 mot : Jokić ou Shaq ? 👇\n\n#Shorts #NBA #Jokic #Shaq #NikolaJokic #ShaquilleONeal #Nuggets #basketball #NBAFrance #basket",
   "at": "2026-12-10T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Jokić ou Shaq ? 8 stats, face à face 🃏💪 Le génie de Denver contre la force de la nature… et le score final va faire débat 😳\nRéponds en 1 mot : Jokić ou Shaq ? 👇\n\n#NBA #Jokic #Shaq #NikolaJokic #ShaquilleONeal #Nuggets #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_jokic_shaq_discord.mp4"
+  "discord_video": "duel_duel_jokic_shaq_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7717755641636440086",
+   "instagram": "18173319619481237",
+   "facebook": "29471317989188534",
+   "youtube": "Ln5fgnzExZw"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "chiffre_2026-12-09",
