@@ -80,7 +80,7 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Allen Iverson vs Stephen Curry — programmé ven. 4 déc. 2026, 20:00 (passé devant Wemby-Shaq : Shaq déjà dans le duel du jeu. 3)
 - [x] Victor Wembanyama vs Shaquille O'Neal — programmé sam. 5 déc. 2026, 20:00 (« APRÈS 3 SAISONS »)
 - [x] Nikola Jokić vs Shaquille O'Neal — programmé jeu. 10 déc. 2026, 20:00 (1er non coché ; Shaq absent depuis le 5 déc., Jokić depuis le 1er)
-- [ ] Bill Russell vs Wilt Chamberlain
+- [x] Bill Russell vs Wilt Chamberlain — programmé sam. 12 déc. 2026, 20:00 (1er non coché ; aucun duel restant n'a de photo)
 - [ ] Steve Nash vs Jason Kidd
 - [x] LeBron James vs Stephen Curry — programmé mar. 8 déc. 2026, 20:00 (passé devant : 2 photos ; Shaq déjà dans les duels des 3 et 5 déc., SGA le 7 → pas Edwards-SGA le lendemain)
 - [x] Luka Dončić vs Shai Gilgeous-Alexander — programmé lun. 7 déc. 2026, 20:00 (passé devant : 2 photos, joueurs jamais vus dans un duel ; Shaq déjà dans les duels des 3 et 5 déc., Curry le 4)
@@ -91,6 +91,23 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 18 — Russell vs Chamberlain — programmé le sam. 12 déc. 2026, 20:00
+- Préparé automatiquement le jeu. 10 déc. 1er duel non coché ; aucun duel restant n'a de photo pour les deux joueurs (ni russell.png ni chamberlain.png,
+  pas de nouvelle photo dans top10/assets/) → 2 silhouettes (nba_id 78049 et 76375), rendu OK.
+- Russell = a (vert Celtics 0,122,51), Wilt = b (rouge 76ers 237,23,76 : son titre 1967) : très bon contraste. Nom court « WILT » (plus parlant que CHAMBERLAIN, tient mieux).
+- Accroche « tu » : « Wilt a marqué cent points en un match… et pourtant, tu vas voir, le score va te surprendre ! », hook_tag « 100 POINTS… ET POURTANT ? ».
+  cover_tag « DUEL DE GÉANTS » (14 car., OK avec la chèvre). Test « réponds en 1 mot » appliqué (« Russell ou Wilt ? »).
+- Manches : points carrière 14 522 vs 31 419 (W), titres 11 vs 2 (R), record en un match 37 vs 100 (W), MVP 5 vs 4 (R), rebonds/match 22,5 vs 22,9 (W, note
+  « LES DEUX MEILLEURS DE L'HISTOIRE »), or olympique 1 vs 0 (R, Melbourne 1956), MVP des Finales 0 vs 1 (W, note « LE TROPHÉE PORTE LE NOM DE RUSSELL »),
+  séries de playoffs face à face 7 vs 1 (R : 1960, 62, 64, 65, 66, 68, 69 contre 1967) → 4-4.
+  Écartés : rebonds en carrière et rebonds en un match 51 vs 55 (redondants), All-Star 12 vs 13 (trop serré), NCAA 2 vs 0.
+- Sources : NBC Sports Boston (fiche « career stats », dont « 7 of 8 series » et le record de 37 pts) + CBS + ESPN + NBA.com légendes (Russell),
+  NBA.com 76ers alumni + ABC7 (Wilt), Land of Basketball (comparaison), NBA.com (liste des MVP des Finales), NBA.com Celtics + NBA.com 1963-64 + Inquirer + BBR
+  (séries une par une), Bleacher Report + Fadeaway World (Wilt jamais aux JO), StatMuse (37 pts).
+- Appris : 1re version à 41,5 s (trop long) → voix de manche raccourcies à ~8 mots et accroche allégée : 35,8 s. Viser ≤ 9 mots par voix de manche.
+  Deux retraités des années 60 : chiffres figés, mais palmarès hors NBA (JO) et « face à face » à sourcer à part. WebFetch : Wikipedia (Wilt) refusé (permission
+  non répondue) ; NBC (après redirection), NBA.com, CBS, ESPN.ph, Land of Basketball, NESN, StatMuse (old.), ABC7, Bleacher Report lisibles.
+- Résultats : à relever.
 ### Duel 17 — Edwards vs SGA — programmé le ven. 11 déc. 2026, 20:00
 - Préparé automatiquement le mer. 9 déc. Passé devant Russell-Chamberlain et Nash-Kidd (sans photo) : edwards.png ET sga.png existent.
   SGA revient 4 jours après Dončić-SGA (lun. 7) : acceptable. Pas de nouvelle photo dans top10/assets/.
