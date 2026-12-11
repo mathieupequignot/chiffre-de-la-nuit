@@ -57,7 +57,8 @@ x = ±22 (jusqu'à y = 14), arc de rayon 23,75 ; raquette x ∈ [−8, 8], y ∈
   (couleur des numéros), `shorts` optionnel}. A = équipe à gauche du score, couleur de la raquette par défaut.
 - `floor_text` (inscription au sol, ex. « FINALE NBA 2013 »), `rope_scene` / `empty_scene` (optionnels : scène où
   les cordes jaunes apparaissent / où les tribunes se vident, et qui restent ensuite).
-- `players` : {id : {`team`, `num`, `label` (étiquette jaune, seulement pour les joueurs nommés), `pos` [x, y]}}.
+- `players` : {id : {`team`, `num`, `label` (étiquette jaune, seulement pour les joueurs nommés), `pos` [x, y],
+  `height` optionnel = taille du pion en pieds, défaut 6,6 (ex. 7,2 pour un pivot de 2,18 m)}}.
 - `scenes` (dans l'ordre) : `cue`, `small`, `big`, `color`, `voice` (balises [excited], [surprised] avec parcimonie),
   `score` [A, B], `clock`, `cam` (nom de plan ou {"from": plan, "to": plan} ; plan = nom ou [[pos], [cible], focale]),
   `moves` {id : {`to` [x,y], `p` [début, fin] en fraction de scène, `from` optionnel}}, `jumps` {id : [p0, p1, hauteur]},
@@ -83,7 +84,7 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] Kyrie Irving, le 3 points sur Curry, finale 2016 match 7 — dim. 6 déc. 2026
 - [x] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers) — mer. 9 déc. 2026
 - [x] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5 — jeu. 10 déc. 2026
-- [ ] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !)
+- [x] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !) — dim. 13 déc. 2026
 - [ ] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs)
 - [ ] Reggie Miller, 8 points en 9 secondes au Madison Square Garden, 1995
 - [ ] Michael Jordan, « The Shot » sur Craig Ehlo, 1989
@@ -96,6 +97,38 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 7 — Vince Carter 2000 (le « dunk de la mort » sur Frédéric Weis) — programmé le dim. 13 déc. 2026, 12:30
+- Faits : 25 sept. 2000, JO de Sydney, États-Unis – France, dernier match de poule (Wikipedia, NBA.com/The Athletic,
+  Fox, theScore) ; USA +15 (Wikipedia + ESPN) ; 69-54 juste avant (theScore « opening minutes of the second half ») →
+  71-54 après le dunk (ESPN via TSN) ; début de 2e période (theScore + NBA.com « near the 16-minute mark of the second
+  half ») ; lay-up raté de Gary Payton, la France récupère (Wikipedia, ESPN, NBA.com) ; passe dans le dos de Yann
+  Bonato (ESPN, NBA.com, Yahoo « behind-the-back outlet », Wikipedia) ; interception de Carter (toutes) ; deux dribbles
+  (Wikipedia, ESPN, Yahoo) ; Weis 2,18 m / 7-2 (Wikipedia, ESPN, Fox, Yahoo), sous le cercle (theScore, NBA.com) ;
+  Carter 1,98 m / 6-6 (Wikipedia + NBA.com) ; « le dunk de la mort » (Wikipedia, NBA.com, NBC) ; vainqueur du concours
+  de dunks 2000 quelques mois avant (Wikipedia + Fox « months earlier ») ; Weis 15 ans plus tard : « j'ai appris que
+  les gens pouvaient voler » (Wikipedia + NBA.com/The Athletic) ; finale olympique USA – France 85-75, médaille d'or
+  (Wikipedia USA 2000, SI, ESPN).
+  Écartés : chrono (16:08 au lay-up de Payton, ESPN seul → pas de `clock`) ; réaction de Carter (cri, Garnett qui lui
+  attrape la tête — ESPN seul) ; temps mort et Weis remplacé (Wikipedia + ESPN, coupé pour la durée) ; Weis drafté
+  n° 15 par les Knicks en 1999, jamais en NBA (Fox, NBC, Yahoo — coupé : risque de lien implicite avec le dunk, règle 4) ;
+  vie personnelle de Weis (sujet sensible, jamais) ; Carter remplaçant de Gugliotta ; « finale une semaine après »
+  (ESPN) vs 30 sept. (SI) → « quelques jours plus tard » ; numéros de maillot et couleurs exactes (USA en blanc, France
+  en bleu — non vérifiés noir sur blanc ; pions sans numéro).
+- Mise en scène : toute l'action au même panier (pas de `cut` pour remonter) ; interception sur l'aile gauche, deux
+  dribbles, appel juste hors de la raquette ; saut filmé de profil (caméra perpendiculaire à la course, Carter passe
+  au-dessus de Weis, ballon tenu au-dessus de la tête) ; dunk en plan de face, Carter suspendu au cercle (`jumps` avec
+  p0 négatif pour démarrer en l'air). Miniature à mi-saut (« LE DUNK QUI A / TOUT CHANGÉ »), plus haut le ballon passe
+  sous le bandeau rouge.
+- Améliorations testées : (1) moteur — champ `height` par joueur (taille du pion) : Weis 7,2 pieds contre 6,5 pour
+  Carter, pour que l'écart de taille se voie (action/main.py `draw_player`). (2) légende — « Réponds en 1 mot : oui ou
+  non » (la formule des duels, qui font commenter ; la voix garde « Dis-le en commentaire »).
+- Durée : 40,0 s (141 mots) — encore en bas de fourchette ; la voix est rapide, viser 150 mots.
+- Résultats (Instagram, relevé du 11 déc.) : Kyrie 2016 = 81 likes / 0 commentaire ; Kawhi 2019 = **28/0** (mer.
+  20:00) ; Lillard 2019 = **36/0** (jeu. 12:30, 1 jour). Les « action » décrochent : sur la même semaine, « 5 trucs
+  fous » Morant 137/2 et Tatum 96/1, duels LeBron–Curry 122/9 et Doncic–SGA 81/8, Booker 49/0, Jokic–Shaq 14/3 ;
+  drills 1–20, chiffre de la nuit 2–33. Les duels restent les seuls à faire commenter (« réponds en 1 mot »). Piste :
+  le soir (20:00) et les actions « playoffs » récentes marchent moins que les finales ; Carter teste un moment
+  « France » le dimanche midi. Vues toujours indisponibles (permission insights refusée).
 ### Épisode 6 — Damian Lillard 2019 (le tir du logo contre OKC) — programmé le jeu. 10 déc. 2026, 12:30
 - Faits : 23 avril 2019, match 5 du 1er tour à Portland (AP via Fox News) ; 115-115 (CBS, Yahoo, B/R) ; lay-up raté de
   Westbrook à 18,3 s → `clock` 0:18.3 (ESPN + AP) ; OKC menait de 15 points dans le dernier quart (ESPN, AP, Yahoo) ;
