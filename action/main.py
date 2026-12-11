@@ -279,8 +279,8 @@ def draw_hoop(c, cam, net_swish=0.0, shake=0.0):
     if all(pr): d.line([q[:2] for q in pr], fill=(255, 100, 20, 255), width=max(3, int(cam.f / pr[0][2] * 0.18)))
 
 
-def draw_player(c, cam, x, y, z, team, num, label, dim=1.0, glow=0.0, up=False, run=None):
-    foot, head = cam.proj((x, y, z)), cam.proj((x, y, z + 6.6))
+def draw_player(c, cam, x, y, z, team, num, label, dim=1.0, glow=0.0, up=False, run=None, ht=6.6):
+    foot, head = cam.proj((x, y, z)), cam.proj((x, y, z + ht))   # ht = taille du pion en pieds (`height`, défaut 6,6)
     if not foot or not head: return
     sh = cam.proj((x, y, 0))
     hgt = foot[1] - head[1]
@@ -558,7 +558,8 @@ def frame(t, T, groups, bare=False):
             glow = (0.6 + 0.4 * math.sin(t * 8)) if o in glows else 0.0
             v = np.linalg.norm(pos[o] - pos0[o]) * FPS
             run = t * 14 + sum(map(ord, o)) % 7 if v > 2.5 else None
-            draw_player(c, cam, *pos[o], z[o], P_["team"], P_.get("num", ""), show, dim, glow, arms_up(k, p, o), run)
+            draw_player(c, cam, *pos[o], z[o], P_["team"], P_.get("num", ""), show, dim, glow, arms_up(k, p, o), run,
+                        P_.get("height", 6.6))
     tags, TAGS = TAGS, None
     place_tags(c, tags)
     for p_on, lab, w in S_.get("steps", []):

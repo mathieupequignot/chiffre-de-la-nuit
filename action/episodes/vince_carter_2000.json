@@ -1,0 +1,1357 @@
+{
+ "file": "action_vince_carter_2000",
+ "title": "Le « dunk de la mort » de Vince Carter par-dessus Frédéric Weis (JO de Sydney 2000)",
+ "teams": {
+  "A": {
+   "code": "USA",
+   "color": [
+    240,
+    240,
+    244
+   ],
+   "num": [
+    20,
+    40,
+    100
+   ],
+   "shorts": [
+    236,
+    236,
+    240
+   ]
+  },
+  "B": {
+   "code": "FRA",
+   "color": [
+    20,
+    60,
+    160
+   ],
+   "num": [
+    255,
+    255,
+    255
+   ],
+   "shorts": [
+    16,
+    50,
+    140
+   ]
+  }
+ },
+ "paint": [
+  30,
+  60,
+  130
+ ],
+ "floor_text": "JO DE SYDNEY 2000",
+ "players": {
+  "carter": {
+   "team": "A",
+   "label": "CARTER",
+   "pos": [
+    -16,
+    24
+   ],
+   "height": 6.5
+  },
+  "payton": {
+   "team": "A",
+   "label": "PAYTON",
+   "pos": [
+    4,
+    28
+   ]
+  },
+  "u3": {
+   "team": "A",
+   "pos": [
+    3,
+    11
+   ]
+  },
+  "u4": {
+   "team": "A",
+   "pos": [
+    17,
+    17
+   ]
+  },
+  "u5": {
+   "team": "A",
+   "pos": [
+    -9,
+    13
+   ]
+  },
+  "weis": {
+   "team": "B",
+   "label": "WEIS",
+   "pos": [
+    -2,
+    8
+   ],
+   "height": 7.2
+  },
+  "bonato": {
+   "team": "B",
+   "label": "BONATO",
+   "pos": [
+    -5,
+    19
+   ]
+  },
+  "f3": {
+   "team": "B",
+   "pos": [
+    6,
+    13
+   ]
+  },
+  "f4": {
+   "team": "B",
+   "pos": [
+    14,
+    20
+   ]
+  },
+  "f5": {
+   "team": "B",
+   "pos": [
+    -13,
+    22
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "JO DE SYDNEY 2000",
+   "big": "2,18 MÈTRES",
+   "color": "red",
+   "voice": "[excited] Un Français de deux mètres dix-huit sous le panier… et Vince Carter va lui sauter par-dessus.",
+   "cam": {
+    "from": [
+     [
+      -14,
+      54,
+      26
+     ],
+     [
+      -6,
+      13,
+      4
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -11,
+      50,
+      22
+     ],
+     [
+      -6,
+      13,
+      4
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "carter",
+    "weis"
+   ],
+   "glow": [
+    "weis"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "payton"
+    }
+   ],
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "SEPTEMBRE 2000",
+   "big": "USA – FRANCE",
+   "color": "white",
+   "voice": "Septembre 2000, Jeux olympiques de Sydney : États-Unis contre France.",
+   "cam": {
+    "from": "wide_right",
+    "to": [
+     [
+      22,
+      66,
+      50
+     ],
+     [
+      0,
+      15,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "carter",
+    "weis",
+    "payton"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "payton"
+    }
+   ],
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "LEAD",
+   "small": "DÉBUT DE 2E MI-TEMPS",
+   "big": "USA +15",
+   "color": "red",
+   "voice": "Les Américains mènent de quinze points.",
+   "cam": {
+    "from": [
+     [
+      0,
+      74,
+      52
+     ],
+     [
+      0,
+      16,
+      0
+     ],
+     1400
+    ],
+    "to": [
+     [
+      0,
+      70,
+      48
+     ],
+     [
+      0,
+      16,
+      0
+     ],
+     1450
+    ]
+   },
+   "labels": false,
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "payton"
+    }
+   ],
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "MISS",
+   "small": "GARY PAYTON ATTAQUE…",
+   "big": "LAY-UP RATÉ",
+   "color": "red",
+   "voice": "Gary Payton rate son lay-up, la France récupère.",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      12,
+      42,
+      16
+     ],
+     [
+      0,
+      10,
+      6
+     ],
+     1350
+    ],
+    "to": [
+     [
+      10,
+      38,
+      15
+     ],
+     [
+      0,
+      10,
+      6.5
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "payton",
+    "bonato"
+   ],
+   "focus": [
+    "payton",
+    "bonato",
+    "weis"
+   ],
+   "moves": {
+    "payton": {
+     "to": [
+      2,
+      8
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "bonato": {
+     "to": [
+      -3.5,
+      16
+     ],
+     "p": [
+      0.3,
+      0.85
+     ]
+    },
+    "weis": {
+     "to": [
+      -1.5,
+      7
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    }
+   },
+   "jumps": {
+    "payton": [
+     0.42,
+     0.68,
+     2.2
+    ],
+    "weis": [
+     0.45,
+     0.68,
+     1.6
+    ]
+   },
+   "arms": {
+    "payton": [
+     0.42,
+     0.62
+    ],
+    "weis": [
+     0.45,
+     0.66
+    ]
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "payton",
+     "p": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "payton",
+     "result": "miss",
+     "apex": 2.5,
+     "hf": 9,
+     "p": [
+      0.45,
+      0.66
+     ]
+    },
+    {
+     "do": "arc",
+     "from": [
+      -0.6,
+      5.25,
+      10.4
+     ],
+     "to": "bonato",
+     "ht": 6.5,
+     "apex": 3,
+     "p": [
+      0.66,
+      0.92
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "bonato",
+     "h": 6.5,
+     "p": [
+      0.92,
+      1
+     ]
+    }
+   ],
+   "sfx": [
+    [
+     "clang",
+     0.66
+    ]
+   ],
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "PASS",
+   "small": "YANN BONATO RELANCE…",
+   "big": "DANS LE DOS",
+   "color": "yellow",
+   "voice": "Yann Bonato relance… avec une passe dans le dos.",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      8,
+      44,
+      22
+     ],
+     [
+      -8,
+      17,
+      3
+     ],
+     1400
+    ],
+    "to": [
+     [
+      4,
+      42,
+      20
+     ],
+     [
+      -9,
+      18,
+      3
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "bonato",
+    "carter"
+   ],
+   "focus": [
+    "bonato",
+    "carter",
+    "f5"
+   ],
+   "moves": {
+    "f5": {
+     "to": [
+      -16,
+      28
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "carter": {
+     "to": [
+      -12,
+      21
+     ],
+     "p": [
+      0.45,
+      0.95
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "bonato",
+     "h": 6.5,
+     "p": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "bonato",
+     "hf": 3.5,
+     "to": "carter",
+     "ht": 5,
+     "apex": 1.2,
+     "p": [
+      0.45,
+      0.95
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "carter",
+     "h": 5,
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ],
+   "arms": {
+    "carter": [
+     0.75,
+     0.95
+    ]
+   },
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE CARTER",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Vince Carter.",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -30,
+      40,
+      14
+     ],
+     [
+      -11,
+      18,
+      4
+     ],
+     1400
+    ],
+    "to": [
+     [
+      -28,
+      38,
+      13
+     ],
+     [
+      -11,
+      18,
+      4
+     ],
+     1550
+    ]
+   },
+   "focus": [
+    "carter"
+   ],
+   "glow": [
+    "carter"
+   ],
+   "labels": [
+    "carter"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "carter",
+     "h": 5
+    }
+   ],
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "STEAL",
+   "small": "INTERCEPTION !",
+   "big": "2 DRIBBLES…",
+   "color": "yellow",
+   "voice": "Interception ! Deux dribbles… et devant lui, Frédéric Weis. Deux mètres dix-huit.",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      20,
+      30,
+      11
+     ],
+     [
+      -6,
+      11,
+      5
+     ],
+     1250
+    ],
+    "to": [
+     [
+      18,
+      27,
+      10
+     ],
+     [
+      -5,
+      10,
+      5
+     ],
+     1300
+    ]
+   },
+   "focus": [
+    "carter",
+    "weis"
+   ],
+   "labels": [
+    "carter",
+    "weis"
+   ],
+   "glow": [
+    "weis"
+   ],
+   "moves": {
+    "carter": {
+     "to": [
+      -8,
+      13
+     ],
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    "weis": {
+     "to": [
+      -3,
+      8
+     ],
+     "p": [
+      0.2,
+      0.7
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "carter",
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "carter",
+     "h": 6,
+     "p": [
+      0.7,
+      1
+     ]
+    }
+   ],
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "JUMP",
+   "small": "1,98 M CONTRE 2,18 M",
+   "big": "IL DÉCOLLE…",
+   "color": "white",
+   "voice": "Carter, un mètre quatre-vingt-dix-huit, décolle… et passe par-dessus !",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      15,
+      27,
+      9
+     ],
+     [
+      -3.5,
+      9,
+      9
+     ],
+     1350
+    ],
+    "to": [
+     [
+      14,
+      26,
+      9
+     ],
+     [
+      -3.5,
+      9,
+      9
+     ],
+     1400
+    ]
+   },
+   "focus": [
+    "carter",
+    "weis"
+   ],
+   "labels": [
+    "carter",
+    "weis"
+   ],
+   "moves": {
+    "carter": {
+     "to": [
+      -1,
+      6
+     ],
+     "p": [
+      0.15,
+      1
+     ]
+    }
+   },
+   "jumps": {
+    "carter": [
+     0.15,
+     1.4,
+     5.5
+    ]
+   },
+   "arms": {
+    "carter": [
+     0.15,
+     1
+    ],
+    "weis": [
+     0.5,
+     1
+    ]
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "carter",
+     "h": 8.2
+    }
+   ],
+   "score": [
+    69,
+    54
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DUNK !",
+   "big": "LE DUNK DE LA MORT",
+   "color": "green",
+   "voice": "[excited] Dunk ! En France, on l'appellera : le dunk de la mort.",
+   "score": [
+    71,
+    54
+   ],
+   "cam": {
+    "from": [
+     [
+      3,
+      30,
+      17
+     ],
+     [
+      -1,
+      6,
+      7.5
+     ],
+     1550
+    ],
+    "to": [
+     [
+      4,
+      32,
+      18
+     ],
+     [
+      -1,
+      6,
+      7
+     ],
+     1450
+    ]
+   },
+   "cut": true,
+   "labels": false,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "rim_shake": [
+    0,
+    0.5
+   ],
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "jumps": {
+    "carter": [
+     -0.5,
+     0.5,
+     5.2
+    ]
+   },
+   "arms": {
+    "carter": [
+     0,
+     0.3
+    ]
+   },
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      1.5
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      1,
+      7,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "PAS UN HASARD",
+   "big": "LE ROI DU DUNK",
+   "color": "yellow",
+   "voice": "Pas un hasard : quelques mois plus tôt, il avait gagné le concours de dunks de la NBA.",
+   "chip": "REPLAY · RECONSTITUTION",
+   "score": [
+    71,
+    54
+   ],
+   "cam": {
+    "from": [
+     [
+      -7,
+      34,
+      56
+     ],
+     [
+      -7,
+      14,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      -7,
+      33,
+      54
+     ],
+     [
+      -7,
+      14,
+      0
+     ],
+     1530
+    ]
+   },
+   "labels": [
+    "carter",
+    "weis",
+    "bonato"
+   ],
+   "moves": {
+    "bonato": {
+     "from": [
+      -3.5,
+      16
+     ],
+     "to": [
+      -3.5,
+      16
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "carter": {
+     "from": [
+      -16,
+      24
+     ],
+     "to": [
+      -1,
+      6
+     ],
+     "p": [
+      0.25,
+      0.9
+     ]
+    },
+    "weis": {
+     "from": [
+      -3,
+      8
+     ],
+     "to": [
+      -3,
+      8
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "f5": {
+     "from": [
+      -16,
+      28
+     ],
+     "to": [
+      -16,
+      28
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "jumps": {
+    "carter": [
+     0.72,
+     0.98,
+     5
+    ]
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       -3.5,
+       16
+      ],
+      [
+       -12,
+       21
+      ]
+     ],
+     "color": "red",
+     "p": [
+      0.02,
+      0.25
+     ]
+    },
+    {
+     "pts": [
+      [
+       -16,
+       24
+      ],
+      [
+       -12,
+       21
+      ],
+      [
+       -8,
+       13
+      ],
+      [
+       -1,
+       6
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0.25,
+      0.9
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.05,
+     "1 · PASSE DANS LE DOS",
+     [
+      2,
+      19,
+      5
+     ]
+    ],
+    [
+     0.3,
+     "2 · INTERCEPTION",
+     [
+      -19,
+      24,
+      5
+     ]
+    ],
+    [
+     0.5,
+     "3 · 2 DRIBBLES",
+     [
+      -14,
+      11,
+      5
+     ]
+    ],
+    [
+     0.75,
+     "4 · PAR-DESSUS",
+     [
+      6,
+      8,
+      7
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "pass",
+     "from": "bonato",
+     "hf": 3.5,
+     "to": [
+      -12,
+      21,
+      5
+     ],
+     "apex": 1,
+     "p": [
+      0.02,
+      0.25
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "carter",
+     "p": [
+      0.25,
+      0.7
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "carter",
+     "h": 8.2,
+     "p": [
+      0.7,
+      0.95
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WEIS",
+   "small": "FRÉDÉRIC WEIS, 15 ANS APRÈS",
+   "big": "ON PEUT VOLER",
+   "color": "white",
+   "voice": "Weis, lui, dira quinze ans plus tard : « J'ai appris que les gens pouvaient voler. »",
+   "score": [
+    71,
+    54
+   ],
+   "cam": {
+    "from": [
+     [
+      8,
+      26,
+      12
+     ],
+     [
+      -3,
+      8,
+      5
+     ],
+     1500
+    ],
+    "to": [
+     [
+      6,
+      24,
+      11
+     ],
+     [
+      -3,
+      8,
+      5
+     ],
+     1650
+    ]
+   },
+   "focus": [
+    "weis"
+   ],
+   "glow": [
+    "weis"
+   ],
+   "labels": [
+    "weis"
+   ]
+  },
+  {
+   "cue": "GOLD",
+   "small": "FINALE · USA – FRANCE",
+   "big": "MÉDAILLE D'OR",
+   "color": "green",
+   "voice": "Quelques jours plus tard, en finale, les Américains battent encore la France : médaille d'or olympique.",
+   "cam": {
+    "from": [
+     [
+      0,
+      40,
+      22
+     ],
+     [
+      -2,
+      10,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      8,
+      38,
+      24
+     ],
+     [
+      -2,
+      10,
+      4
+     ],
+     1300
+    ]
+   },
+   "confetti": true,
+   "labels": [
+    "carter"
+   ],
+   "glow": [
+    "carter"
+   ],
+   "celebrate": [
+    "carter",
+    "payton",
+    "u3",
+    "u4",
+    "u5"
+   ],
+   "moves": {
+    "payton": {
+     "to": [
+      2,
+      12
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "u3": {
+     "to": [
+      -4,
+      13
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "u4": {
+     "to": [
+      4,
+      9
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "u5": {
+     "to": [
+      -6,
+      9
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "carter": {
+     "to": [
+      -1,
+      10
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    }
+   },
+   "score": [
+    85,
+    75
+   ],
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "LE PLUS GRAND DUNK DE L'HISTOIRE",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Le plus grand dunk de l'histoire : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    71,
+    54
+   ],
+   "cam": {
+    "from": [
+     [
+      -22,
+      60,
+      40
+     ],
+     [
+      0,
+      14,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      22,
+      60,
+      40
+     ],
+     [
+      0,
+      14,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "carter",
+    "weis"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "JUMP",
+  "p": 0.5,
+  "lines": [
+   "LE DUNK QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "SYDNEY 2000 · PAR-DESSUS 2,18 M"
+ },
+ "caption": "Un Français de 2,18 m sous le panier… et Vince Carter qui lui saute PAR-DESSUS 😳 JO de Sydney 2000, États-Unis – France : en France, on l'appelle « le dunk de la mort » 🏀\nLe plus grand dunk de l'histoire : oui ou non ? 👇",
+ "yt_title": "Vince Carter saute par-dessus un Français de 2,18 m : le « dunk de la mort » (JO 2000) 😳",
+ "hashtags": [
+  "#NBA",
+  "#VinceCarter",
+  "#DunkDeLaMort",
+  "#FredericWeis",
+  "#EquipeDeFrance",
+  "#TeamUSA",
+  "#JO",
+  "#Sydney2000",
+  "#dunk",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "Wikipedia (Dunk of Death)",
+  "ESPN (via TSN)",
+  "NBA.com / The Athletic",
+  "theScore",
+  "NBC Sports",
+  "Fox News",
+  "Yahoo Sports",
+  "Sports Illustrated",
+  "Wikipedia (USA 2000)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/Dunk_of_Death",
+  "https://www.tsn.ca/after-15-years-those-who-saw-vince-carter-leap-over-frederic-weis-in-sydney-still-can-t-believe-what-they-witnessed-19.85761",
+  "https://www.nba.com/news/the-athletic-vince-carter-and-his-olympics-dunk-of-death-still-among-elite-plays-25-years-later",
+  "https://www.thescore.com/nba/news/837768",
+  "https://www.nbcsports.com/olympics/news/vince-carter-frederic-weis-olympics-dunk-de-la-mort",
+  "https://www.foxnews.com/sports/this-day-sports-history-vince-carter-throws-down-dunk-heard-around-world",
+  "https://ca.sports.yahoo.com/blogs/nba-ball-dont-lie/dunk-history--vince-carter-leaps-over-7-foot-2-frederic-weis-154053965.html",
+  "https://www.si.com/nba/cavaliers/onsi/nba/cavaliers/nba-amico/this-date-in-nba-history",
+  "https://en.wikipedia.org/wiki/2000_United_States_men%27s_Olympic_basketball_team"
+ ]
+}
