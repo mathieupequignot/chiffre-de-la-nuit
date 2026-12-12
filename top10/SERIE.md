@@ -68,7 +68,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Jaylen Brown — brown.png (ajouté le 14/11 ; épisode du ven. 11 déc. 2026 ; 76ers depuis juillet 2026 → `color` Sixers dans le JSON)
 - [x] Trae Young — trae.png (ajouté le 14/11 ; épisode du sam. 12 déc. 2026 ; Wizards depuis janvier 2026 → `color` Wizards dans le JSON)
 - [x] Jalen Brunson — brunson.png (ajouté le 14/11 ; épisode du lun. 14 déc. 2026)
-- [ ] Donovan Mitchell — mitchell.png (ajouté le 14/11)
+- [x] Donovan Mitchell — mitchell.png (ajouté le 14/11 ; épisode du mar. 15 déc. 2026)
 (Photos aussi présentes mais jugées pas assez « grand public » pour la série : banchero, coulibaly, cunningham, maxey,
 reaves, risacher, sarr, towns — à utiliser seulement s'ils font l'actualité.)
 Critère de choix : uniquement des superstars très connues du grand public (objectif : un maximum de vues).
@@ -126,6 +126,38 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 21 — Donovan Mitchell (« 5 trucs fous sur Donovan Mitchell ») — programmé le mar. 15 déc. 2026, 12:30
+- Choix du joueur : **Mitchell**, dernier non coché du programme (pas de vote en cours). Créneau : lun. 14/12 pris
+  (Brunson) → mar. 15/12. Équipe vérifiée : **Cavaliers** (journal de match ESPN 2026-27 : 20 pts à Miami le 10/12,
+  31 pts contre Orlando le 6/12). Couleur Cavs via `color` [134,0,56] (TEAM non modifiée). `nba_id` = 1628378.
+- Faits : rêvait de baseball, père coach/manager dans l'organisation des Mets, poignet cassé au lycée → basket (MLB.com,
+  NBA.com Cavs, SI) ; 13e choix de Denver échangé le soir même à Utah contre Trey Lyles + le 24e choix, lien avec
+  l'épisode Gobert (NBA.com ×2, Bleacher Report) ; concours de dunks 2018 gagné en rookie avec le maillot de Vince Carter
+  et son 360 (NBC Sports, ESPN) ; 71 pts le 2/01/2023 contre Chicago, lancer franc raté exprès à 3 s de la fin avec
+  2 pts de retard, rebond, égalisation, prolongation, le plus depuis les 81 de Kobe (ABC7/AP, CBS, NBC Sports) ; n°1 :
+  sweat avec la définition du mot « rookie » (10/04/2018) contre Ben Simmons (absent toute sa 1re saison), et Simmons
+  gagne le trophée (NBA.com, CBS ×2, NBC Sports). Écartés : bat boy des Kingsport Mets (une seule source : MLB.com),
+  dunk « par-dessus » Kevin Hart (NBC dit par-dessus, ESPN dit Hart comme accessoire → doute), remplaçant d'Aaron
+  Gordon au concours (non vérifié), « J'étais nul au basket » (SI seul, NBA.com dit le contraire).
+- Améliorations testées (2) : **(1) question de fin « Réponds en 1 mot : Mitchell ou Simmons ? »** (voix, écran `end`,
+  légende), reprise mot pour mot de la formule des duels. Pourquoi : stats du 12/12 → les duels avec « Réponds en 1 mot »
+  font 5–7 commentaires (Ant-Shai 24 / 7, Jokić-Shaq 19 / 5) même avec peu de likes, alors que les « A ou B » des
+  « 5 trucs » retombent à 0 (Brown 26 / 0, Trae 28 / 0, Booker 49 / 0). **(2) accroche « cliffhanger »** (« Soixante et
+  onze points… mais un sweat s'est retourné contre lui ! » : le n°1 est annoncé sans être expliqué) au lieu de
+  l'affirmation choc. Pourquoi : Virlo semaine du 30/11/2026 : cliffhanger 33,2 % de percées, mystère 32,4 % (choc 32,4 %,
+  question 26,7 %). Ligne « 📩 Envoie-la à un pote » (test labo) présente dans la file.
+- Tendances relevées : Virlo listicles sport toujours au 19/11 (médiane des percées 85 s, mais on garde 30–40 s : nos
+  meilleurs épisodes sont à ~38 s) ; rien de neuf côté FR. Pas de changement de code.
+- Stats Instagram (12 déc. ~14:15, 469 abonnés) : Morant **139 / 2**, Tatum 97 / 1, Booker 49 / 0, Embiid 44 / 0, Brown
+  **26 / 0** (1 j), Trae **28 / 0** en ~2 h (bon départ) ; duels LeBron-Curry 122 / 9, Luka-SGA 81 / 8, Ant-Shai 24 / 7,
+  Jokić-Shaq 19 / 5 ; actions Lillard 37, Kawhi 28 ; drills 1–41 ; chiffre Towns 11.
+- Rendu (arène) : **39,8 s** (149 mots, à la limite : viser ≤ 140 la prochaine fois). Aucun débordement, pion visible,
+  cartes complètes (3 cases), shout « RATÉ EXPRÈS ! » lisible, emoji 😂, avatar centré. Miniature OK (« CLASH EN SWEAT ! »).
+- **Photos : stock épuisé** (0 joueur non traité avec photo dans le programme). Mathieu a été prévenu le 9/12 (cette
+  semaine) → pas de relance aujourd'hui ; **la tâche du dim. 13/12 n'a plus de joueur** : prendre un « pas assez grand
+  public » qui fait l'actu (Towns : chiffre de la nuit du 11/12, 33 pts avec les Knicks) ou, à défaut, notifier Mathieu
+  (nouvelle semaine dès le lun. 14/12 : relancer l'alerte photos avec la proposition Jordan, Kobe, Shaq, Iverson, Magic,
+  Bird, Dirk, Tony Parker, Kawhi Leonard, Anthony Davis).
 ### Épisode 20 — Jalen Brunson (« 5 trucs fous sur Jalen Brunson ») — programmé le lun. 14 déc. 2026, 12:30
 - Choix du joueur : **Brunson**, 1er non coché du programme (pas de vote en cours). Créneau : sam. 12/12 pris (Trae)
   → lun. 14/12. Équipe vérifiée : **Knicks** (NBC Sports, 6/12/2026 : 37 pts contre Washington, 5e défaite de suite ;
