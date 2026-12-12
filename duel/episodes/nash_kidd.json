@@ -1,0 +1,56 @@
+{
+  "format": "duel",
+  "file": "duel_nash_kidd",
+  "players": {
+    "a": {"name": "NASH", "nba_id": 959, "color": [229, 96, 32]},
+    "b": {"name": "KIDD", "nba_id": 467, "color": [0, 83, 188]}
+  },
+  "hook": "[excited] Nash a deux trophées de MVP, Kidd zéro… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "2 MVP À 0… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS EN CARRIÈRE", "a": "17 387", "b": "17 529", "unit": "SAISON RÉGULIÈRE", "win": "b", "note": "SEULEMENT 142 POINTS D'ÉCART",
+     "voice": "Points en carrière : Kidd, de justesse. Point Kidd !"},
+    {"label": "POINTS PAR MATCH", "a": "14,3", "b": "12,6", "unit": "MOYENNE EN CARRIÈRE", "win": "a",
+     "voice": "Mais par match, c'est Nash. Égalité !"},
+    {"label": "PASSES EN CARRIÈRE", "a": "10 335", "b": "12 091", "unit": "SAISON RÉGULIÈRE", "win": "b",
+     "voice": "Les passes : plus de douze mille pour Kidd !"},
+    {"label": "TITRES DE MVP", "a": "2", "b": "0", "win": "a", "note": "NASH : 2005 ET 2006",
+     "voice": "Les MVP : deux à zéro. Deux partout !"},
+    {"label": "TITRES NBA", "a": "0", "b": "1", "win": "b", "note": "KIDD : CHAMPION AVEC DALLAS EN 2011",
+     "voice": "Les titres : Kidd, champion en deux mille onze. Point Kidd !"},
+    {"label": "LANCERS FRANCS", "a": "90,4 %", "b": "78,5 %", "unit": "RÉUSSITE EN CARRIÈRE", "win": "a", "count": false,
+     "voice": "Lancers francs : plus de quatre-vingt-dix pour cent pour Nash. Trois partout !"},
+    {"label": "MÉDAILLES D'OR", "a": "0", "b": "2", "unit": "AUX JEUX OLYMPIQUES", "win": "b", "note": "KIDD : SYDNEY 2000 ET PÉKIN 2008",
+     "voice": "L'or olympique : deux médailles pour Kidd. Il repasse devant !"},
+    {"label": "SAISONS À 50-40-90", "a": "4", "b": "0", "unit": "TIRS · 3 PTS · LANCERS", "win": "a", "note": "RECORD DE L'HISTOIRE POUR NASH",
+     "voice": "[excited] Dernière manche : quatre saisons à cinquante, quarante, quatre-vingt-dix pour Nash… il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Nash ou Kidd ?",
+  "cover_tag": "DUEL DE MENEURS",
+  "caption": "Nash ou Kidd ? 8 stats, face à face 🏀🎯 Les 2 MVP contre la bague et l'or olympique… et le score final va faire débat 😳\nRéponds en 1 mot : Nash ou Kidd ? 👇",
+  "yt_title": "Nash vs Kidd : 8 stats, qui gagne ? 🏀🎯",
+  "hashtags": ["#NBA", "#SteveNash", "#JasonKidd", "#Suns", "#Mavericks", "#Nets", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "nash": [
+      "https://www.espn.com/nba/player/stats/_/id/592",
+      "https://www.statmuse.com/nba/ask/nash-stats",
+      "https://www.si.com/nba/2015/03/21/steve-nash-retires-hall-of-fame-career-lakers-suns-mavericks",
+      "https://www.si.com/nba/2015/08/28/steve-nash-retirement-legacy-hall-of-fame-suns-mavericks-lakers",
+      "https://www.nba.com/lakers/features/130802_405090_club",
+      "https://www.fiba.basketball/en/news/olympic-legends-steve-nash"
+    ],
+    "kidd": [
+      "https://africa.espn.com/nba/player/stats/_/id/429/jason-kidd",
+      "https://basketball.realgm.com/player/Jason-Kidd/Summary/302",
+      "https://www.nba.com/news/hall-fame-jason-kidd-profile",
+      "https://www.fiba.basketball/en/news/jason-kidd-s-olympic-invincibility",
+      "https://olympics.com/en/athletes/jason-kidd"
+    ],
+    "both": [
+      "https://www.landofbasketball.com/player_comparison_stats/jason_kidd_vs_steve_nash.htm"
+    ],
+    "note": "Saison régulière, carrière entière (deux retraités). Points 17 387 vs 17 529, points/match 14,3 vs 12,6, passes 10 335 vs 12 091, lancers francs 90,4 % vs 78,5 % : ESPN (fiches des deux) + Land of Basketball (comparaison) + StatMuse (moyennes Nash) + RealGM / NBA.com (totaux Kidd). MVP : Nash 2005 et 2006 (SI x2), Kidd jamais (2e du vote derrière Duncan : NBA.com ; aucun MVP chez RealGM). Titres : Kidd 2011 avec Dallas (RealGM + NBA.com), Nash aucun (SI). Or olympique : Kidd Sydney 2000 et Pékin 2008 (FIBA + olympics.com + RealGM « 2x Gold Medalist »), Nash sans médaille (Canada éliminé en quart par la France en 2000 : FIBA ; non qualifié en 2004 : SI). 50-40-90 : Nash 4 fois, record (SI + NBA.com Lakers), Kidd 0 (40,0 % aux tirs en carrière). Écartés : All-Star (Nash 7 ou 8 selon les pages de SI), interceptions (rang « 2e de l'histoire » peut-être dépassé par Chris Paul), adresse à 3 pts (redondante avec le 50-40-90)."
+  }
+}
