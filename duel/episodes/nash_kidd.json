@@ -9,11 +9,11 @@
   "hook_tag": "2 MVP À 0… ET POURTANT ?",
   "rounds": [
     {"label": "POINTS EN CARRIÈRE", "a": "17 387", "b": "17 529", "unit": "SAISON RÉGULIÈRE", "win": "b", "note": "SEULEMENT 142 POINTS D'ÉCART",
-     "voice": "Points en carrière : Kidd, de justesse. Point Kidd !"},
+     "voice": "Points en carrière : Kidd, à cent quarante-deux points près. Point Kidd !"},
     {"label": "POINTS PAR MATCH", "a": "14,3", "b": "12,6", "unit": "MOYENNE EN CARRIÈRE", "win": "a",
-     "voice": "Mais par match, c'est Nash. Égalité !"},
+     "voice": "Mais en moyenne par match, c'est Nash. Égalité !"},
     {"label": "PASSES EN CARRIÈRE", "a": "10 335", "b": "12 091", "unit": "SAISON RÉGULIÈRE", "win": "b",
-     "voice": "Les passes : plus de douze mille pour Kidd !"},
+     "voice": "Les passes : plus de douze mille pour Kidd. Il reprend la tête !"},
     {"label": "TITRES DE MVP", "a": "2", "b": "0", "win": "a", "note": "NASH : 2005 ET 2006",
      "voice": "Les MVP : deux à zéro. Deux partout !"},
     {"label": "TITRES NBA", "a": "0", "b": "1", "win": "b", "note": "KIDD : CHAMPION AVEC DALLAS EN 2011",
@@ -21,7 +21,7 @@
     {"label": "LANCERS FRANCS", "a": "90,4 %", "b": "78,5 %", "unit": "RÉUSSITE EN CARRIÈRE", "win": "a", "count": false,
      "voice": "Lancers francs : plus de quatre-vingt-dix pour cent pour Nash. Trois partout !"},
     {"label": "MÉDAILLES D'OR", "a": "0", "b": "2", "unit": "AUX JEUX OLYMPIQUES", "win": "b", "note": "KIDD : SYDNEY 2000 ET PÉKIN 2008",
-     "voice": "L'or olympique : deux médailles pour Kidd. Il repasse devant !"},
+     "voice": "L'or olympique : deux médailles pour Kidd, zéro pour Nash. Kidd repasse devant !"},
     {"label": "SAISONS À 50-40-90", "a": "4", "b": "0", "unit": "TIRS · 3 PTS · LANCERS", "win": "a", "note": "RECORD DE L'HISTOIRE POUR NASH",
      "voice": "[excited] Dernière manche : quatre saisons à cinquante, quarante, quatre-vingt-dix pour Nash… il égalise !"}
   ],
