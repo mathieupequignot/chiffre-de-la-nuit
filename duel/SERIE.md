@@ -81,16 +81,40 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Victor Wembanyama vs Shaquille O'Neal — programmé sam. 5 déc. 2026, 20:00 (« APRÈS 3 SAISONS »)
 - [x] Nikola Jokić vs Shaquille O'Neal — programmé jeu. 10 déc. 2026, 20:00 (1er non coché ; Shaq absent depuis le 5 déc., Jokić depuis le 1er)
 - [x] Bill Russell vs Wilt Chamberlain — programmé sam. 12 déc. 2026, 20:00 (1er non coché ; aucun duel restant n'a de photo)
-- [ ] Steve Nash vs Jason Kidd
+- [x] Steve Nash vs Jason Kidd — programmé lun. 14 déc. 2026, 20:00 (1er non coché ; aucun duel restant n'a de photo)
 - [x] LeBron James vs Stephen Curry — programmé mar. 8 déc. 2026, 20:00 (passé devant : 2 photos ; Shaq déjà dans les duels des 3 et 5 déc., SGA le 7 → pas Edwards-SGA le lendemain)
 - [x] Luka Dončić vs Shai Gilgeous-Alexander — programmé lun. 7 déc. 2026, 20:00 (passé devant : 2 photos, joueurs jamais vus dans un duel ; Shaq déjà dans les duels des 3 et 5 déc., Curry le 4)
 - [x] Anthony Edwards vs Shai Gilgeous-Alexander — programmé ven. 11 déc. 2026, 20:00 (passé devant Russell-Chamberlain et Nash-Kidd : 2 photos ; SGA absent depuis le lun. 7)
 - [ ] Tim Duncan vs Kevin Garnett
 - [ ] Hakeem Olajuwon vs David Robinson
 - [ ] Michael Jordan vs Magic Johnson
+- [ ] LeBron James vs Kevin Durant (2 photos)
+- [ ] Nikola Jokić vs Joel Embiid (2 photos)
+- [ ] Victor Wembanyama vs Giannis Antetokounmpo (2 photos)
+- [ ] Kobe Bryant vs Allen Iverson
+- [ ] Dirk Nowitzki vs Tim Duncan
+- [ ] Michael Jordan vs Larry Bird
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 19 — Nash vs Kidd — programmé le lun. 14 déc. 2026, 20:00
+- Préparé automatiquement le sam. 12 déc. 1er duel non coché ; aucun duel restant n'a de photo pour les deux joueurs (ni nash.png ni kidd.png,
+  pas de nouvelle photo de joueur du programme dans top10/assets/) → 2 silhouettes (nba_id 959 et 467, vérifiés via les URL nba.com/stats/player), rendu OK.
+- Nash = a (orange Suns 229,96,32), Kidd = b (bleu Mavericks 0,83,188 : son titre 2011) : très bon contraste.
+- Accroche « tu » : « Nash a deux trophées de MVP, Kidd zéro… et pourtant, tu vas voir, le score va te surprendre ! », hook_tag « 2 MVP À 0… ET POURTANT ? ».
+  cover_tag « DUEL DE MENEURS » (15 car., OK avec la chèvre). Test « réponds en 1 mot » appliqué (« Nash ou Kidd ? »).
+- Manches : points carrière 17 387 vs 17 529 (K, note « SEULEMENT 142 POINTS D'ÉCART »), points/match 14,3 vs 12,6 (N), passes 10 335 vs 12 091 (K),
+  MVP 2 vs 0 (N), titres 0 vs 1 (K, Dallas 2011), lancers francs 90,4 % vs 78,5 % (N, `count: false`), or olympique 0 vs 2 (K, 2000 et 2008),
+  saisons à 50-40-90 4 vs 0 (N, record) → 4-4. Le contraste « Kidd plus de points au total / Nash plus par match » ouvre bien le duel.
+  Écartés : All-Star (Nash 7 ou 8 selon deux articles de SI), interceptions 899 vs 2 684 (note « 2e de l'histoire » peut-être dépassée par Chris Paul),
+  adresse à 3 pts (redondante avec le 50-40-90).
+- Sources : ESPN (fiches des deux) + Land of Basketball (comparaison) + StatMuse (Nash) + RealGM + NBA.com (profil Hall of Fame de Kidd),
+  SI x2 (MVP, 50-40-90, pas de titre), NBA.com Lakers (club 50-40-90), FIBA x2 + olympics.com (JO).
+- Appris : 1re version à 30,5 s (voix trop courtes, ~6 mots) → voix de manche allongées à ~10 mots : 33,5 s. Viser 8-11 mots.
+  Avec une `note`, la `unit` n'apparaît pas sous les valeurs (on lit la note) : mettre l'info utile dans la note. cdn.nba.com et stats.nba.com
+  inaccessibles depuis la session (proxy) → vérifier les nba_id par une recherche web. WebFetch : Wikipedia (Nash) introuvable ; ESPN, StatMuse,
+  Land of Basketball, RealGM, SI, NBA.com, FIBA, olympics.com lisibles. Programme complété de 6 rivalités (dont 3 avec 2 photos).
+- Résultats : à relever.
 ### Duel 18 — Russell vs Chamberlain — programmé le sam. 12 déc. 2026, 20:00
 - Préparé automatiquement le jeu. 10 déc. 1er duel non coché ; aucun duel restant n'a de photo pour les deux joueurs (ni russell.png ni chamberlain.png,
   pas de nouvelle photo dans top10/assets/) → 2 silhouettes (nba_id 78049 et 76375), rendu OK.
