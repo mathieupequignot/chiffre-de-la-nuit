@@ -546,5 +546,35 @@
   "vues": {
    "youtube": 225
   }
+ },
+ "action_lillard_2019": {
+  "date": "2026-12-10",
+  "heure": "12:30",
+  "format": "action",
+  "titre": "Le tir du logo de Damian Lillard au buzzer contre OKC (2019)",
+  "accroche": "115-115, le chrono qui défile… et Damian Lillard qui tire du logo, à 11 mètres, au buzzer 😳 Puis il fait au revoir au banc d'Oklahoma City 👋 Playoffs ",
+  "vues": {
+   "youtube": 286
+  }
+ },
+ "drill_wall-shooting": {
+  "date": "2026-12-10",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Pas de panier ? pas d'excuse. Exercice basket : Wall Shootin",
+  "accroche": "Pas de panier ? Pas d'excuse. 🏀 Wall shooting : cible à 3 m sur un mur. Si le ballon revient droit, ta mécanique est alignée. 👇",
+  "vues": {
+   "youtube": 458
+  }
+ },
+ "duel_duel_jokic_shaq": {
+  "date": "2026-12-10",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "Jokić vs Shaq : 8 stats, qui gagne ? 🃏💪",
+  "accroche": "Jokić ou Shaq ? 8 stats, face à face 🃏💪 Le génie de Denver contre la force de la nature… et le score final va faire débat 😳",
+  "vues": {
+   "youtube": 389
+  }
  }
 }
