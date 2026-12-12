@@ -1,0 +1,131 @@
+{
+  "file": "5_trucs_fous_mitchell",
+  "nba_id": "1628378",
+  "photo": "mitchell.png",
+  "color": [
+    134,
+    0,
+    56
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR DONOVAN MITCHELL"
+  ],
+  "header": "5 TRUCS FOUS SUR MITCHELL",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "MITCHELL"
+  ],
+  "cover_tag": "CLASH EN SWEAT !",
+  "hook": "[excited] Soixante et onze points en un match… mais un sweat s'est retourné contre lui !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Petit, il rêvait de baseball : son père coachait chez les Mets. Un poignet cassé… et il passe au basket !",
+      "visual": {
+        "type": "versus",
+        "no": "BASEBALL ?",
+        "yes": "BASKET ✓",
+        "sub": "À CAUSE D'UN POIGNET CASSÉ"
+      },
+      "sources": [
+        "https://www.mlb.com/news/donovan-mitchell-baseball-connection-through-father",
+        "https://www.nba.com/cavaliers/news/features-donovan-mitchell-baseball-241017",
+        "https://www.si.com/nba/2023/12/11/cavaliers-donovan-mitchell-baseball-history"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. Draft : Denver le choisit treizième… et l'échange le soir même à Utah. Comme Gobert !",
+      "visual": {
+        "type": "big",
+        "value": "13",
+        "unit": "E",
+        "label": "CHOIX DE DENVER",
+        "sub": "ÉCHANGÉ À UTAH LE SOIR MÊME"
+      },
+      "sources": [
+        "https://www.nba.com/news/utah-jazz-acquire-draft-rights-donovan-mitchell-denver",
+        "https://www.nba.com/nuggets/news/nuggets-acquire-lyles-lydon-from-utah",
+        "https://bleacherreport.com/articles/2707115-donovan-mitchell-picked-no-13-in-nba-draft-nuggets-to-trade-him-to-jazz"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Rookie, il gagne le concours de dunks avec le maillot de Vince Carter !",
+      "visual": {
+        "type": "list",
+        "value": "CHAMPION !",
+        "label": "CONCOURS DE DUNKS 2018",
+        "items": [
+          "ENCORE ROOKIE",
+          "MAILLOT DE VINCE CARTER",
+          "SON 360 DE L'AN 2000"
+        ]
+      },
+      "sources": [
+        "https://www.nbcsports.com/nba/news/utahs-donovan-mitchell-wins-throwback-dunk-contest-with-vince-carter-tribute",
+        "https://global.espn.com/nba/story/_/id/22484050/utah-jazz-rookie-donovan-mitchell-wins-slam-dunk-contest-larry-nance-jr"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Trois secondes à jouer, deux points de retard : il rate exprès son lancer franc, reprend le rebond, égalise… et finit à soixante et onze points !",
+      "visual": {
+        "type": "big",
+        "value": "71",
+        "unit": " PTS",
+        "label": "RECORD DES CAVALIERS",
+        "sub": "LE PLUS DEPUIS LES 81 DE KOBE",
+        "shout": "RATÉ EXPRÈS !"
+      },
+      "sources": [
+        "https://abc7chicago.com/post/cavs-donovan-mitchell-scores-franchise-record-71-points-in-ot-win/12643757/",
+        "https://www.cbssports.com/nba/news/donovan-mitchell-scores-71-points-cavs-guard-shines-in-eighth-highest-scoring-performance-in-nba-history",
+        "https://nbcsports.com/nba/news/watch-donovan-mitchell-drop-insane-71-points-cavaliers-need-all-of-it-for-ot-win"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. Ben Simmons, absent toute sa première saison, se dit rookie de l'année. Mitchell répond avec un sweat : la définition de « rookie ». Le trophée ? Pour Simmons !",
+      "visual": {
+        "type": "emoji",
+        "emoji": "😂",
+        "top": "SON SWEAT « ROOKIE »",
+        "bottom": "TROPHÉE POUR SIMMONS"
+      },
+      "sources": [
+        "https://www.nba.com/news/donovan-mitchell-trolls-ben-simmons-simmons-pre-game-rookie-hoodie",
+        "https://www.cbssports.com/nba/news/donovan-mitchell-wears-humorous-hoodie-in-response-to-ben-simmons-rookie-of-the-year-comments",
+        "https://www.cbssports.com/nba/news/2017-18-nba-awards-sixers-ben-simmons-wins-rookie-of-the-year-over-donovan-mitchell-jayson-tatum",
+        "https://www.nbcsports.com/nba/news/ben-simmons-wins-nba-rookie-of-the-year"
+      ]
+    }
+  ],
+  "outro": "[excited] Le vrai rookie de l'année ? Réponds en un mot : Mitchell ou Simmons !",
+  "end": [
+    "VRAI ROOKIE DE L'ANNÉE :",
+    "MITCHELL OU SIMMONS ?"
+  ],
+  "caption": "5 trucs fous sur Donovan Mitchell 🤯 Le n°1 va te faire rire 😂\nLe vrai rookie de l'année 2018 ? Réponds en 1 mot : Mitchell ou Simmons ? 👇",
+  "yt_title": "5 trucs fous sur Donovan Mitchell 🤯",
+  "hashtags": [
+    "#NBA",
+    "#DonovanMitchell",
+    "#Mitchell",
+    "#Cavaliers",
+    "#Cavs",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "NBA.com",
+    "MLB.com",
+    "ESPN",
+    "CBS Sports",
+    "NBC Sports",
+    "Sports Illustrated",
+    "AP (ABC7)",
+    "Bleacher Report"
+  ]
+}
