@@ -69,8 +69,9 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Trae Young — trae.png (ajouté le 14/11 ; épisode du sam. 12 déc. 2026 ; Wizards depuis janvier 2026 → `color` Wizards dans le JSON)
 - [x] Jalen Brunson — brunson.png (ajouté le 14/11 ; épisode du lun. 14 déc. 2026)
 - [x] Donovan Mitchell — mitchell.png (ajouté le 14/11 ; épisode du mar. 15 déc. 2026)
+- [x] Karl-Anthony Towns — towns.png (réserve, pris car d'actualité : 33 pts à Charlotte le 10/12 ; épisode du mer. 16 déc. 2026)
 (Photos aussi présentes mais jugées pas assez « grand public » pour la série : banchero, coulibaly, cunningham, maxey,
-reaves, risacher, sarr, towns — à utiliser seulement s'ils font l'actualité.)
+reaves, risacher, sarr — à utiliser seulement s'ils font l'actualité.)
 Critère de choix : uniquement des superstars très connues du grand public (objectif : un maximum de vues).
 Si la photo du joueur est présente dans top10/assets/, mettre `"photo": "<fichier>"` dans le JSON de l'épisode.
 **Quand il ne reste plus que 4 joueurs non traités avec photo**, le signaler à Mathieu par notification Claude sur son téléphone (pas Discord) pour qu'il en envoie
@@ -126,6 +127,41 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 22 — Karl-Anthony Towns (« 5 trucs fous sur Karl-Anthony Towns ») — programmé le mer. 16 déc. 2026, 12:30
+- Choix du joueur : **stock épuisé** (tous les joueurs « grand public » avec photo sont traités, aucune nouvelle photo dans
+  top10/assets/) → comme prévu au carnet de Mitchell, on prend dans la réserve le plus connu qui fait l'actu : **Towns**
+  (chiffre de la nuit du 11/12 : 33 pts / 10 rbd à Charlotte le 10/12 ; 8 doubles-doubles de suite au journal de match
+  ESPN). Équipe vérifiée : **Knicks** (ESPN, journal de match 2026-27). Créneau : lun. 14/12 trop proche, mar. 15/12 pris
+  (Mitchell) → **mer. 16/12**. Couleur Knicks via `color` [0,107,182] (TEAM non modifiée). `nba_id` = townska01. Lien
+  avec l'épisode Brunson (lun. 14/12, coéquipier). Attention : le chiffre de la nuit Towns n'a fait que 11 likes (Mitchell
+  29) → joueur moins porteur, à comparer.
+- Faits : à 16 ans, encore au lycée (St. Joseph, NJ), sélectionné en équipe nationale dominicaine coachée par Calipari
+  (ESPN, Yahoo) ; étudiant en kinésiologie à Kentucky, veut devenir médecin « quand le ballon sera dégonflé » (Bleacher
+  Report, Fox Sports) ; concours à 3 points 2022 gagné avec la pire cote (13 contre 1), 29 en finale contre 26 pour Trae
+  Young et Kennard, 1er pivot vainqueur (CBS, KSAT/AP, ESPN) ; 62 pts (record des Wolves, 44 en 1re mi-temps) et défaite
+  128-125 contre Charlotte le 22/01/2024 (CBS News/AP, NBA.com) ; n°1 : blessé au pouce, sur le banc des Knicks à
+  Philadelphie en pull des Eagles (janv. 2025), se change à la mi-temps : « Sweat stains ain't it on ESPN » (Bleacher
+  Report, Philadelphia Inquirer, SI). Écartés : « l'une des pires équipes de l'Est » (une seule source : CBS News), date
+  exacte du match à Philly (15 ou 16/01 selon les sources → « janvier »), explication « pit stains » chez Fallon (SI seul).
+- Améliorations testées : **aucune nouvelle variable** : 2e mesure des deux tests de Mitchell (pas encore publié) pour ne
+  pas trancher sur un seul épisode : **question de fin « Réponds en 1 mot : Towns ou Dirk ? »** (débat sur sa phrase « le
+  meilleur grand shooteur de l'histoire », liée au n°3) et **accroche cliffhanger** (« Soixante-deux points en un match…
+  mais c'est son pull qui a fait le buzz ! »). Texte ramené à 137 mots (consigne ≤ 140).
+- Tendances relevées : Virlo listicles sport toujours au 19/11 (rien de neuf) ; faceless.so (benchmark 2026, 1 an de
+  séries sans visage) : le titre d'accroche à l'écran ne change rien aux vues, la durée un peu (< 30 s : indice 110,
+  45–59 s : 88) → on reste à 30–40 s, piste « ~30 s » déjà testée sur Flagg. Pas de changement de gabarit ni de code.
+- Stats Instagram (13 déc. ~14:15, 470 abonnés) : Trae **48 / 0** (~1 j, bon niveau), Brown **26 / 0** (2 j), Booker
+  50 / 0, Morant 139 / 2, Tatum 97 / 1 ; duels « Réponds en 1 mot » : Ant-Shai 27 / 8, Jokić-Shaq 19 / 6, Russell-Wilt
+  17 / 2 ; action Vince Carter 2000 (« Réponds en 1 mot : oui ou non ») 35 / 1 en ~2 h ; drills 41–42 ; chiffre Mitchell
+  29 / 1, Towns 11 / 0. → la formule « Réponds en 1 mot » continue d'amener des commentaires ailleurs : à vérifier sur
+  Mitchell (15/12) et Towns (16/12).
+- Rendu (arène) : **37,1 s** (137 mots). Aucun débordement, pion visible, cartes complètes (3 barres sans note), emoji 💦
+  bien rendu, avatar centré. Miniature OK (« PULL DES EAGLES ?! » ne touche pas l'emoji).
+- **Photos : stock épuisé** (0 joueur « grand public » non traité avec photo ; réserve restante : banchero, coulibaly,
+  cunningham, maxey, reaves, risacher, sarr). Mathieu prévenu le 9/12 (même semaine) → pas de relance aujourd'hui.
+  **La tâche du lun. 14/12 doit envoyer la relance** (nouvelle semaine) avec la proposition Jordan, Kobe, Shaq, Iverson,
+  Magic, Bird, Dirk, Tony Parker, Kawhi Leonard, Anthony Davis, et prendre en attendant un joueur de la réserve qui fait
+  l'actu (Cunningham, Maxey, Banchero ; Sarr/Risacher/Coulibaly pour le public FR).
 ### Épisode 21 — Donovan Mitchell (« 5 trucs fous sur Donovan Mitchell ») — programmé le mar. 15 déc. 2026, 12:30
 - Choix du joueur : **Mitchell**, dernier non coché du programme (pas de vote en cours). Créneau : lun. 14/12 pris
   (Brunson) → mar. 15/12. Équipe vérifiée : **Cavaliers** (journal de match ESPN 2026-27 : 20 pts à Miami le 10/12,
