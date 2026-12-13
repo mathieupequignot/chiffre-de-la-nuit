@@ -153,7 +153,8 @@ def hook_of(angle, p, ctx, rnd):
     if angle == "scorer":
         return rnd.choice([(f"Tu as vu ce que {last} a fait cette nuit ?", ["T'AS VU", f"{L} CETTE NUIT ?"]),
                            (f"{last} était injouable cette nuit.", [f"{L}", "INJOUABLE CETTE NUIT"])])
-    return rnd.choice([("Le meilleur joueur de la nuit, c'est lui.", ["LE MVP DE LA NUIT", "C'EST LUI"]),
+    # Labo 13 déc. 2026 : plus d'accroche mystère (« c'est lui ») : le joueur est nommé dès la 1re seconde.
+    return rnd.choice([(f"Le meilleur joueur de la nuit, c'est {last} !", ["LE MVP DE LA NUIT", f"C'EST {L}"]),
                        (f"Personne n'a fait mieux que {last} cette nuit.", ["PERSONNE N'A FAIT", f"MIEUX QUE {L}"])])
 
 
