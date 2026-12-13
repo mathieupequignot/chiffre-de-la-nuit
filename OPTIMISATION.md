@@ -65,6 +65,44 @@ reste dans ce journal et dans le résumé de la session ; notification télépho
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 13 déc. 2026 (dim.) — 6e passage
+**Chaîne.** OK : toutes les vidéos de la file jusqu'au 13 déc. 18:00 publiées sur les 4 réseaux (TikTok compris). Pas de chiffre
+les 10 et 12 déc. : « Aucun match terminé cette nuit » (nuits creuses de la Coupe NBA, comportement normal). Rapport : relève l'avant-veille
+(vidéos du 12 déc. pas encore mesurées). Vues YouTube manquantes/illisibles : duel Iverson-Curry, action Kyrie 2016, « 5 trucs » Brown (0, compteur raté ?).
+**Mesure.** Abonnés : Instagram **469–470** (+3 depuis le 9 déc.), YouTube **65** (+8), Facebook 1, TikTok non relevé.
+- **YouTube, médiane des vues ~J+1, 5–11 déc. vs 21 nov.–4 déc.** : duel **884 vs 352 (+150 %)** (1 243 / 527 / 1 114 / 389 / 884) ;
+  chiffre **888 vs 320** (1 457 / 877 / 325 / 898 / 927 / 774) ; « 5 trucs » **558 vs 262 (×2)** (1 118 / 558 / 562 / 306 ; Brown 0 exclu) ;
+  exercice **458 vs 447 (=)** (22 / 193 / 549 / 495 / 238 / 458 / 831) ; action **256** (Kawhi 225, Lillard 286 ; Jordan 211) = format le plus faible sur YouTube.
+- **Instagram, médiane des likes, 7–13 déc. vs 23 nov.–6 déc.** : « 5 trucs » **50 vs 29 (+72 %)** (Morant 139, Tatum 97, Booker 50, Trae 48, Brown 26) ;
+  duel 27 vs 25 mais **commentaires 33 en 5 duels vs 11 en 9** ; chiffre **11 vs ~15** (Jokić 4, Curry 7, Towns 11, Mitchell 30, Wemby 33) ;
+  exercice **13 vs 21 (−38 %)** (Tennis ball 1, Form shooting 5) ; action **37 vs ~63** (Kawhi 28, Lillard 37, Vince Carter 38).
+- Meilleures : « 5 trucs » Morant 139 / Tatum 97, duel LeBron-Curry 122 likes + 1 114 vues YT, chiffre Wemby 1 457 vues YT.
+  Pires : exercice Tennis ball 1 like, chiffre Jokić 4 / Curry 47 pts 7 likes (!), Thompson 3. Effet joueur toujours dominant ; heures fixes.
+**Verdicts (bilans du 13 déc.).**
+1. *Chiffre — Flagg retiré des `STARS`* : **GARDÉ (neutre)**. YouTube 836 depuis le 7 déc. (325 / 898 / 927 / 774) vs réf. ~960 (−13 %) ;
+   Instagram en baisse (11 vs 34) mais sans nuit Flagg concernée : baisse due aux joueurs/nuits, pas au réglage. Entre −20 % et +20 % → on garde l'état actuel.
+2. *Duel — « réponds en 1 mot »* : **GARDÉ**. Commentaires Instagram : Jokić-Shaq 6, Edwards-SGA 8, Russell-Wilt 2 (1 jour) = 16 en 3 duels
+   (réf. 4 en 5 duels) ; vues YouTube 389 / 884 = médiane 636 vs réf. ~520 (+22 %). Likes en baisse (17–27) mais affiches moins vendeuses que LeBron-Curry.
+3. *Exercice — titre YouTube « Exercice basket »* : **GARDÉ**. 8 exercices depuis le 4 déc. : médiane **476** vues (854 / 22 / 193 / 549 / 495 / 238 /
+   458 / 831) vs réf. 353 (+35 %) et 259 sur les 7 jours d'avant (+84 %).
+4. *« 5 trucs » — appel au partage en DM* : en cours (Morant/Tatum/Booker/Trae/Brown pas concernés ou trop tôt) → bilan mer. 23 déc.
+**Veille (13 déc.).** Recherches YouTube Shorts, Reels, TikTok, Facebook Reels, Shorts sans visage : rien de nouveau depuis le 9 déc. (mêmes sources :
+fraîcheur + recherche et originalité sur YouTube, partages en DM sur Reels, partages/revisionnages sur TikTok, originalité sur Facebook).
+**Changement (1).**
+1. *Chiffre — plus d'accroche mystère* (chiffre/pick.py, `hook_of`, cas par défaut) : « Le meilleur joueur de la nuit, c'est lui. » devient
+   « Le meilleur joueur de la nuit, c'est Mitchell ! » (voix de la 1re seconde, 1re ligne de légende TikTok/Instagram/Facebook, titre écran
+   « LE MVP DE LA NUIT / C'EST MITCHELL »). Hypothèse : décision de Mathieu (« toujours nommer le joueur tôt ») + effet du titre YouTube nommé (×400) :
+   entendre/lire le nom dès la 1re seconde retient mieux que « c'est lui ». Aperçu vérifié (nuit du 12–13 déc., 23,3 s, titre lisible, rien ne déborde ;
+   les noms longs sont réduits automatiquement à 1 000 px). Mesure : likes Instagram du chiffre (réf. médiane 11 sur 7 j, ~15 sur 2 sem.) et vues
+   YouTube (réf. ~840), en séparant les vidéos qui ont cette accroche. À partir du chiffre du 14 déc. **Bilan : dim. 27 déc.** (accroche tirée seulement
+   pour l'angle par défaut : attendre ≥ 3 vidéos concernées).
+**Non changé, volontairement.** « 5 trucs » (test DM en cours), duel et exercice (gardés aujourd'hui, une variable à la fois). Action : < 5 vues YouTube
+mesurées et rythme décidé par Mathieu.
+**Idées en attente.** **Action : titre YouTube plus « recherchable »** (format le plus faible sur YouTube, ~250 vues, alors que 1er sur Instagram début déc.) —
+à tester quand ≥ 5 vues YouTube seront mesurées ; exercice : surveiller la baisse Instagram (13 likes de médiane, YouTube en hausse) ; proposer à Mathieu
+un 4e créneau action (à revoir : Instagram de l'action en baisse cette semaine) ; séries YouTube Shorts (réglage de chaîne, Mathieu) ; jeton YouTube
+« lecture des stats » (Mathieu) ; « 5 trucs » ~60 s.
+
 ### 9 déc. 2026 (mer.) — 5e passage
 **Chaîne.** OK : toutes les vidéos du 7 au 9 déc. publiées sur les 4 réseaux (action Kawhi 2019 partie à 20:00). Rapport quotidien : tourne,
 mais part en retard (cron vers 04h–06h → rapporte l'avant-veille) ; le rapport des vidéos du 8 déc. n'est pas encore passé.
