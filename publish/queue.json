@@ -332,7 +332,20 @@
   "yt_desc": "Le meilleur joueur de la nuit, c'est lui. 🤯\nDonovan Mitchell : 38 pts, 4 reb, 4 pd avec Cleveland face à Golden State (défaite 106-116).\n\nIl lui manque quoi pour gagner ? 👇\n\n#Shorts #NBA #Mitchell",
   "at": "2026-12-13T08:00:00+01:00",
   "discord_mid": null,
-  "status": {},
-  "tiktok_caption": "Le meilleur joueur de la nuit, c'est lui. 🤯\nDonovan Mitchell : 38 pts, 4 reb, 4 pd avec Cleveland face à Golden State (défaite 106-116).\n\nIl lui manque quoi pour gagner ? 👇\n\n#Mitchell #NBA #Cavaliers #basketball #NBAFrance"
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
+  "tiktok_caption": "Le meilleur joueur de la nuit, c'est lui. 🤯\nDonovan Mitchell : 38 pts, 4 reb, 4 pd avec Cleveland face à Golden State (défaite 106-116).\n\nIl lui manque quoi pour gagner ? 👇\n\n#Mitchell #NBA #Cavaliers #basketball #NBAFrance",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7718679939310192662",
+   "instagram": "18214675453371968",
+   "facebook": "3466870543515148",
+   "youtube": "-UePb2TPiB4"
+  },
+  "tiktok_sent": true,
+  "reported": true
  }
 ]
