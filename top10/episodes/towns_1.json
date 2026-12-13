@@ -1,0 +1,144 @@
+{
+  "file": "5_trucs_fous_towns",
+  "nba_id": "townska01",
+  "photo": "towns.png",
+  "color": [
+    0,
+    107,
+    182
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR KARL-ANTHONY TOWNS"
+  ],
+  "header": "5 TRUCS FOUS SUR TOWNS",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "TOWNS"
+  ],
+  "cover_tag": "PULL DES EAGLES ?!",
+  "hook": "[excited] Soixante-deux points en un match… mais c'est son pull qui a fait le buzz !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. À seize ans, encore au lycée, il joue avec l'équipe nationale dominicaine, coachée par John Calipari !",
+      "visual": {
+        "type": "big",
+        "value": "16",
+        "unit": " ANS",
+        "label": "EN ÉQUIPE NATIONALE",
+        "sub": "RÉP. DOMINICAINE, AU LYCÉE"
+      },
+      "sources": [
+        "https://www.espn.com/high-school/boys-basketball/story/_/id/8001784/new-jersey-native-karl-towns-jr-16-play-dominican-republic-olympic-qualifying",
+        "https://ca.sports.yahoo.com/blogs/ncaab-the-dagger/karl-towns-16-old-kentucky-target-makes-dominican-171502178.html"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. À la fac, il étudie la kinésiologie. Son plan : devenir médecin… après le basket !",
+      "visual": {
+        "type": "versus",
+        "no": "BLOUSE BLANCHE ?",
+        "yes": "MAILLOT NBA ✓",
+        "sub": "MÉDECIN… APRÈS LE BASKET"
+      },
+      "sources": [
+        "https://bleacherreport.com/articles/2358526-the-karl-anthony-towns-story-kentucky",
+        "https://www.foxsports.com/stories/other/multifaceted-towns-just-scratching-the-surface"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Concours à trois points 2022 : la pire cote des parieurs… et il gagne ! Premier pivot à le remporter.",
+      "visual": {
+        "type": "bars",
+        "value": "29",
+        "label": "FINALE DU CONCOURS À 3 PTS",
+        "bars": [
+          [
+            "TOWNS",
+            "29",
+            1.0,
+            "accent"
+          ],
+          [
+            "TRAE YOUNG",
+            "26",
+            0.9,
+            "silver"
+          ],
+          [
+            "KENNARD",
+            "26",
+            0.9,
+            "silver"
+          ]
+        ]
+      },
+      "sources": [
+        "https://www.cbssports.com/nba/news/2022-nba-3-point-contest-results-karl-anthony-towns-breaks-record-flips-longest-odds-in-field-to-win",
+        "https://www.ksat.com/sports/2022/02/20/center-of-attention-towns-wins-all-star-3-point-contest/",
+        "https://www.espn.com/nba/story?id=33332664"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Soixante-deux points, record des Wolves… et pourtant, défaite contre Charlotte !",
+      "visual": {
+        "type": "big",
+        "value": "62",
+        "unit": " PTS",
+        "label": "RECORD DES WOLVES",
+        "sub": "ET DÉFAITE 128-125",
+        "shout": "ET PERDU !"
+      },
+      "sources": [
+        "https://www.cbsnews.com/minnesota/news/towns-scores-franchise-record-62-points-but-hornets-rally-for-128-125-win-over-timberwolves",
+        "https://www.nba.com/news/karl-anthony-towns-62-points"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. Blessé, la star des Knicks s'assoit sur le banc à Philadelphie… en pull des Eagles ! À la mi-temps, il se change : trop de taches de sueur pour la télé !",
+      "visual": {
+        "type": "emoji",
+        "emoji": "💦",
+        "top": "PULL DES EAGLES À PHILLY",
+        "bottom": "TACHES DE SUEUR À LA TÉLÉ"
+      },
+      "sources": [
+        "https://bleacherreport.com/articles/10151044-karl-anthony-towns-explains-changing-out-of-eagles-outfit-during-knicks-vs-76ers",
+        "https://inquirer.com/sixers/karl-anthony-towns-eagles-sweater-sixers-knicks-jalen-brunson-20250116.html",
+        "https://www.si.com/nba/knicks/news/new-york-knicks-karl-anthony-towns-addresses-infamous-wardrobe-malfunction"
+      ]
+    }
+  ],
+  "outro": "[excited] Meilleur grand shooteur de l'histoire ? Réponds en un mot : Towns ou Dirk !",
+  "end": [
+    "MEILLEUR GRAND SHOOTEUR :",
+    "TOWNS OU DIRK ?"
+  ],
+  "caption": "5 trucs fous sur Karl-Anthony Towns 🤯 Le n°1 va te faire rire 💦😂\nMeilleur grand shooteur de l'histoire ? Réponds en 1 mot : Towns ou Dirk ? 👇",
+  "yt_title": "5 trucs fous sur Karl-Anthony Towns 🤯",
+  "hashtags": [
+    "#NBA",
+    "#KarlAnthonyTowns",
+    "#Towns",
+    "#Knicks",
+    "#NewYorkKnicks",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "ESPN",
+    "Yahoo Sports",
+    "Bleacher Report",
+    "Fox Sports",
+    "CBS Sports",
+    "AP (KSAT, CBS News)",
+    "NBA.com",
+    "Philadelphia Inquirer",
+    "Sports Illustrated"
+  ]
+}
