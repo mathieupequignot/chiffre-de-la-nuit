@@ -1,0 +1,57 @@
+{
+  "format": "duel",
+  "file": "duel_lebron_durant",
+  "players": {
+    "a": {"name": "LEBRON", "photo": "lebron.png", "nba_id": 2544, "color": [0, 107, 182]},
+    "b": {"name": "DURANT", "photo": "durant.png", "nba_id": 201142, "color": [206, 17, 65]}
+  },
+  "hook": "[excited] LeBron a marqué plus de dix mille points de plus que Durant… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "+10 000 PTS… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS EN CARRIÈRE", "a": "43 700+", "b": "33 000+", "unit": "SAISON RÉGULIÈRE", "win": "a", "count": false,
+     "voice": "Points en carrière : plus de quarante-trois mille pour LeBron. Point LeBron !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "1", "b": "4", "unit": "FOIS N°1 EN NBA", "win": "b",
+     "voice": "Meilleur marqueur de la saison : quatre fois Durant, une fois LeBron. Égalité !"},
+    {"label": "TITRES NBA", "a": "4", "b": "2", "win": "a",
+     "voice": "Les titres : quatre bagues contre deux. LeBron reprend la tête !"},
+    {"label": "MÉDAILLES D'OR", "a": "3", "b": "4", "unit": "AUX JEUX OLYMPIQUES", "win": "b", "note": "DURANT : RECORD CHEZ LES HOMMES",
+     "voice": "L'or olympique : quatre médailles pour Durant, un record. Deux partout !"},
+    {"label": "TITRES DE MVP", "a": "4", "b": "1", "win": "a",
+     "voice": "Les trophées de MVP : quatre contre un. LeBron repasse devant !"},
+    {"label": "CLUB 50-40-90", "a": "NON", "b": "OUI", "count": false, "win": "b", "note": "DURANT Y EST ENTRÉ EN 2013",
+     "voice": "Le club cinquante, quarante, quatre-vingt-dix : Durant en fait partie. Trois partout !"},
+    {"label": "RECORD EN UN MATCH", "a": "61", "b": "55", "unit": "POINTS", "win": "a",
+     "voice": "Record de points en un match : soixante et un contre cinquante-cinq. Point LeBron !"},
+    {"label": "FINALES FACE À FACE", "a": "1", "b": "2", "unit": "FINALES GAGNÉES", "win": "b", "note": "2012 POUR LEBRON, 2017 ET 2018 POUR DURANT",
+     "voice": "[excited] Dernière manche, leurs Finales face à face : deux à un pour Durant… il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : LeBron ou Durant ?",
+  "cover_tag": "CHOC DES ROIS",
+  "caption": "LeBron ou Durant ? 8 stats, face à face 👑🐍 Le roi des points contre le roi de l'or olympique… et le score final va faire débat 😳\nRéponds en 1 mot : LeBron ou Durant ? 👇",
+  "yt_title": "LeBron vs Durant : 8 stats, qui gagne ? 👑",
+  "hashtags": ["#NBA", "#LeBron", "#KevinDurant", "#LeBronJames", "#KD", "#Sixers", "#Rockets", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "lebron": [
+      "https://www.statmuse.com/nba/ask/bron-career-stats",
+      "https://www.olympics.com/ioc/news/lebron-james-career-stats-records-awards-medals",
+      "https://www.nba.com/history/top-moments/lebron-james-wins-first-title-2012"
+    ],
+    "durant": [
+      "https://www.nba.com/news/kevin-durant-33000-points",
+      "https://wisevoter.com/world/us/2026/11/28/kevin-durant-reaches-33000-career-points",
+      "https://www.statmuse.com/nba/ask/kd-career-high",
+      "https://www.si.com/nba/clippers/news/kevin-durant-reacts-to-scoring-career-high-55-points-in-loss",
+      "https://www.on3.com/pro/news/kevin-durant-becomes-most-decorated-mens-basketball-olympian-with-4th-gold-medal-as-team-usa-defeats-france",
+      "https://www.nbcsports.com/nba/news/curry-lebron-durant-cement-legacies-paint-them-gold-at-paris-olympics",
+      "https://www.si.com/nba/2021/05/17/kyrie-irving-joins-50-40-90-club-brooklyn-nets-kevin-durant",
+      "https://wikiwand.com/en/articles/50%E2%80%9340%E2%80%9390_club"
+    ],
+    "both": [
+      "https://www.landofbasketball.com/player_comparison/kevin_durant_vs_lebron_james.htm",
+      "https://www.landofbasketball.com/player_comparison_points/kevin_durant_vs_lebron_james.htm"
+    ],
+    "note": "Saison régulière. Points : LeBron 43 766 (StatMuse ~7 déc. 2026 ; olympics.com au 4 déc., duel 15) → plancher 43 700+ ; Durant 33 006 le 26 nov. 2026 (NBA.com, Wisevoter) → plancher 33 000+ (écart > 10 000 pour l'accroche). Meilleur marqueur 1 vs 4 (Land of Basketball x2, olympics.com 2008 pour LeBron, NBA.com au duel 9). Titres 4 vs 2 et MVP 4 vs 1 (olympics.com + Land of Basketball ; Knicks champions 2026). Or olympique : LeBron 2008, 2012, 2024 (olympics.com, On3 « a trio ») ; Durant 2012, 2016, 2020, 2024 (On3, NBC). Club 50-40-90 : Durant 2012-13 (SI 2021 + Wikiwand, qui cite aussi 2022-23 → affiché OUI/NON) ; LeBron jamais (absent des listes, 73,7 % aux lancers francs en carrière selon Land of Basketball). Record en un match : LeBron 61 (3 mars 2014 vs Charlotte, SI + Fox/AP, duel 15 au 6 déc.) ; Durant 55 (2 avr. 2022 à Atlanta : StatMuse + SI). Finales face à face : 2012 Heat-Thunder (NBA.com history), 2017 et 2018 Warriors-Cavaliers (NBA.com + Fox/AP + CNBC, duel 15). Écartés : points par match (Durant 27,1 → ~27,0 qui baisse chaque soir, trop mouvant), MVP des Finales (4-2, redondant), lancers francs (écart moqueur), All-Star."
+  }
+}
