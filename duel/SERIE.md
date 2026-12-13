@@ -85,10 +85,10 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] LeBron James vs Stephen Curry — programmé mar. 8 déc. 2026, 20:00 (passé devant : 2 photos ; Shaq déjà dans les duels des 3 et 5 déc., SGA le 7 → pas Edwards-SGA le lendemain)
 - [x] Luka Dončić vs Shai Gilgeous-Alexander — programmé lun. 7 déc. 2026, 20:00 (passé devant : 2 photos, joueurs jamais vus dans un duel ; Shaq déjà dans les duels des 3 et 5 déc., Curry le 4)
 - [x] Anthony Edwards vs Shai Gilgeous-Alexander — programmé ven. 11 déc. 2026, 20:00 (passé devant Russell-Chamberlain et Nash-Kidd : 2 photos ; SGA absent depuis le lun. 7)
+- [x] LeBron James vs Kevin Durant — programmé mar. 15 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; LeBron absent depuis le 8 déc., Durant depuis le 30 nov.)
 - [ ] Tim Duncan vs Kevin Garnett
 - [ ] Hakeem Olajuwon vs David Robinson
 - [ ] Michael Jordan vs Magic Johnson
-- [ ] LeBron James vs Kevin Durant (2 photos)
 - [ ] Nikola Jokić vs Joel Embiid (2 photos)
 - [ ] Victor Wembanyama vs Giannis Antetokounmpo (2 photos)
 - [ ] Kobe Bryant vs Allen Iverson
@@ -97,6 +97,22 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 20 — LeBron vs Durant — programmé le mar. 15 déc. 2026, 20:00
+- Préparé automatiquement le dim. 13 déc. Passé devant les 3 premiers non cochés (sans photo) : lebron.png ET durant.png existent.
+  Jokić-Embiid écarté (Jokić le 10 déc.), Wemby-Giannis gardé pour un prochain créneau. Pas de nouvelle photo dans top10/assets/.
+- LeBron = a (bleu 76ers 0,107,182, assorti à sa photo en maillot PHILA bleu), Durant = b (rouge Rockets 206,17,65 ; photo en t-shirt Warriors bleu,
+  décalage acceptable) : très bon contraste. Le rouge 76ers habituel de LeBron aurait été trop proche du rouge Rockets.
+- Accroche « tu » : « LeBron a marqué plus de dix mille points de plus que Durant… et pourtant, tu vas voir, le score va te surprendre ! »
+  (43 766 − 33 006 = 10 760), hook_tag « +10 000 PTS… ET POURTANT ? ». cover_tag « CHOC DES ROIS » (13 car., OK avec la chèvre). Test « réponds en 1 mot » appliqué.
+- Manches : points carrière « 43 700+ » vs « 33 000+ » (L), meilleur marqueur 1 vs 4 (D), titres 4 vs 2 (L), or olympique 3 vs 4 (D, record chez les hommes),
+  MVP 4 vs 1 (L), club 50-40-90 NON vs OUI (D, 2013 ; `count: false`), record en un match 61 vs 55 (L), Finales face à face 1 vs 2 (D : 2012 contre 2017 et 2018) → 4-4.
+  Écartés : points par match (Durant 27,1 → ~27,0, baisse chaque soir à 21,6 de moyenne cette saison : trop mouvant face au 26,7 de LeBron), MVP des Finales
+  (redondant avec les titres), lancers francs (écart moqueur), All-Star.
+- Sources : StatMuse (LeBron 43 766 ~7 déc.) + olympics.com (palmarès, JO), NBA.com + Wisevoter (33 006 pts de Durant le 26 nov.), Land of Basketball (comparaison,
+  meilleurs marqueurs), On3 + NBC (JO), SI 2021 + Wikiwand (50-40-90), StatMuse + SI (55 pts), NBA.com history (Finales 2012), duel 15 (61 pts, Finales 2017-2018).
+- Appris : le 50-40-90 de Durant compte 1 ou 2 saisons selon les sources (2022-23 en 47 matchs listée par Wikipedia) → manche OUI/NON, honnête dans les deux cas.
+  Vidéo de 37,9 s à l'aperçu. WebFetch : en.wikipedia.org refusé (permission), wikiwand lisible ; ESPN Africa vide ; legionreport refusé (robots).
+- Résultats : à relever.
 ### Duel 19 — Nash vs Kidd — programmé le lun. 14 déc. 2026, 20:00
 - Préparé automatiquement le sam. 12 déc. 1er duel non coché ; aucun duel restant n'a de photo pour les deux joueurs (ni nash.png ni kidd.png,
   pas de nouvelle photo de joueur du programme dans top10/assets/) → 2 silhouettes (nba_id 959 et 467, vérifiés via les URL nba.com/stats/player), rendu OK.
