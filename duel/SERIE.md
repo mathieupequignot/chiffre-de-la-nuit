@@ -55,6 +55,8 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
   - `caption` : dernière ligne « Réponds en 1 mot : X ou Y ? 👇 » (au lieu de « C'est qui le meilleur pour toi ? 👇 »).
   Rien d'autre ne change (accroche choc, manches, titre YouTube, hashtags). Vérifier à l'aperçu que le `cta` tient sur l'écran
   de fin. Mesure : commentaires Instagram des duels (réf. 4 pour 5 duels) et vues YouTube (réf. médiane ~520). Bilan : dim. 13 déc.
+  → **Bilan du 13 déc. : GARDÉ** (16 commentaires Instagram sur les 3 premiers duels concernés contre 4 sur 5 avant ; vues YouTube
+  389 / 884, médiane +22 %). Consigne permanente.
 
 ## Fabriquer un épisode
 1. `duel/episodes/<slug>.json` (modèle : duel/episodes/jordan_lebron.json ; `"format": "duel"` obligatoire).
