@@ -70,7 +70,8 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Jalen Brunson — brunson.png (ajouté le 14/11 ; épisode du lun. 14 déc. 2026)
 - [x] Donovan Mitchell — mitchell.png (ajouté le 14/11 ; épisode du mar. 15 déc. 2026)
 - [x] Karl-Anthony Towns — towns.png (réserve, pris car d'actualité : 33 pts à Charlotte le 10/12 ; épisode du mer. 16 déc. 2026)
-(Photos aussi présentes mais jugées pas assez « grand public » pour la série : banchero, coulibaly, cunningham, maxey,
+- [x] Tyrese Maxey — maxey.png (réserve, pris car d'actualité : meilleur marqueur des Sixers 18-5 ; épisode du ven. 18 déc. 2026)
+(Photos aussi présentes mais jugées pas assez « grand public » pour la série : banchero, coulibaly, cunningham,
 reaves, risacher, sarr — à utiliser seulement s'ils font l'actualité.)
 Critère de choix : uniquement des superstars très connues du grand public (objectif : un maximum de vues).
 Si la photo du joueur est présente dans top10/assets/, mettre `"photo": "<fichier>"` dans le JSON de l'épisode.
@@ -127,6 +128,40 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 23 — Tyrese Maxey (« 5 trucs fous sur Tyrese Maxey ») — programmé le ven. 18 déc. 2026, 12:30
+- Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/ depuis le 12/12) → on prend dans
+  la réserve le plus connu qui fait l'actu : **Maxey** (ESPN/6abc 4/12/2026 : meilleur marqueur des Sixers, 25,1 pts,
+  Philadelphie 18-5, meilleur départ depuis plus de 20 ans, 13-0 dans les fins serrées ; SI 29/10 : « clear No. 1
+  option » devant LeBron, Embiid, Jaylen Brown). Cunningham écarté (blessé au genou depuis le 22/11, TSN 4/12). Équipe
+  vérifiée : **76ers**. Créneau : mer. 16/12 pris (Towns) → **ven. 18/12**. Couleur Sixers via `color` [0,107,182]
+  (TEAM non modifiée). `nba_id` = maxeyty01. Liens avec les épisodes LeBron, Embiid, Brown (coéquipiers).
+- Faits : rookie, 1re titularisation, 7 Sixers disponibles (Covid), 39 pts contre Denver le 9/01/2021 (NBA.com Sixers,
+  SI, Yahoo/NBC Sports Philly) ; 21e choix 2020 et meilleur marqueur devant LeBron/Embiid/Brown (theScore, SI, ESPN via
+  6abc) ; match 5 contre les Knicks (30/04/2024) : −6 à moins de 30 s, 7 pts (dont un « 4 points » et un tir à ~10 m),
+  victoire en prolongation (ESPN, Fox Sports) ; 54 pts à Milwaukee le 20/11/2025 au lendemain d'un match de 39 min,
+  ancien record 52 (CBS/AP, SI) ; n°1 : au match d'entraînement Blue x White (3/10/2026), il confie sa fille Marvel à
+  LeBron sur le banc, « Uncle Bron », LeBron : « Quand elle aura 10 ans, j'aurai la cinquantaine » (Complex, ClutchPoints,
+  EssentiallySports). Écartés : surnom « Papa Bron » / « Pawpaw Bron » (transcriptions différentes → « tonton Bron »,
+  la légende de la NBA), crossover sur son père à un camp (Heavy seul), incendie de la maison à Noël 2021 (pas drôle),
+  minutes exactes à Milwaukee (46 ½ ou 47 selon les sources → non dit à la voix).
+- Améliorations testées : **aucune nouvelle variable**, 3e mesure des deux tests de Mitchell/Towns (ni l'un ni l'autre
+  n'est encore publié) : **question de fin « Réponds en 1 mot : Maxey ou LeBron ? »** (patron des Sixers, lié au n°4) et
+  **accroche cliffhanger** (« Il marque plus que LeBron… et LeBron lui sert de baby-sitter ! » : le n°1 annoncé sans
+  être expliqué).
+- Tendances relevées : Virlo semaine du 30/11 (POV 33,3 %, cliffhanger 33,2 %, story tease 25,6 %, affirmation forte
+  22,4 %) → conforte l'accroche cliffhanger ; listicles sport toujours au 19/11 ; semaine du 7/12 inaccessible ; Revid
+  (13/12) : sport 2e thème tendance, « stable ». Rien de nouveau et mesuré → pas de changement de gabarit ni de code.
+- Stats Instagram (14 déc. ~14:15, 467 abonnés) : Trae **49 / 0** (2 j, au niveau de Booker 50), Brown **26 / 0** (3 j),
+  Brunson 2 / 0 en ~3 h (1er épisode avec « 📩 Envoie-la à un pote ») ; Morant 139 / 2, Tatum 97 / 1 ; duels « Réponds en
+  1 mot » : Ant-Shai 27 / 8, Jokić-Shaq 20 / 6, Russell-Wilt 17 / 2 ; action Vince Carter 39 / 1 ; chiffre Mitchell 30 / 1,
+  Wemby 15 (7 h) ; drills 3–43. → « Réponds en 1 mot » amène toujours des commentaires sur les duels ; à vérifier sur la
+  série à partir de Mitchell (15/12).
+- Rendu (arène) : **38,2 s** (≈135 mots de voix). Aucun débordement, pion visible, cartes complètes (3 cases, 2 barres +
+  note), shout « INCROYABLE ! » lisible, emoji 🍼 bien rendu, avatar centré. Miniature OK (« LEBRON EN NOUNOU ! »).
+- **Alerte photos envoyée à Mathieu le 14/12** (notification téléphone, nouvelle semaine) : 0 joueur « grand public »
+  non traité avec photo ; proposition Jordan, Kobe, Shaq, Iverson, Magic, Bird, Dirk, Tony Parker, Kawhi Leonard,
+  Anthony Davis. Ne pas relancer avant le lun. 21/12. En attendant, réserve restante : banchero, coulibaly, cunningham
+  (blessé), reaves, risacher, sarr → prendre celui qui fait l'actu (ou Wemby 3e épisode s'il n'y a rien).
 ### Épisode 22 — Karl-Anthony Towns (« 5 trucs fous sur Karl-Anthony Towns ») — programmé le mer. 16 déc. 2026, 12:30
 - Choix du joueur : **stock épuisé** (tous les joueurs « grand public » avec photo sont traités, aucune nouvelle photo dans
   top10/assets/) → comme prévu au carnet de Mitchell, on prend dans la réserve le plus connu qui fait l'actu : **Towns**
