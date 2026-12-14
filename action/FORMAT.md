@@ -60,7 +60,7 @@ x = ±22 (jusqu'à y = 14), arc de rayon 23,75 ; raquette x ∈ [−8, 8], y ∈
 - `players` : {id : {`team`, `num`, `label` (étiquette jaune, seulement pour les joueurs nommés), `pos` [x, y],
   `height` optionnel = taille du pion en pieds, défaut 6,6 (ex. 7,2 pour un pivot de 2,18 m)}}.
 - `scenes` (dans l'ordre) : `cue`, `small`, `big`, `color`, `voice` (balises [excited], [surprised] avec parcimonie),
-  `score` [A, B], `clock`, `cam` (nom de plan ou {"from": plan, "to": plan} ; plan = nom ou [[pos], [cible], focale]),
+  `score` [A, B], `clock`, `clock_run` [s début, s fin, p0, p1] (chrono qui défile pendant la scène), `cam` (nom de plan ou {"from": plan, "to": plan} ; plan = nom ou [[pos], [cible], focale]),
   `moves` {id : {`to` [x,y], `p` [début, fin] en fraction de scène, `from` optionnel}}, `jumps` {id : [p0, p1, hauteur]},
   `arms` {id : [p0, p1]} (bras levés), `celebrate` [ids], `ball` (liste d'opérations, voir ci-dessous), `labels`
   (true / false / [ids]), `focus` [ids] (les autres s'estompent), `glow` [ids], `chip`, `slowmo`, `cut`, `shake`,
@@ -85,7 +85,7 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] Kawhi Leonard, le tir au buzzer qui rebondit 4 fois, demi-finale de conférence 2019 match 7 (Sixers) — mer. 9 déc. 2026
 - [x] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5 — jeu. 10 déc. 2026
 - [x] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !) — dim. 13 déc. 2026
-- [ ] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs)
+- [x] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs) — mer. 16 déc. 2026
 - [ ] Reggie Miller, 8 points en 9 secondes au Madison Square Garden, 1995
 - [ ] Michael Jordan, « The Shot » sur Craig Ehlo, 1989
 - [ ] Robert Horry, le 3 points au buzzer contre Sacramento, finale de conférence 2002 match 4
@@ -97,6 +97,40 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 8 — Derek Fisher 2004 (le tir à 0,4 seconde) — programmé le mer. 16 déc. 2026, 20:00
+- Faits : 13 mai 2004, match 5 de demi-finale de conférence Ouest à San Antonio, série 2-2 (Wikipedia, Bleacher Report,
+  AP via Deseret News) ; Spurs champions en titre (AP + Wikipedia) ; Lakers menaient de 16 points, les Spurs reviennent
+  (AP « down 16 », Basketball-Reference : plus gros écart 61-45) ; panier de Kobe → 72-71 à 11,9 s (AP + B-Ref) ;
+  Duncan tire à 5,4 s (B-Ref, HuffPost, Lakers Nation), en déséquilibre (AP « off-balance », HuffPost) par-dessus
+  Shaquille O'Neal (Wikipedia, Lakers Nation, HuffPost) → 73-72 à 0,4 s (toutes) ; les Spurs croient avoir gagné (B/R) ;
+  temps mort des Lakers (Wikipedia + B-Ref) ; remise en jeu de Gary Payton (Wikipedia, AP, B-Ref) ; Kobe pris à deux (AP
+  « two defenders followed Bryant », HuffPost « double-teamed ») ; Fisher se démarque côté gauche (B/R « left elbow »,
+  HuffPost « left wing »), attrape, se retourne (AP, Wikipedia, Lakers Nation) et tire par-dessus Ginobili (AP + HuffPost) ;
+  74-73 (Wikipedia, AP) ; les Spurs protestent, la vidéo valide le panier (Wikipedia + AP) ; Popovich : le chrono est
+  parti en retard (Wikipedia « no doubt the clock started late », AP « definitely started late ») ; règle « Trent Tucker » :
+  sous 0,3 s, seule une claquette (ou un lob) compte (Wikipedia Trent Tucker + Wikipedia 0.4 Shot + Deadspin/Jezebel
+  « catch-and-shoot… no later than 0.4 ») ; match 6 deux jours plus tard (15 mai, B-Ref ; AP « Saturday ») gagné 88-78
+  par les Lakers, qui éliminent les Spurs (Wikipedia + Deadspin).
+  Écartés : distance des tirs (Duncan 18 ou 20 pieds, Fisher 16 ou 18) ; « 11 s » pour Kobe (Wikipedia) contre 11,9 s
+  (AP, B-Ref) → 0:11.9 ; « deux pas vers Payton » et le plan prévu (lob pour Shaq, Kobe vers la ligne de touche) — AP
+  seule ; série de 17 victoires à domicile des Spurs (AP seule) ; « One lucky shot deserves another » de Shaq (AP seule) ;
+  Fisher qui file vers le vestiaire (AP + Lakers Nation, coupé pour la durée, mais joué à l'image sur la scène IN) ;
+  numéros/couleurs (Lakers en violet, Spurs en blanc à domicile — non vérifiés noir sur blanc).
+- Mise en scène : comme Jordan 1998, deux actions au même panier — remise en jeu des Lakers au départ (accroche sur
+  0,4), `cut` pour le tir de Duncan (Spurs à l'attaque, Duncan qui part vers sa gauche face à Shaq), puis `cut` retour
+  sur la remise en jeu. Tir de Fisher filmé depuis l'aile droite (Fisher et Ginobili côte à côte, cercle à droite) ;
+  plan de dos abandonné (Ginobili caché derrière Fisher). Arc du ballon abaissé (`apex` 4,5) pour passer sous le score.
+  Question de débat nominative et clivante, comme Lillard : « Popovich jure que le chrono est parti en retard. Il a
+  raison : oui ou non ? » ; légende « Réponds en 1 mot ».
+- Amélioration testée : moteur — champ `clock_run` : le chrono défile pendant la scène (0:00.4 → 0:00.0 au ralenti,
+  entre la réception et le lâcher), pour rendre visible « le temps d'un clignement d'yeux » (action/main.py `scoreboard`).
+- Durée : 45,0 s (148 mots) — enfin au milieu de la fourchette.
+- Résultats (Instagram, relevé du 14 déc.) : Vince Carter 2000 = **38 likes, 1 commentaire** en un jour (dim. 12:30) —
+  le meilleur des trois derniers « action » (Lillard 37/0, Kawhi 28/0) et le 1er commentaire depuis LeBron ; à côté :
+  « 5 trucs fous » Trae 49/0 et Brown 26/0, duels Edwards–SGA 27/8 et Russell–Wilt 17/2, drills 3–43, chiffre de la
+  nuit 7–30. Les « action » sont maintenant dans la moyenne du compte (loin des 60–80 des premières finales) ; les duels
+  restent seuls à faire commenter. Piste : revenir aux finales / moments très connus en France, et tester la question
+  nominative au mercredi soir. Vues toujours indisponibles (permission insights refusée).
 ### Épisode 7 — Vince Carter 2000 (le « dunk de la mort » sur Frédéric Weis) — programmé le dim. 13 déc. 2026, 12:30
 - Faits : 25 sept. 2000, JO de Sydney, États-Unis – France, dernier match de poule (Wikipedia, NBA.com/The Athletic,
   Fox, theScore) ; USA +15 (Wikipedia + ESPN) ; 69-54 juste avant (theScore « opening minutes of the second half ») →
