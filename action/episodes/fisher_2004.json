@@ -1,0 +1,1657 @@
+{
+ "file": "action_fisher_2004",
+ "title": "Le tir à 0,4 seconde de Derek Fisher (Lakers – Spurs, playoffs 2004)",
+ "teams": {
+  "A": {
+   "code": "LAL",
+   "color": [
+    85,
+    37,
+    130
+   ],
+   "num": [
+    253,
+    185,
+    39
+   ],
+   "shorts": [
+    75,
+    30,
+    115
+   ]
+  },
+  "B": {
+   "code": "SA",
+   "color": [
+    238,
+    238,
+    242
+   ],
+   "num": [
+    20,
+    20,
+    24
+   ],
+   "shorts": [
+    232,
+    232,
+    236
+   ]
+  }
+ },
+ "floor_text": "PLAYOFFS NBA 2004",
+ "players": {
+  "fisher": {
+   "team": "A",
+   "num": "2",
+   "label": "FISHER",
+   "pos": [
+    0,
+    19.5
+   ]
+  },
+  "payton": {
+   "team": "A",
+   "num": "20",
+   "label": "PAYTON",
+   "pos": [
+    -26,
+    28
+   ]
+  },
+  "kobe": {
+   "team": "A",
+   "num": "8",
+   "label": "KOBE",
+   "pos": [
+    -4,
+    25
+   ]
+  },
+  "shaq": {
+   "team": "A",
+   "num": "34",
+   "label": "SHAQ",
+   "height": 7.1,
+   "pos": [
+    2.5,
+    8
+   ]
+  },
+  "l5": {
+   "team": "A",
+   "pos": [
+    15,
+    14
+   ]
+  },
+  "duncan": {
+   "team": "B",
+   "num": "21",
+   "label": "DUNCAN",
+   "height": 6.9,
+   "pos": [
+    3.5,
+    10
+   ]
+  },
+  "ginobili": {
+   "team": "B",
+   "num": "20",
+   "label": "GINOBILI",
+   "pos": [
+    1.2,
+    21.5
+   ]
+  },
+  "s3": {
+   "team": "B",
+   "pos": [
+    -3,
+    27.5
+   ]
+  },
+  "s4": {
+   "team": "B",
+   "pos": [
+    -6.5,
+    23.5
+   ]
+  },
+  "s5": {
+   "team": "B",
+   "pos": [
+    13,
+    15.5
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "PLAYOFFS NBA · IL RESTE",
+   "big": "0,4 SECONDE",
+   "color": "yellow",
+   "voice": "[excited] Zéro seconde quatre. Le temps d'un clignement d'yeux… et tout va basculer.",
+   "score": [
+    72,
+    73
+   ],
+   "clock": "0:00.4",
+   "cam": {
+    "from": [
+     [
+      -36,
+      54,
+      30
+     ],
+     [
+      -11,
+      23,
+      2
+     ],
+     1300
+    ],
+    "to": [
+     [
+      -30,
+      50,
+      26
+     ],
+     [
+      -10,
+      23,
+      2
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "payton",
+    "fisher"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "payton",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "MAI 2004 · SPURS – LAKERS",
+   "big": "2 – 2",
+   "color": "white",
+   "voice": "Mai 2004. San Antonio, champion en titre, reçoit les Lakers : deux partout.",
+   "cam": {
+    "from": [
+     [
+      0,
+      70,
+      46
+     ],
+     [
+      0,
+      15,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      12,
+      66,
+      42
+     ],
+     [
+      0,
+      16,
+      0
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "kobe",
+    "shaq",
+    "duncan"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "payton",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "BACK",
+   "small": "MENÉS DE 16, LES SPURS REVIENNENT…",
+   "big": "KOBE : 72 – 71",
+   "color": "white",
+   "voice": "Menés de seize points, les Spurs reviennent. Mais Kobe Bryant redonne l'avantage aux Lakers.",
+   "score": [
+    72,
+    71
+   ],
+   "clock": "0:11.9",
+   "cam": {
+    "from": [
+     [
+      14,
+      58,
+      34
+     ],
+     [
+      -3,
+      20,
+      1
+     ],
+     1450
+    ],
+    "to": [
+     [
+      8,
+      52,
+      28
+     ],
+     [
+      -4,
+      22,
+      2
+     ],
+     1600
+    ]
+   },
+   "labels": [
+    "kobe"
+   ],
+   "glow": [
+    "kobe"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "kobe",
+     "h": 4.5
+    }
+   ]
+  },
+  {
+   "cue": "DUN",
+   "small": "IL RESTE 5,4 SECONDES",
+   "big": "DUNCAN…",
+   "color": "yellow",
+   "voice": "Il reste cinq secondes. Tim Duncan, en déséquilibre, par-dessus Shaquille O'Neal…",
+   "score": [
+    72,
+    71
+   ],
+   "clock": "0:05.4",
+   "cut": true,
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -24,
+      44,
+      14
+     ],
+     [
+      -1,
+      14,
+      7
+     ],
+     1300
+    ],
+    "to": [
+     [
+      -22,
+      41,
+      13
+     ],
+     [
+      -1,
+      13,
+      7.5
+     ],
+     1400
+    ]
+   },
+   "focus": [
+    "duncan",
+    "shaq"
+   ],
+   "labels": [
+    "duncan",
+    "shaq"
+   ],
+   "moves": {
+    "duncan": {
+     "from": [
+      0.5,
+      22
+     ],
+     "to": [
+      -3.5,
+      23
+     ],
+     "p": [
+      0,
+      0.45
+     ]
+    },
+    "shaq": {
+     "from": [
+      0.5,
+      19.2
+     ],
+     "to": [
+      -2.6,
+      20
+     ],
+     "p": [
+      0.05,
+      0.45
+     ]
+    },
+    "ginobili": {
+     "from": [
+      -21,
+      6
+     ],
+     "to": [
+      -21,
+      6
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "kobe": {
+     "from": [
+      -18,
+      8.5
+     ],
+     "to": [
+      -18,
+      8.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "s3": {
+     "from": [
+      18,
+      20
+     ],
+     "to": [
+      18,
+      20
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "payton": {
+     "from": [
+      16,
+      18.5
+     ],
+     "to": [
+      16,
+      18.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "s4": {
+     "from": [
+      7,
+      8
+     ],
+     "to": [
+      7,
+      8
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "l5": {
+     "from": [
+      5.5,
+      10.5
+     ],
+     "to": [
+      5.5,
+      10.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "s5": {
+     "from": [
+      -12,
+      19
+     ],
+     "to": [
+      -12,
+      19
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "fisher": {
+     "from": [
+      -10.5,
+      16.5
+     ],
+     "to": [
+      -10.5,
+      16.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "jumps": {
+    "duncan": [
+     0.45,
+     0.78,
+     1.6
+    ],
+    "shaq": [
+     0.47,
+     0.78,
+     1.9
+    ]
+   },
+   "arms": {
+    "duncan": [
+     0.42,
+     0.6
+    ],
+    "shaq": [
+     0.45,
+     0.8
+    ]
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "duncan",
+     "p": [
+      0,
+      0.42
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "duncan",
+     "h": 8.3,
+     "p": [
+      0.42,
+      0.52
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "duncan",
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.52,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "DIN",
+   "small": "73 – 72 POUR SAN ANTONIO",
+   "big": "0,4 SECONDE",
+   "color": "red",
+   "voice": "Dedans ! San Antonio croit avoir gagné… mais il reste zéro quatre.",
+   "score": [
+    72,
+    73
+   ],
+   "clock": "0:00.4",
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      -10,
+      46,
+      16
+     ],
+     [
+      -3,
+      16,
+      5
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -6,
+      50,
+      18
+     ],
+     [
+      -3,
+      18,
+      4
+     ],
+     1300
+    ]
+   },
+   "labels": [
+    "duncan"
+   ],
+   "celebrate": [
+    "duncan",
+    "ginobili",
+    "s3",
+    "s4",
+    "s5"
+   ],
+   "moves": {
+    "ginobili": {
+     "to": [
+      -9,
+      16
+     ],
+     "p": [
+      0.2,
+      0.8
+     ]
+    },
+    "s3": {
+     "to": [
+      4,
+      20
+     ],
+     "p": [
+      0.2,
+      0.8
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.6,
+      6,
+      0.8
+     ],
+     "p": [
+      0.3,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "INB",
+   "small": "TEMPS MORT · REMISE DE PAYTON",
+   "big": "KOBE PRIS À 2",
+   "color": "red",
+   "voice": "Temps mort. Gary Payton remet en jeu. Kobe est pris à deux.",
+   "score": [
+    72,
+    73
+   ],
+   "clock": "0:00.4",
+   "cut": true,
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -30,
+      60,
+      44
+     ],
+     [
+      -9,
+      22,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -26,
+      56,
+      40
+     ],
+     [
+      -10,
+      24,
+      0
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "payton",
+    "kobe",
+    "fisher"
+   ],
+   "moves": {
+    "payton": {
+     "from": [
+      -26,
+      28
+     ],
+     "to": [
+      -26,
+      28
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "fisher": {
+     "from": [
+      0,
+      19.5
+     ],
+     "to": [
+      0,
+      19.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "ginobili": {
+     "from": [
+      1.2,
+      21.5
+     ],
+     "to": [
+      1.2,
+      21.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "kobe": {
+     "from": [
+      -4,
+      25
+     ],
+     "to": [
+      -15,
+      31
+     ],
+     "p": [
+      0.25,
+      0.95
+     ]
+    },
+    "s3": {
+     "from": [
+      -3,
+      27.5
+     ],
+     "to": [
+      -13.5,
+      33
+     ],
+     "p": [
+      0.28,
+      0.95
+     ]
+    },
+    "s4": {
+     "from": [
+      -6.5,
+      23.5
+     ],
+     "to": [
+      -16.5,
+      28.5
+     ],
+     "p": [
+      0.3,
+      0.95
+     ]
+    },
+    "shaq": {
+     "from": [
+      2.5,
+      8
+     ],
+     "to": [
+      2.5,
+      8
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "duncan": {
+     "from": [
+      3.5,
+      10
+     ],
+     "to": [
+      3.5,
+      10
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "l5": {
+     "from": [
+      15,
+      14
+     ],
+     "to": [
+      15,
+      14
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "s5": {
+     "from": [
+      13,
+      15.5
+     ],
+     "to": [
+      13,
+      15.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "payton",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE FISHER",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Derek Fisher.",
+   "score": [
+    72,
+    73
+   ],
+   "clock": "0:00.4",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -16,
+      46,
+      18
+     ],
+     [
+      -3,
+      19,
+      4
+     ],
+     1450
+    ],
+    "to": [
+     [
+      -14,
+      42,
+      15
+     ],
+     [
+      -3,
+      19,
+      4
+     ],
+     1650
+    ]
+   },
+   "focus": [
+    "fisher",
+    "ginobili",
+    "payton"
+   ],
+   "glow": [
+    "fisher"
+   ],
+   "labels": [
+    "fisher",
+    "ginobili"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "payton",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "SHOT",
+   "small": "ATTRAPE, SE RETOURNE…",
+   "big": "IL TIRE !",
+   "color": "white",
+   "voice": "Il se démarque à gauche, attrape, se retourne… et tire par-dessus Manu Ginobili.",
+   "score": [
+    72,
+    73
+   ],
+   "clock_run": [
+    0.4,
+    0.0,
+    0.3,
+    0.75
+   ],
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      16,
+      30,
+      12
+     ],
+     [
+      -5,
+      13.5,
+      6
+     ],
+     1250
+    ],
+    "to": [
+     [
+      15,
+      28,
+      12
+     ],
+     [
+      -5,
+      13,
+      6.5
+     ],
+     1320
+    ]
+   },
+   "focus": [
+    "fisher",
+    "ginobili",
+    "payton"
+   ],
+   "labels": [
+    "fisher",
+    "ginobili"
+   ],
+   "moves": {
+    "fisher": {
+     "to": [
+      -9,
+      20.5
+     ],
+     "p": [
+      0,
+      0.28
+     ]
+    },
+    "ginobili": {
+     "to": [
+      -7.2,
+      18.2
+     ],
+     "p": [
+      0.05,
+      0.5
+     ]
+    }
+   },
+   "jumps": {
+    "fisher": [
+     0.42,
+     0.68,
+     1.5
+    ],
+    "ginobili": [
+     0.45,
+     0.7,
+     1.8
+    ]
+   },
+   "arms": {
+    "fisher": [
+     0.36,
+     0.55
+    ],
+    "ginobili": [
+     0.42,
+     0.75
+    ]
+   },
+   "ball": [
+    {
+     "do": "pass",
+     "from": "payton",
+     "to": "fisher",
+     "apex": 3,
+     "p": [
+      0.02,
+      0.3
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "fisher",
+     "h": 8.0,
+     "p": [
+      0.3,
+      0.46
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "fisher",
+     "result": "make",
+     "apex": 4.5,
+     "p": [
+      0.46,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS !",
+   "big": "74 – 73",
+   "color": "green",
+   "voice": "[excited] Dedans ! Soixante-quatorze, soixante-treize !",
+   "score": [
+    74,
+    73
+   ],
+   "clock": "0:00.0",
+   "cam": {
+    "from": [
+     [
+      0,
+      24,
+      15
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1600
+    ],
+    "to": [
+     [
+      0,
+      26,
+      16
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1450
+    ]
+   },
+   "labels": false,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "moves": {
+    "fisher": {
+     "to": [
+      -24,
+      42
+     ],
+     "p": [
+      0.3,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "PAS UN HASARD",
+   "big": "LA LIMITE",
+   "color": "yellow",
+   "voice": "Pas un hasard : sous trois dixièmes, seule une claquette compte. Zéro quatre, c'est juste assez pour attraper et tirer.",
+   "score": [
+    74,
+    73
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      -8,
+      52,
+      70
+     ],
+     [
+      -7,
+      18,
+      0
+     ],
+     1150
+    ],
+    "to": [
+     [
+      -8,
+      50,
+      66
+     ],
+     [
+      -7,
+      18,
+      0
+     ],
+     1180
+    ]
+   },
+   "labels": [
+    "fisher",
+    "payton",
+    "ginobili",
+    "kobe"
+   ],
+   "moves": {
+    "fisher": {
+     "from": [
+      0,
+      19.5
+     ],
+     "to": [
+      -9,
+      20.5
+     ],
+     "p": [
+      0.1,
+      0.42
+     ]
+    },
+    "ginobili": {
+     "from": [
+      1.2,
+      21.5
+     ],
+     "to": [
+      -7.2,
+      18.2
+     ],
+     "p": [
+      0.15,
+      0.55
+     ]
+    }
+   },
+   "arms": {
+    "fisher": [
+     0.6,
+     0.72
+    ],
+    "ginobili": [
+     0.55,
+     0.8
+    ]
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       -26,
+       28
+      ],
+      [
+       -9,
+       20.5
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0.2,
+      0.45
+     ]
+    },
+    {
+     "pts": [
+      [
+       0,
+       19.5
+      ],
+      [
+       -9,
+       20.5
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0.1,
+      0.42
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.05,
+     "1 · REMISE",
+     [
+      -24,
+      33,
+      4
+     ]
+    ],
+    [
+     0.45,
+     "2 · ATTRAPE",
+     [
+      -11,
+      27,
+      5
+     ]
+    ],
+    [
+     0.68,
+     "3 · TIR · 0,4 S",
+     [
+      -3,
+      12,
+      5
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "payton",
+     "h": 5,
+     "p": [
+      0,
+      0.22
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "payton",
+     "to": "fisher",
+     "apex": 3,
+     "p": [
+      0.22,
+      0.45
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "fisher",
+     "h": 8,
+     "p": [
+      0.45,
+      0.62
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "fisher",
+     "result": "make",
+     "apex": 8,
+     "p": [
+      0.62,
+      0.95
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "REV",
+   "small": "LES SPURS PROTESTENT…",
+   "big": "PANIER VALIDÉ",
+   "color": "green",
+   "voice": "Les Spurs protestent. La vidéo valide le panier.",
+   "score": [
+    74,
+    73
+   ],
+   "clock": "FINAL",
+   "cam": {
+    "from": [
+     [
+      24,
+      60,
+      30
+     ],
+     [
+      -2,
+      22,
+      2
+     ],
+     1350
+    ],
+    "to": [
+     [
+      16,
+      56,
+      26
+     ],
+     [
+      -2,
+      22,
+      2
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "duncan",
+    "fisher"
+   ],
+   "glow": [
+    "fisher"
+   ],
+   "moves": {
+    "fisher": {
+     "from": [
+      -9,
+      20.5
+     ],
+     "to": [
+      -14,
+      30
+     ],
+     "p": [
+      0,
+      0.7
+     ]
+    },
+    "duncan": {
+     "to": [
+      -2,
+      16
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "sfx": [
+    [
+     "roar",
+     0.6
+    ]
+   ]
+  },
+  {
+   "cue": "WIN",
+   "small": "DEUX JOURS PLUS TARD…",
+   "big": "SPURS ÉLIMINÉS",
+   "color": "green",
+   "voice": "Deux jours plus tard, les Lakers éliminent les champions.",
+   "score": [
+    74,
+    73
+   ],
+   "clock": "FINAL",
+   "labels": false,
+   "celebrate": [
+    "fisher",
+    "payton",
+    "kobe",
+    "shaq",
+    "l5"
+   ],
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      60,
+      26
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      12,
+      56,
+      30
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ]
+   },
+   "moves": {
+    "fisher": {
+     "to": [
+      -1,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "payton": {
+     "to": [
+      -5,
+      32
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "kobe": {
+     "to": [
+      3,
+      33
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "shaq": {
+     "to": [
+      6,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "l5": {
+     "to": [
+      -3,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "duncan": {
+     "to": [
+      16,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "ginobili": {
+     "to": [
+      -16,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "s3": {
+     "to": [
+      20,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "s4": {
+     "to": [
+      -20,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "s5": {
+     "to": [
+      10,
+      8
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "fisher",
+     "h": 9
+    }
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "LE CHRONO EST PARTI EN RETARD ?",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Popovich jure que le chrono est parti en retard. Il a raison : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    74,
+    73
+   ],
+   "cam": {
+    "from": [
+     [
+      -20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "fisher"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "SHOT",
+  "p": 0.47,
+  "lines": [
+   "LE TIR QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "0,4 SECONDE · 74-73"
+ },
+ "caption": "Il reste 0,4 seconde. Duncan croit avoir gagné… et Derek Fisher attrape, se retourne et tire 😳 Lakers – Spurs, playoffs NBA 2004 🏀\nLe chrono est parti en retard : oui ou non ? Réponds en 1 mot 👇",
+ "yt_title": "Le tir à 0,4 seconde de Derek Fisher contre les Spurs (2004) 😳",
+ "hashtags": [
+  "#NBA",
+  "#DerekFisher",
+  "#Lakers",
+  "#Spurs",
+  "#Kobe",
+  "#TimDuncan",
+  "#Ginobili",
+  "#NBAPlayoffs",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "Wikipedia (0.4 Shot)",
+  "AP (Deseret News)",
+  "AP (Columbia Basin Herald)",
+  "Basketball-Reference",
+  "HuffPost",
+  "Bleacher Report",
+  "Lakers Nation",
+  "Deadspin (Jezebel)",
+  "Wikipedia (Trent Tucker)",
+  "NBA.com (Lakers)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/0.4_Shot",
+  "https://www.deseret.com/2004/5/14/19828890/shot-for-shot-151-lakers-74-spurs-73/",
+  "https://columbiabasinherald.com/news/2004/may/14/lakers-74-spurs-73-2",
+  "https://aws.basketball-reference.com/boxscores/pbp/200405130SAS.html",
+  "https://www.basketball-reference.com/boxscores/pbp/200405150LAL.html",
+  "https://www.huffpost.com/entry/derek-fisher-shot-anniversary_n_5317526",
+  "https://bleacherreport.com/articles/2463874-we-remember-derek-fisher-sinks-game-winner-vs-spurs-with-04-seconds-left",
+  "https://lakersnation.com/derek-fishers-0-4-shot-against-the-san-antonio-spurs-in-2004/amp",
+  "https://www.jezebel.com/remembering-a-play-derek-fisher-and-the-closest-buzzer-beater-ever",
+  "https://en.wikipedia.org/wiki/Trent_Tucker",
+  "https://www.nba.com/lakers/news/140513point4_10years"
+ ]
+}

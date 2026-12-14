@@ -408,7 +408,7 @@ def title(c, k, tl):
          alpha=min(1, max(0, tl - 0.06) / 0.12))
 
 
-def scoreboard(c, k):
+def scoreboard(c, k, p=0.0):
     S_ = SC[k]
     if "score" not in S_: return
     a_, b_ = S_["score"]; A, B = TEAM["A"], TEAM["B"]
@@ -422,8 +422,13 @@ def scoreboard(c, k):
     for txt, x, s in [(A["code"], 60, 34), (f"{a_} – {b_}", 280, 44), (B["code"], 499, 34)]:
         t = text_img(txt, "Black", s, (255, 255, 255)); im.alpha_composite(t, (int(x - t.width / 2), int(37 - t.height / 2)))
     blit(c, im, W / 2, 478)
-    if S_.get("clock"):
-        t = text_img(S_["clock"], "Black", 34, (20, 20, 24))
+    clock = S_.get("clock")
+    if S_.get("clock_run"):   # chrono qui défile pendant la scène : [secondes au début, à la fin, p0, p1]
+        c0, c1, q0, q1 = S_["clock_run"]
+        v = max(0.0, c0 + (c1 - c0) * min(1, max(0, (p - q0) / max(q1 - q0, 1e-3))))
+        clock = f"{int(v // 60)}:{v % 60:04.1f}"
+    if clock:
+        t = text_img(clock, "Black", 34, (20, 20, 24))
         ch = Image.new("RGBA", (t.width + 30, 52), (0, 0, 0, 0))
         ImageDraw.Draw(ch).rounded_rectangle([0, 0, ch.width - 1, 51], radius=14, fill=YEL + (255,))
         ch.alpha_composite(t, (15, int(26 - t.height / 2))); blit(c, ch, W / 2, 550)
@@ -575,7 +580,7 @@ def frame(t, T, groups, bare=False):
     if bare: return c
     c.alpha_composite(GRAD)
     if S_.get("small") or S_.get("big"): title(c, k, tl)
-    scoreboard(c, k)
+    scoreboard(c, k, p)
     if S_.get("chip"): chip(c, S_["chip"])
     if OVERLAY: OVERLAY(c, k, tl, p, t)
     captions(c, t, groups)
