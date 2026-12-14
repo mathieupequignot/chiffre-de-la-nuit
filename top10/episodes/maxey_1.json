@@ -1,0 +1,145 @@
+{
+  "file": "5_trucs_fous_maxey",
+  "nba_id": "maxeyty01",
+  "photo": "maxey.png",
+  "color": [
+    0,
+    107,
+    182
+  ],
+  "title": [
+    "5 TRUCS FOUS",
+    "SUR TYRESE MAXEY"
+  ],
+  "header": "5 TRUCS FOUS SUR MAXEY",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "MAXEY"
+  ],
+  "cover_tag": "LEBRON EN NOUNOU !",
+  "hook": "[excited] Il marque plus que LeBron… et LeBron lui sert de baby-sitter !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Rookie, première titularisation, seulement sept Sixers dispos à cause du Covid… et il en met trente-neuf !",
+      "visual": {
+        "type": "big",
+        "value": "39",
+        "unit": " PTS",
+        "label": "1RE TITULARISATION",
+        "sub": "SEULEMENT 7 SIXERS DISPOS"
+      },
+      "sources": [
+        "https://www.nba.com/sixers/news/shorthanded-76ers-show-fight",
+        "https://www.si.com/nba/76ers/news/sixers-doc-rivers-encouraged-tyrese-maxey-40-vs-nuggets",
+        "https://sports.yahoo.com/3-observations-tyrese-maxey-impresses-221225994.html"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. Vingt et unième choix de draft… et cette saison, devant LeBron, Embiid et Jaylen Brown, c'est lui le meilleur marqueur !",
+      "visual": {
+        "type": "list",
+        "value": "21E CHOIX DE DRAFT",
+        "label": "MEILLEUR MARQUEUR DEVANT :",
+        "items": [
+          "LEBRON",
+          "EMBIID",
+          "JAYLEN BROWN"
+        ]
+      },
+      "sources": [
+        "https://www.thescore.com/news/2023696",
+        "https://www.si.com/nba/checking-in-on-76ers-lebron-james-looks-his-age-clear-no-1-star",
+        "https://6abc.com/post/team-champions-mvps-defers-tyrese-maxey/20117272/"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Playoffs 2024 : six points de retard, moins de trente secondes à jouer. Il en marque sept, et Philly gagne en prolongation !",
+      "visual": {
+        "type": "big",
+        "value": "7",
+        "unit": " PTS",
+        "label": "EN MOINS DE 30 SECONDES",
+        "sub": "PUIS VICTOIRE EN PROLONGATION",
+        "shout": "INCROYABLE !"
+      },
+      "sources": [
+        "https://africa.espn.com/nba/story/_/id/40061591/amazing-maxey-late-burst-helps-76ers-stay-alive-ot-win-knicks",
+        "https://www.foxsports.com/stories/nba/tyrese-maxey-saves-sixers-from-elimination-with-46-points-in-112-106-overtime-win-vs-knicks"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Trente-neuf minutes la veille… et le lendemain, cinquante-quatre points à Milwaukee, son record !",
+      "visual": {
+        "type": "bars",
+        "value": "54",
+        "label": "POINTS, SON RECORD",
+        "bars": [
+          [
+            "À MILWAUKEE",
+            "54",
+            1.0,
+            "accent"
+          ],
+          [
+            "ANCIEN RECORD",
+            "52",
+            0.96,
+            "silver"
+          ]
+        ],
+        "note": "39 MINUTES LA VEILLE"
+      },
+      "sources": [
+        "https://www.cbssports.com/nba/news/maxey-scores-career-high-54-points-as-76ers-outlast-bucks-123-114-in-overtime",
+        "https://www.si.com/nba/tyrese-maxey-night-remember-76ers-ot-win-bucks"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. Au match d'entraînement des Sixers, il confie sa fille à LeBron, sur le banc. « Dis bonjour à tonton Bron ! » LeBron : « Quand elle aura dix ans, j'aurai la cinquantaine ! »",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🍼",
+        "top": "LEBRON FAIT LA NOUNOU",
+        "bottom": "« J'AURAI LA CINQUANTAINE ! »"
+      },
+      "sources": [
+        "https://www.complex.com/sports/a/shawn-setaro/lebron-james-babysat-tyrese-maxey-daughter-during-scrimmage",
+        "https://clutchpoints.com/nba/philadelphia-76ers/76ers-news-tyrese-maxey-daughter-moment-papa-lebron-james",
+        "https://www.essentiallysports.com/nba-active-basketball-news-ill-be-in-my-fifties-lebron-james-private-conversation-tyrese-maxey-infant-finally-revealed/"
+      ]
+    }
+  ],
+  "outro": "[excited] Le vrai patron des Sixers ? Réponds en un mot : Maxey ou LeBron !",
+  "end": [
+    "LE PATRON DES SIXERS :",
+    "MAXEY OU LEBRON ?"
+  ],
+  "caption": "5 trucs fous sur Tyrese Maxey 🤯 Le n°1 va te faire rire 🍼😂\nLe vrai patron des Sixers ? Réponds en 1 mot : Maxey ou LeBron ? 👇",
+  "yt_title": "5 trucs fous sur Tyrese Maxey 🤯",
+  "hashtags": [
+    "#NBA",
+    "#TyreseMaxey",
+    "#Maxey",
+    "#Sixers",
+    "#76ers",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "NBA.com",
+    "Sports Illustrated",
+    "Yahoo Sports",
+    "theScore",
+    "ESPN (6abc)",
+    "Fox Sports",
+    "CBS Sports",
+    "Complex",
+    "ClutchPoints",
+    "EssentiallySports"
+  ]
+}
