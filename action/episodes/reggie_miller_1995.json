@@ -1,0 +1,2177 @@
+{
+ "file": "action_reggie_miller_1995",
+ "title": "Les 8 points en 9 secondes de Reggie Miller (Pacers – Knicks, playoffs 1995)",
+ "teams": {
+  "A": {
+   "code": "IND",
+   "color": [
+    0,
+    45,
+    98
+   ],
+   "num": [
+    253,
+    187,
+    48
+   ],
+   "shorts": [
+    0,
+    38,
+    84
+   ]
+  },
+  "B": {
+   "code": "NY",
+   "color": [
+    238,
+    238,
+    242
+   ],
+   "num": [
+    0,
+    107,
+    182
+   ],
+   "shorts": [
+    232,
+    232,
+    236
+   ]
+  }
+ },
+ "floor_text": "PLAYOFFS NBA 1995",
+ "paint": [
+  196,
+  92,
+  40
+ ],
+ "players": {
+  "miller": {
+   "team": "A",
+   "label": "REGGIE MILLER",
+   "pos": [
+    -12,
+    13
+   ]
+  },
+  "jackson": {
+   "team": "A",
+   "label": "MARK JACKSON",
+   "pos": [
+    -26.5,
+    27
+   ]
+  },
+  "mitchell": {
+   "team": "A",
+   "pos": [
+    4,
+    9
+   ]
+  },
+  "p4": {
+   "team": "A",
+   "pos": [
+    10,
+    20
+   ],
+   "height": 7.0
+  },
+  "p5": {
+   "team": "A",
+   "pos": [
+    -3,
+    25
+   ]
+  },
+  "starks": {
+   "team": "B",
+   "label": "JOHN STARKS",
+   "pos": [
+    -10,
+    11
+   ]
+  },
+  "anthony": {
+   "team": "B",
+   "label": "GREG ANTHONY",
+   "pos": [
+    -19,
+    25
+   ]
+  },
+  "mason": {
+   "team": "B",
+   "label": "ANTHONY MASON",
+   "pos": [
+    3,
+    7
+   ]
+  },
+  "ewing": {
+   "team": "B",
+   "label": "PATRICK EWING",
+   "pos": [
+    8,
+    16
+   ],
+   "height": 7.0
+  },
+  "k5": {
+   "team": "B",
+   "pos": [
+    -2,
+    21
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "NEW YORK · IL RESTE",
+   "big": "18 SECONDES",
+   "color": "yellow",
+   "voice": "[excited] Il reste dix-huit secondes. Indiana est mené de six points à New York. C'est fini… sauf pour un homme.",
+   "score": [
+    99,
+    105
+   ],
+   "clock": "0:18.7",
+   "cam": {
+    "from": [
+     [
+      -36,
+      62,
+      40
+     ],
+     [
+      -10,
+      16,
+      0
+     ],
+     1300
+    ],
+    "to": [
+     [
+      -30,
+      54,
+      32
+     ],
+     [
+      -11,
+      17,
+      2
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "miller"
+   ],
+   "glow": [
+    "miller"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "jackson",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "MAI 1995 · MATCH 1",
+   "big": "INDIANA –6",
+   "color": "silver",
+   "voice": "Mai 1995, match un. Un an plus tôt, ces Knicks ont éliminé Indiana.",
+   "score": [
+    99,
+    105
+   ],
+   "clock": "0:18.7",
+   "cam": {
+    "from": [
+     [
+      0,
+      70,
+      46
+     ],
+     [
+      0,
+      15,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      -12,
+      66,
+      42
+     ],
+     [
+      -2,
+      16,
+      0
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "miller",
+    "starks"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "jackson",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "T1",
+   "small": "MILLER, PAR-DESSUS STARKS",
+   "big": "3 POINTS !",
+   "color": "green",
+   "voice": "Remise en jeu. Miller reçoit… et tire par-dessus John Starks. Dedans ! Moins trois.",
+   "score": [
+    99,
+    105
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      4,
+      58,
+      40
+     ],
+     [
+      -13,
+      15,
+      3
+     ],
+     1080
+    ],
+    "to": [
+     [
+      2,
+      54,
+      36
+     ],
+     [
+      -13,
+      14,
+      4
+     ],
+     1150
+    ]
+   },
+   "labels": [
+    "miller",
+    "starks",
+    "jackson"
+   ],
+   "moves": {
+    "miller": {
+     "to": [
+      -22,
+      16
+     ],
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    "starks": {
+     "to": [
+      -19.5,
+      14.5
+     ],
+     "p": [
+      0.02,
+      0.38
+     ]
+    }
+   },
+   "jumps": {
+    "miller": [
+     0.4,
+     0.58,
+     2.0
+    ],
+    "starks": [
+     0.44,
+     0.6,
+     1.4
+    ]
+   },
+   "arms": {
+    "miller": [
+     0.36,
+     0.58
+    ],
+    "starks": [
+     0.42,
+     0.62
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.86
+    ],
+    [
+     "roar",
+     0.88
+    ]
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "jackson",
+     "h": 6.5,
+     "p": [
+      0,
+      0.1
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "jackson",
+     "to": "miller",
+     "apex": 2.5,
+     "p": [
+      0.1,
+      0.3
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "miller",
+     "h": 7.8,
+     "p": [
+      0.3,
+      0.42
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "miller",
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.42,
+      0.86
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.86,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE MILLER",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Reggie Miller.",
+   "score": [
+    102,
+    105
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -22,
+      40,
+      36
+     ],
+     [
+      -3,
+      6,
+      2
+     ],
+     1250
+    ],
+    "to": [
+     [
+      -20,
+      36,
+      32
+     ],
+     [
+      -3,
+      6,
+      2
+     ],
+     1400
+    ]
+   },
+   "moves": {
+    "mason": {
+     "to": [
+      4,
+      -2
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      4,
+      -2
+     ]
+    },
+    "anthony": {
+     "to": [
+      -5.5,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -5.5,
+      7
+     ]
+    },
+    "miller": {
+     "to": [
+      -8.5,
+      10.5
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -8.5,
+      10.5
+     ]
+    },
+    "starks": {
+     "to": [
+      9,
+      12
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      9,
+      12
+     ]
+    },
+    "ewing": {
+     "to": [
+      6,
+      20
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      6,
+      20
+     ]
+    },
+    "k5": {
+     "to": [
+      -3,
+      24
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -3,
+      24
+     ]
+    },
+    "jackson": {
+     "to": [
+      -3,
+      33
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -3,
+      33
+     ]
+    },
+    "mitchell": {
+     "to": [
+      10,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      10,
+      9
+     ]
+    },
+    "p4": {
+     "to": [
+      12,
+      24
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      12,
+      24
+     ]
+    },
+    "p5": {
+     "to": [
+      15,
+      30
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      15,
+      30
+     ]
+    }
+   },
+   "focus": [
+    "miller",
+    "anthony",
+    "mason"
+   ],
+   "glow": [
+    "miller"
+   ],
+   "labels": [
+    "miller",
+    "anthony",
+    "mason"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "mason",
+     "h": 6
+    }
+   ]
+  },
+  {
+   "cue": "STEAL",
+   "small": "GREG ANTHONY TOMBE…",
+   "big": "INTERCEPTÉ !",
+   "color": "yellow",
+   "voice": "Remise en jeu des Knicks. Greg Anthony tombe… et Miller intercepte la passe d'Anthony Mason !",
+   "score": [
+    102,
+    105
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -20,
+      36,
+      32
+     ],
+     [
+      -3,
+      6,
+      2
+     ],
+     1400
+    ],
+    "to": [
+     [
+      -20,
+      32,
+      26
+     ],
+     [
+      -5,
+      8,
+      3
+     ],
+     1500
+    ]
+   },
+   "focus": [
+    "miller",
+    "anthony",
+    "mason"
+   ],
+   "glow": [
+    "miller"
+   ],
+   "labels": [
+    "miller",
+    "anthony",
+    "mason"
+   ],
+   "moves": {
+    "miller": {
+     "to": [
+      -7,
+      8.5
+     ],
+     "p": [
+      0.3,
+      0.6
+     ]
+    },
+    "anthony": {
+     "to": [
+      -6.5,
+      9.5
+     ],
+     "p": [
+      0.2,
+      0.4
+     ]
+    }
+   },
+   "jumps": {
+    "anthony": [
+     0.35,
+     1.9,
+     -4.0
+    ]
+   },
+   "arms": {
+    "miller": [
+     0.55,
+     0.7
+    ]
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "mason",
+     "h": 6,
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "mason",
+     "to": "miller",
+     "hf": 6,
+     "ht": 5,
+     "apex": 1.5,
+     "p": [
+      0.35,
+      0.62
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "miller",
+     "h": 5,
+     "p": [
+      0.62,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "BACK",
+   "small": "IL RECULE…",
+   "big": "DERRIÈRE LA LIGNE",
+   "color": "yellow",
+   "voice": "Il recule derrière la ligne… et tire.",
+   "score": [
+    102,
+    105
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      -30,
+      42,
+      15
+     ],
+     [
+      -8,
+      14,
+      6
+     ],
+     1150
+    ],
+    "to": [
+     [
+      -29,
+      40,
+      15
+     ],
+     [
+      -8,
+      14,
+      6.5
+     ],
+     1200
+    ]
+   },
+   "focus": [
+    "miller",
+    "anthony",
+    "starks"
+   ],
+   "glow": [
+    "miller"
+   ],
+   "labels": [
+    "miller"
+   ],
+   "moves": {
+    "miller": {
+     "to": [
+      -15,
+      25
+     ],
+     "p": [
+      0,
+      0.42
+     ]
+    },
+    "starks": {
+     "to": [
+      -12,
+      20
+     ],
+     "p": [
+      0.1,
+      0.6
+     ]
+    }
+   },
+   "jumps": {
+    "miller": [
+     0.45,
+     0.68,
+     2.0
+    ]
+   },
+   "arms": {
+    "miller": [
+     0.42,
+     0.66
+    ],
+    "starks": [
+     0.5,
+     0.75
+    ]
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "miller",
+     "p": [
+      0,
+      0.42
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "miller",
+     "h": 7.8,
+     "p": [
+      0.42,
+      0.52
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "miller",
+     "result": "make",
+     "apex": 6,
+     "p": [
+      0.52,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS !",
+   "big": "105 – 105",
+   "color": "green",
+   "voice": "[excited] Dedans ! Cent-cinq partout !",
+   "score": [
+    105,
+    105
+   ],
+   "labels": false,
+   "cut": true,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "cam": {
+    "from": [
+     [
+      12,
+      18,
+      11
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1700
+    ],
+    "to": [
+     [
+      9,
+      20,
+      13
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1500
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      -0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "FT",
+   "small": "STARKS 0/2 · EWING…",
+   "big": "RATÉ AUSSI !",
+   "color": "red",
+   "voice": "Puis John Starks rate ses deux lancers francs. Patrick Ewing reprend… raté aussi !",
+   "score": [
+    105,
+    105
+   ],
+   "cut": true,
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      14,
+      34,
+      16
+     ],
+     [
+      0,
+      11,
+      6
+     ],
+     1350
+    ],
+    "to": [
+     [
+      12,
+      30,
+      14
+     ],
+     [
+      0,
+      9,
+      6
+     ],
+     1400
+    ]
+   },
+   "moves": {
+    "starks": {
+     "to": [
+      0,
+      19
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      0,
+      19
+     ]
+    },
+    "ewing": {
+     "to": [
+      -2.5,
+      8
+     ],
+     "p": [
+      0.5,
+      0.62
+     ],
+     "from": [
+      -5.5,
+      10.5
+     ]
+    },
+    "mason": {
+     "to": [
+      5.5,
+      14
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      5.5,
+      14
+     ]
+    },
+    "miller": {
+     "to": [
+      2,
+      7.5
+     ],
+     "p": [
+      0.6,
+      0.9
+     ],
+     "from": [
+      5.5,
+      7
+     ]
+    },
+    "mitchell": {
+     "to": [
+      -5.5,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -5.5,
+      7
+     ]
+    },
+    "p4": {
+     "to": [
+      5.5,
+      10.5
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      5.5,
+      10.5
+     ]
+    },
+    "anthony": {
+     "to": [
+      -14,
+      28
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -14,
+      28
+     ]
+    },
+    "k5": {
+     "to": [
+      10,
+      28
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      10,
+      28
+     ]
+    },
+    "jackson": {
+     "to": [
+      -4,
+      30
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -4,
+      30
+     ]
+    },
+    "p5": {
+     "to": [
+      -5.5,
+      14
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -5.5,
+      14
+     ]
+    }
+   },
+   "labels": [
+    "starks",
+    "ewing",
+    "miller"
+   ],
+   "jumps": {
+    "starks": [
+     0.06,
+     0.16,
+     0.6
+    ],
+    "ewing": [
+     0.6,
+     0.72,
+     2.6
+    ],
+    "miller": [
+     0.88,
+     1.2,
+     2.6
+    ]
+   },
+   "arms": {
+    "starks": [
+     0.04,
+     0.16
+    ],
+    "ewing": [
+     0.58,
+     0.75
+    ]
+   },
+   "rim_shake": [
+    0.42,
+    0.52
+   ],
+   "sfx": [
+    [
+     "clang",
+     0.42
+    ],
+    [
+     "clang",
+     0.86
+    ]
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "starks",
+     "h": 7,
+     "p": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "starks",
+     "result": "miss",
+     "apex": 7,
+     "p": [
+      0.12,
+      0.42
+     ]
+    },
+    {
+     "do": "arc",
+     "from": [
+      -0.6,
+      5.25,
+      10.4
+     ],
+     "to": "ewing",
+     "ht": 8.6,
+     "apex": 1.6,
+     "p": [
+      0.42,
+      0.6
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "ewing",
+     "result": "miss",
+     "hf": 9.5,
+     "apex": 2.5,
+     "p": [
+      0.62,
+      0.86
+     ]
+    },
+    {
+     "do": "arc",
+     "from": [
+      -0.6,
+      5.25,
+      10.4
+     ],
+     "to": "miller",
+     "ht": 8.4,
+     "apex": 1.5,
+     "p": [
+      0.86,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "FOUL",
+   "small": "FAUTE SUR MILLER",
+   "big": "2 LANCERS",
+   "color": "yellow",
+   "voice": "Miller récupère, et subit la faute. Sept secondes et demie à jouer.",
+   "score": [
+    105,
+    105
+   ],
+   "clock": "0:07.5",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      40,
+      14
+     ],
+     [
+      0,
+      12,
+      7
+     ],
+     1250
+    ],
+    "to": [
+     [
+      0,
+      36,
+      12
+     ],
+     [
+      0,
+      12,
+      7.5
+     ],
+     1350
+    ]
+   },
+   "moves": {
+    "miller": {
+     "to": [
+      0,
+      19
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      0,
+      19
+     ]
+    },
+    "ewing": {
+     "to": [
+      -5.5,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -5.5,
+      7
+     ]
+    },
+    "mason": {
+     "to": [
+      5.5,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      5.5,
+      7
+     ]
+    },
+    "mitchell": {
+     "to": [
+      -5.5,
+      10.5
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -5.5,
+      10.5
+     ]
+    },
+    "p4": {
+     "to": [
+      5.5,
+      10.5
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      5.5,
+      10.5
+     ]
+    },
+    "starks": {
+     "to": [
+      -5.5,
+      14
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -5.5,
+      14
+     ]
+    },
+    "k5": {
+     "to": [
+      5.5,
+      14
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      5.5,
+      14
+     ]
+    },
+    "anthony": {
+     "to": [
+      -4,
+      30
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -4,
+      30
+     ]
+    },
+    "jackson": {
+     "to": [
+      6,
+      30
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      6,
+      30
+     ]
+    },
+    "p5": {
+     "to": [
+      -12,
+      28
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -12,
+      28
+     ]
+    }
+   },
+   "labels": [
+    "miller"
+   ],
+   "focus": [
+    "miller"
+   ],
+   "glow": [
+    "miller"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "miller",
+     "h": 6
+    }
+   ]
+  },
+  {
+   "cue": "FTS",
+   "small": "DEUX LANCERS, DEUX PANIERS",
+   "big": "107 – 105",
+   "color": "green",
+   "voice": "[excited] Deux lancers… deux paniers. Indiana passe devant !",
+   "score": [
+    107,
+    105
+   ],
+   "clock": "0:07.5",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      0,
+      44,
+      20
+     ],
+     [
+      0,
+      9,
+      6
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -6,
+      40,
+      19
+     ],
+     [
+      0,
+      9,
+      6.5
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "miller"
+   ],
+   "glow": [
+    "miller"
+   ],
+   "jumps": {
+    "miller": [
+     0.1,
+     0.18,
+     0.6
+    ],
+    "mitchell": [
+     0.92,
+     1.4,
+     1.5
+    ]
+   },
+   "arms": {
+    "miller": [
+     0.08,
+     0.2
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.33
+    ],
+    [
+     "swish",
+     0.78
+    ],
+    [
+     "roar",
+     0.8
+    ]
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "miller",
+     "h": 7,
+     "p": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "miller",
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.12,
+      0.33
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.33,
+      0.42
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "miller",
+     "h": 7,
+     "p": [
+      0.47,
+      0.57
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "miller",
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.57,
+      0.78
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.78,
+      0.88
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.5,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.88,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "8 POINTS EN",
+   "big": "9 SECONDES",
+   "color": "yellow",
+   "voice": "Huit points en neuf secondes. Dans la salle de son plus grand rival.",
+   "score": [
+    107,
+    105
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      -8,
+      36,
+      58
+     ],
+     [
+      -8,
+      14,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -8,
+      34,
+      55
+     ],
+     [
+      -8,
+      14,
+      0
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "miller"
+   ],
+   "moves": {
+    "mason": {
+     "to": [
+      4,
+      -2
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      4,
+      -2
+     ]
+    },
+    "anthony": {
+     "to": [
+      -5.5,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -5.5,
+      7
+     ]
+    },
+    "starks": {
+     "to": [
+      9,
+      12
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      9,
+      12
+     ]
+    },
+    "ewing": {
+     "to": [
+      6,
+      20
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      6,
+      20
+     ]
+    },
+    "k5": {
+     "to": [
+      -3,
+      24
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -3,
+      24
+     ]
+    },
+    "jackson": {
+     "to": [
+      -3,
+      33
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      -3,
+      33
+     ]
+    },
+    "mitchell": {
+     "to": [
+      10,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      10,
+      9
+     ]
+    },
+    "p4": {
+     "to": [
+      12,
+      24
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      12,
+      24
+     ]
+    },
+    "p5": {
+     "to": [
+      15,
+      30
+     ],
+     "p": [
+      0,
+      0.001
+     ],
+     "from": [
+      15,
+      30
+     ]
+    },
+    "miller": {
+     "to": [
+      -7,
+      8.5
+     ],
+     "p": [
+      0.12,
+      0.3
+     ],
+     "from": [
+      -22,
+      16
+     ]
+    }
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       -22,
+       16
+      ],
+      [
+       0,
+       5.25
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0,
+      0.1
+     ]
+    },
+    {
+     "pts": [
+      [
+       4,
+       -2
+      ],
+      [
+       -7,
+       8.5
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0.18,
+      0.3
+     ]
+    },
+    {
+     "pts": [
+      [
+       -7,
+       8.5
+      ],
+      [
+       -15,
+       25
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0.32,
+      0.5
+     ]
+    },
+    {
+     "pts": [
+      [
+       -15,
+       25
+      ],
+      [
+       0,
+       5.25
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0.52,
+      0.66
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.0,
+     "1 · 3 POINTS",
+     [
+      -22,
+      16,
+      9
+     ]
+    ],
+    [
+     0.18,
+     "2 · INTERCEPTION",
+     [
+      -7,
+      8.5,
+      10
+     ]
+    ],
+    [
+     0.5,
+     "3 · 3 POINTS",
+     [
+      -15,
+      25,
+      9
+     ]
+    ],
+    [
+     0.72,
+     "4 · 2 LANCERS",
+     [
+      0,
+      19,
+      10
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "shot",
+     "from": [
+      -22,
+      16,
+      8
+     ],
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "do": "pass",
+     "from": [
+      4,
+      -2,
+      6
+     ],
+     "to": "miller",
+     "apex": 1.5,
+     "p": [
+      0.14,
+      0.3
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "miller",
+     "p": [
+      0.3,
+      0.5
+     ]
+    },
+    {
+     "do": "shot",
+     "from": [
+      -15,
+      25,
+      8
+     ],
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.52,
+      0.68
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.68,
+      0.75
+     ]
+    },
+    {
+     "do": "shot",
+     "from": [
+      0,
+      19,
+      8
+     ],
+     "result": "make",
+     "apex": 7,
+     "p": [
+      0.75,
+      0.92
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.92,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WIN",
+   "small": "PUIS LA SÉRIE, AU MATCH 7",
+   "big": "INDIANA GAGNE",
+   "color": "green",
+   "voice": "Indiana gagne le match… puis la série, au match sept, à New York.",
+   "score": [
+    107,
+    105
+   ],
+   "clock": "FINAL",
+   "labels": false,
+   "confetti": true,
+   "celebrate": [
+    "miller",
+    "jackson",
+    "mitchell",
+    "p4",
+    "p5"
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      60,
+      26
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      -12,
+      56,
+      30
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ]
+   },
+   "sfx": [
+    [
+     "chord",
+     0
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ],
+   "moves": {
+    "miller": {
+     "to": [
+      -3,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "jackson": {
+     "to": [
+      3,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "mitchell": {
+     "to": [
+      0,
+      34
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "p4": {
+     "to": [
+      -7,
+      34
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "p5": {
+     "to": [
+      7,
+      33
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "starks": {
+     "to": [
+      -20,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "ewing": {
+     "to": [
+      18,
+      8
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "mason": {
+     "to": [
+      20,
+      16
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "anthony": {
+     "to": [
+      -14,
+      5
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "k5": {
+     "to": [
+      -23,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "miller",
+     "h": 9
+    }
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "LE PLUS GRAND MONEY TIME ?",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Huit points en neuf secondes : le plus grand money time de l'histoire, oui ou non ? Dis-le en commentaire !",
+   "score": [
+    107,
+    105
+   ],
+   "cam": {
+    "from": [
+     [
+      -20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "miller"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "BACK",
+  "p": 0.62,
+  "lines": [
+   "L'ACTION QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "1995 · 8 POINTS EN 9 SECONDES"
+ },
+ "caption": "Mené de 6 points à 18 secondes de la fin, au Madison Square Garden… et Reggie Miller marque 8 points en 9 secondes 😳 Pacers – Knicks, playoffs NBA 1995 🏀\nLe plus grand money time de l'histoire : oui ou non ? Réponds en 1 mot 👇",
+ "yt_title": "Reggie Miller : 8 points en 9 secondes contre les Knicks (1995) 😳",
+ "hashtags": [
+  "#NBA",
+  "#ReggieMiller",
+  "#Pacers",
+  "#Knicks",
+  "#NBAPlayoffs",
+  "#MadisonSquareGarden",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "Wikipedia (8 points in 9 seconds)",
+  "NBA.com (Pacers, histoire orale)",
+  "Sports Illustrated",
+  "AP (Spokesman-Review, 1995)",
+  "CBS Sports",
+  "NBA.com (1994)"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/8_points_in_9_seconds",
+  "https://www.nba.com/pacers/news/i-almost-fell-over-oral-history-reggie-miller-8-points-9-seconds",
+  "https://www.si.com/nba/2015/05/07/reggie-miller-pacers-knicks-8-points-9-seconds-playoffs-comeback",
+  "https://www.spokesman.com/stories/1995/may/08/millers-9-second-burst-dumps-knicks",
+  "https://www.cbssports.com/nba/news/knicks-vs-pacers-ranking-rivalrys-top-five-moments-from-reggie-millers-choke-to-john-starks-headbutt",
+  "https://www.nba.com/news/history-top-moments-reggie-miller-takes-over-1994"
+ ]
+}
