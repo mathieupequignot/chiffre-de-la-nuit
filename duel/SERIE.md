@@ -88,10 +88,10 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Luka Dončić vs Shai Gilgeous-Alexander — programmé lun. 7 déc. 2026, 20:00 (passé devant : 2 photos, joueurs jamais vus dans un duel ; Shaq déjà dans les duels des 3 et 5 déc., Curry le 4)
 - [x] Anthony Edwards vs Shai Gilgeous-Alexander — programmé ven. 11 déc. 2026, 20:00 (passé devant Russell-Chamberlain et Nash-Kidd : 2 photos ; SGA absent depuis le lun. 7)
 - [x] LeBron James vs Kevin Durant — programmé mar. 15 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; LeBron absent depuis le 8 déc., Durant depuis le 30 nov.)
+- [x] Nikola Jokić vs Joel Embiid — programmé jeu. 17 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Jokić absent depuis le 10 déc., Embiid jamais vu)
 - [ ] Tim Duncan vs Kevin Garnett
 - [ ] Hakeem Olajuwon vs David Robinson
 - [ ] Michael Jordan vs Magic Johnson
-- [ ] Nikola Jokić vs Joel Embiid (2 photos)
 - [ ] Victor Wembanyama vs Giannis Antetokounmpo (2 photos)
 - [ ] Kobe Bryant vs Allen Iverson
 - [ ] Dirk Nowitzki vs Tim Duncan
@@ -99,6 +99,22 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 21 — Jokić vs Embiid — programmé le jeu. 17 déc. 2026, 20:00
+- Préparé automatiquement le mar. 15 déc. Passé devant les 3 premiers non cochés (sans photo) : jokic.png ET embiid.png existent (Wemby-Giannis gardé
+  pour un prochain créneau). Pas de nouvelle photo dans top10/assets/.
+- Jokić = a (bleu Nuggets 25,85,165), Embiid = b (rouge 76ers 237,23,76 ; photo en maillot PHILA bleu, décalage acceptable) : très bon contraste.
+- Accroche « tu » : « Jokić : plus de deux cents triple-doubles. Embiid : une dizaine… et pourtant, tu vas voir, le score va te surprendre ! »,
+  hook_tag « 200 À 10… ET POURTANT ? ». cover_tag « CHOC DES MVP » (12 car., OK avec la chèvre). « Réponds en 1 mot » appliqué.
+- Manches : MVP 3 vs 1 (J), points/match « 22+ » vs « 27+ » (E, `count: false`), titres 1 vs 0 (J), record en un match 61 vs 70 (E),
+  triple-doubles « 200+ » vs « ~10 » (J), meilleur marqueur 0 vs 2 (E, 2022 et 2023), All-Star 8 vs 7 (J), contres/match 0,7 vs 1,6 (E) → 4-4.
+  Écartés : or olympique (Embiid a choisi les USA contre la France : sujet sensible pour le public français), passes/match (7,5 de Jokić en hausse),
+  matchs joués (blessant), rebonds (trop serrés), note « 2e de l'histoire » aux triple-doubles (Jokić 204 le 6 déc., record de Westbrook 209 à portée).
+- Sources : StatMuse + ESPN + Land of Basketball (moyennes), NBA.com + Tixel + TalkBasket (triple-doubles de Jokić), theScore + ESPN + LoB (Embiid, 10e le 24 oct.),
+  NBA.com + CBS/NBC (70 et 61 pts), NBA.com + CBS Sports (titres de meilleur marqueur), NBA.com + ESPN (MVP 2023), Denver Gazette + SI / CBS + NBA.com (All-Star).
+- Appris : 1re version à 41,6 s (voix ~11-13 mots + accroche longue) → voix de manche à ~8-10 mots : 33,9 s. « ~10 » et « 22+ » s'affichent bien.
+  Moyennes en carrière d'un joueur en activité : afficher un plancher (« 27+ ») plutôt qu'une décimale qui bouge chaque soir.
+  WebFetch : ESPN Jokić refusé (permission), LoB pages d'équipe refusées (robots) ; StatMuse, ESPN Embiid, theScore, SI, CBS lisibles.
+- Résultats : à relever.
 ### Duel 20 — LeBron vs Durant — programmé le mar. 15 déc. 2026, 20:00
 - Préparé automatiquement le dim. 13 déc. Passé devant les 3 premiers non cochés (sans photo) : lebron.png ET durant.png existent.
   Jokić-Embiid écarté (Jokić le 10 déc.), Wemby-Giannis gardé pour un prochain créneau. Pas de nouvelle photo dans top10/assets/.
