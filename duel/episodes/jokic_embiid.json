@@ -1,0 +1,69 @@
+{
+  "format": "duel",
+  "file": "duel_jokic_embiid",
+  "players": {
+    "a": {"name": "JOKIĆ", "photo": "jokic.png", "nba_id": 203999, "color": [25, 85, 165]},
+    "b": {"name": "EMBIID", "photo": "embiid.png", "nba_id": 203954, "color": [237, 23, 76]}
+  },
+  "hook": "[excited] Jokić a plus de deux cents triple-doubles, Embiid une dizaine… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "200 À 10… ET POURTANT ?",
+  "rounds": [
+    {"label": "TITRES DE MVP", "a": "3", "b": "1", "win": "a", "note": "JOKIĆ : 2021, 2022 ET 2024",
+     "voice": "Les trophées de MVP : trois pour Jokić, un pour Embiid. Point Jokić !"},
+    {"label": "POINTS PAR MATCH", "a": "22+", "b": "27+", "count": false, "unit": "MOYENNE EN CARRIÈRE", "win": "b",
+     "voice": "Points par match en carrière : plus de vingt-sept pour Embiid. Égalité !"},
+    {"label": "TITRES NBA", "a": "1", "b": "0", "win": "a", "note": "DENVER CHAMPION EN 2023",
+     "voice": "Les titres : Jokić a sa bague, champion en deux mille vingt-trois. Il reprend la tête !"},
+    {"label": "RECORD EN UN MATCH", "a": "61", "b": "70", "unit": "POINTS", "win": "b",
+     "voice": "Record de points en un match : soixante-dix pour Embiid ! Deux partout !"},
+    {"label": "TRIPLE-DOUBLES", "a": "200+", "b": "~10", "count": false, "unit": "EN CARRIÈRE", "win": "a",
+     "voice": "Les triple-doubles : plus de deux cents pour Jokić, une dizaine pour Embiid. Point Jokić !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "0", "b": "2", "unit": "FOIS N°1 EN NBA", "win": "b", "note": "EMBIID : 2022 ET 2023",
+     "voice": "Meilleur marqueur de la saison : deux fois Embiid, jamais Jokić. Trois partout !"},
+    {"label": "SÉLECTIONS ALL-STAR", "a": "8", "b": "7", "win": "a",
+     "voice": "Les sélections au All-Star Game : huit contre sept. Jokić repasse devant !"},
+    {"label": "CONTRES PAR MATCH", "a": "0,7", "b": "1,6", "count": false, "unit": "MOYENNE EN CARRIÈRE", "win": "b",
+     "voice": "[excited] Dernière manche, les contres : plus du double pour Embiid… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Jokić ou Embiid ?",
+  "cover_tag": "CHOC DES MVP",
+  "caption": "Jokić ou Embiid ? 8 stats, face à face 🃏🔥 Le roi des triple-doubles contre la machine à points… et le score final va faire débat 😳\nRéponds en 1 mot : Jokić ou Embiid ? 👇",
+  "yt_title": "Jokić vs Embiid : 8 stats, qui gagne ? 🃏🔥",
+  "hashtags": ["#NBA", "#Jokic", "#Embiid", "#NikolaJokic", "#JoelEmbiid", "#Nuggets", "#Sixers", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "jokic": [
+      "https://www.statmuse.com/nba/ask/career-stats-for-jokic",
+      "https://www.statmuse.com/nba/ask/jokic-career-totals",
+      "https://www.nba.com/news/visualizing-game-nikola-jokic-200-triple-doubles",
+      "https://tixel.com/us/news/2026/11/25/nikola-joki-nears-triple-double-record-amidst-stellar",
+      "https://www.talkbasket.net/232511-jokic-records-204th-triple-double-as-nuggets-end-losing-streak",
+      "https://thesportsencounter.com/2026/12/07/denver-nuggets-kings-jokic-204th-triple-double/",
+      "https://www.nba.com/news/nikola-jokic-scores-career-best-61-points-in-double-overtime-loss-to-wolves",
+      "https://www.nbcsports.com/nba/news/nikola-jokic-posts-career-high-61-point-triple-double-nuggets-still-fall-in-2ot-to-timberwolves",
+      "https://www.denvergazette.com/2026/01/19/nikola-jokic-named-starter-for-nba-all-star-game-nuggets-stars-eighth-selection/",
+      "https://www.si.com/nba/nuggets/onsi/news/nikola-jokic-makes-denver-nuggets-history-with-nba-all-star-announcement",
+      "https://www.nba.com/news/2025-2026-regular-season-awards"
+    ],
+    "embiid": [
+      "https://www.espn.com/nba/player/stats/_/id/3059318",
+      "https://www.statmuse.com/nba/ask/joel-embiid-carer-stats",
+      "https://www.nba.com/sixers/news/joel-embiid-sets-76ers-franchise-record-with-70-points",
+      "https://www.cbsnews.com/amp/philadelphia/news/joel-embiid-sixers-career-high-points-spurs-nba",
+      "https://www.thescore.com/nba/news/3634069",
+      "https://africa.espn.com/nba/story/_/id/47700604/joel-embiid-rounding-back-form-fills-box-score-vs-rockets",
+      "https://www.landofbasketball.com/nba_players_stats/triple_doubles/joel_embiid.htm",
+      "https://www.nba.com/news/2022-nba-scoring-champion-joel-embiid",
+      "https://www.cbssports.com/nba/news/joel-embiid-just-accomplished-something-no-center-has-done-in-almost-50-years",
+      "https://www.nba.com/sixers/news/joel-embiid-named-2022-23-kia-nba-most-valuable-player",
+      "https://africa.espn.com/nba/story/_/id/37058151/philadelphia-76ers-center-joel-embiid-wins-first-mvp",
+      "https://www.cbsnews.com/philadelphia/news/joel-embiid-nba-all-star-2026",
+      "https://www.nba.com/sixers/news/embiid-named-2024-all-star-starter"
+    ],
+    "both": [
+      "https://www.landofbasketball.com/player_comparison_rankings/all_time/joel_embiid_vs_nikola_jokic.htm"
+    ],
+    "note": "Saison régulière. MVP : Jokić 2021, 2022, 2024 (NBA.com + AP, duels 8, 10 et 16 ; SGA MVP 2025 et 2026) ; Embiid 2023 (NBA.com Sixers + ESPN). Points par match : Embiid 27,4 (ESPN, 507 matchs, ~10 déc. 2026) / 27,5 (StatMuse, 2 nov.) → « 27+ » ; Jokić 22,2 (StatMuse, 818 matchs, 7 nov.) / 18 403 pts en 826 matchs = 22,3 (StatMuse, 24 nov.) ; Land of Basketball 27,53 vs 22,02 (copie plus ancienne) → « 22+ ». Titres : Jokić 2023 (duels précédents, NBA.com) ; Embiid aucun. Record en un match : Embiid 70 (22 janv. 2024 vs Spurs, NBA.com + CBS) ; Jokić 61 (1er avr. 2025 à Minnesota, 2 prol., NBA.com + NBC ; toujours son record au duel 16). Triple-doubles : Jokić 200e le 28 oct. 2026 (NBA.com), 202 au 23 nov. (Tixel), 204e le 6 déc. vs Kings (TalkBasket + The Sports Encounter ; pas de note « 2e de l'histoire » : record de Westbrook, 209, à portée) → « 200+ » ; Embiid 8 jusqu'en févr. 2025 (Land of Basketball), un le 22 janv. 2026 (ESPN), 10e de sa carrière le 24 oct. 2026 (theScore) → « ~10 » (une dizaine). Meilleur marqueur : Embiid 2022 et 2023 (NBA.com + CBS Sports) ; Jokić jamais (Curry 2021, Dončić 2024 et 2026, SGA 2025 : duels 14 et 9). All-Star : Jokić 8 (Denver Gazette + SI, janv. 2026) ; Embiid 7 (CBS 1er févr. 2026, non retenu en 2026 ; NBA.com 2024 « 7x All-Star »). Contres par match : Embiid 1,6 (ESPN + StatMuse ; LoB 1,62) ; Jokić 0,7 (StatMuse ; LoB 0,72 ; 604 en 826 matchs). Écartés : or olympique (choix d'Embiid USA contre la France, sujet sensible pour le public français), passes par match (7,5 de Jokić en hausse → risque 7,6), matchs joués (blessant), rebonds (trop serrés)."
+  }
+}
