@@ -2,28 +2,97 @@
   "format": "duel",
   "file": "duel_jokic_embiid",
   "players": {
-    "a": {"name": "JOKIĆ", "photo": "jokic.png", "nba_id": 203999, "color": [25, 85, 165]},
-    "b": {"name": "EMBIID", "photo": "embiid.png", "nba_id": 203954, "color": [237, 23, 76]}
+    "a": {
+      "name": "JOKIĆ",
+      "photo": "jokic.png",
+      "nba_id": 203999,
+      "color": [
+        25,
+        85,
+        165
+      ]
+    },
+    "b": {
+      "name": "EMBIID",
+      "photo": "embiid.png",
+      "nba_id": 203954,
+      "color": [
+        237,
+        23,
+        76
+      ]
+    }
   },
-  "hook": "[excited] Jokić a plus de deux cents triple-doubles, Embiid une dizaine… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook": "[excited] Jokić : plus de deux cents triple-doubles. Embiid : une dizaine… et pourtant, tu vas voir, le score va te surprendre !",
   "hook_tag": "200 À 10… ET POURTANT ?",
   "rounds": [
-    {"label": "TITRES DE MVP", "a": "3", "b": "1", "win": "a", "note": "JOKIĆ : 2021, 2022 ET 2024",
-     "voice": "Les trophées de MVP : trois pour Jokić, un pour Embiid. Point Jokić !"},
-    {"label": "POINTS PAR MATCH", "a": "22+", "b": "27+", "count": false, "unit": "MOYENNE EN CARRIÈRE", "win": "b",
-     "voice": "Points par match en carrière : plus de vingt-sept pour Embiid. Égalité !"},
-    {"label": "TITRES NBA", "a": "1", "b": "0", "win": "a", "note": "DENVER CHAMPION EN 2023",
-     "voice": "Les titres : Jokić a sa bague, champion en deux mille vingt-trois. Il reprend la tête !"},
-    {"label": "RECORD EN UN MATCH", "a": "61", "b": "70", "unit": "POINTS", "win": "b",
-     "voice": "Record de points en un match : soixante-dix pour Embiid ! Deux partout !"},
-    {"label": "TRIPLE-DOUBLES", "a": "200+", "b": "~10", "count": false, "unit": "EN CARRIÈRE", "win": "a",
-     "voice": "Les triple-doubles : plus de deux cents pour Jokić, une dizaine pour Embiid. Point Jokić !"},
-    {"label": "MEILLEUR MARQUEUR", "a": "0", "b": "2", "unit": "FOIS N°1 EN NBA", "win": "b", "note": "EMBIID : 2022 ET 2023",
-     "voice": "Meilleur marqueur de la saison : deux fois Embiid, jamais Jokić. Trois partout !"},
-    {"label": "SÉLECTIONS ALL-STAR", "a": "8", "b": "7", "win": "a",
-     "voice": "Les sélections au All-Star Game : huit contre sept. Jokić repasse devant !"},
-    {"label": "CONTRES PAR MATCH", "a": "0,7", "b": "1,6", "count": false, "unit": "MOYENNE EN CARRIÈRE", "win": "b",
-     "voice": "[excited] Dernière manche, les contres : plus du double pour Embiid… et il égalise !"}
+    {
+      "label": "TITRES DE MVP",
+      "a": "3",
+      "b": "1",
+      "win": "a",
+      "note": "JOKIĆ : 2021, 2022 ET 2024",
+      "voice": "Les MVP : trois pour Jokić, un pour Embiid. Point Jokić !"
+    },
+    {
+      "label": "POINTS PAR MATCH",
+      "a": "22+",
+      "b": "27+",
+      "count": false,
+      "unit": "MOYENNE EN CARRIÈRE",
+      "win": "b",
+      "voice": "Points par match : plus de vingt-sept pour Embiid. Égalité !"
+    },
+    {
+      "label": "TITRES NBA",
+      "a": "1",
+      "b": "0",
+      "win": "a",
+      "note": "DENVER CHAMPION EN 2023",
+      "voice": "Les titres : une bague pour Jokić. Il reprend la tête !"
+    },
+    {
+      "label": "RECORD EN UN MATCH",
+      "a": "61",
+      "b": "70",
+      "unit": "POINTS",
+      "win": "b",
+      "voice": "Record en un match : soixante-dix points pour Embiid ! Deux partout !"
+    },
+    {
+      "label": "TRIPLE-DOUBLES",
+      "a": "200+",
+      "b": "~10",
+      "count": false,
+      "unit": "EN CARRIÈRE",
+      "win": "a",
+      "voice": "Triple-doubles : plus de deux cents pour Jokić. Point Jokić !"
+    },
+    {
+      "label": "MEILLEUR MARQUEUR",
+      "a": "0",
+      "b": "2",
+      "unit": "FOIS N°1 EN NBA",
+      "win": "b",
+      "note": "EMBIID : 2022 ET 2023",
+      "voice": "Meilleur marqueur : deux fois Embiid, jamais Jokić. Trois partout !"
+    },
+    {
+      "label": "SÉLECTIONS ALL-STAR",
+      "a": "8",
+      "b": "7",
+      "win": "a",
+      "voice": "All-Star : huit sélections contre sept. Jokić repasse devant !"
+    },
+    {
+      "label": "CONTRES PAR MATCH",
+      "a": "0,7",
+      "b": "1,6",
+      "count": false,
+      "unit": "MOYENNE EN CARRIÈRE",
+      "win": "b",
+      "voice": "[excited] Dernière manche, les contres : plus du double pour Embiid… il égalise !"
+    }
   ],
   "verdict": "ÉGALITÉ PARFAITE !",
   "cta": "RÉPONDS EN 1 MOT 👇",
@@ -31,7 +100,18 @@
   "cover_tag": "CHOC DES MVP",
   "caption": "Jokić ou Embiid ? 8 stats, face à face 🃏🔥 Le roi des triple-doubles contre la machine à points… et le score final va faire débat 😳\nRéponds en 1 mot : Jokić ou Embiid ? 👇",
   "yt_title": "Jokić vs Embiid : 8 stats, qui gagne ? 🃏🔥",
-  "hashtags": ["#NBA", "#Jokic", "#Embiid", "#NikolaJokic", "#JoelEmbiid", "#Nuggets", "#Sixers", "#basketball", "#NBAFrance", "#basket"],
+  "hashtags": [
+    "#NBA",
+    "#Jokic",
+    "#Embiid",
+    "#NikolaJokic",
+    "#JoelEmbiid",
+    "#Nuggets",
+    "#Sixers",
+    "#basketball",
+    "#NBAFrance",
+    "#basket"
+  ],
   "sources": {
     "jokic": [
       "https://www.statmuse.com/nba/ask/career-stats-for-jokic",
