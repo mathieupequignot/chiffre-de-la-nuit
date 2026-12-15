@@ -62,7 +62,7 @@ x = ±22 (jusqu'à y = 14), arc de rayon 23,75 ; raquette x ∈ [−8, 8], y ∈
 - `scenes` (dans l'ordre) : `cue`, `small`, `big`, `color`, `voice` (balises [excited], [surprised] avec parcimonie),
   `score` [A, B], `clock`, `clock_run` [s début, s fin, p0, p1] (chrono qui défile pendant la scène), `cam` (nom de plan ou {"from": plan, "to": plan} ; plan = nom ou [[pos], [cible], focale]),
   `moves` {id : {`to` [x,y], `p` [début, fin] en fraction de scène, `from` optionnel}}, `jumps` {id : [p0, p1, hauteur]},
-  `arms` {id : [p0, p1]} (bras levés), `celebrate` [ids], `ball` (liste d'opérations, voir ci-dessous), `labels`
+  `arms` {id : [p0, p1]} (bras levés ; une hauteur de `jumps` NÉGATIVE avec p1 > 1 fait « tomber » un pion : il s'enfonce et y reste jusqu'à la fin de la scène), `celebrate` [ids], `ball` (liste d'opérations, voir ci-dessous), `labels`
   (true / false / [ids]), `focus` [ids] (les autres s'estompent), `glow` [ids], `chip`, `slowmo`, `cut`, `shake`,
   `flash`, `swish`, `confetti`, `rim_shake` [p0, p1], `paths` [{`pts`, `color`, `p`}], `steps` [[p, "1 · REBOND",
   [x,y,z]]], `sfx` [["clang", p] | ["heartbeat"] | ["swish", p] | ["roar", p] | ["chord", p]].
@@ -86,7 +86,7 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] Damian Lillard, le tir de loin au buzzer contre OKC, 1er tour 2019 match 5 — jeu. 10 déc. 2026
 - [x] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !) — dim. 13 déc. 2026
 - [x] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs) — mer. 16 déc. 2026
-- [ ] Reggie Miller, 8 points en 9 secondes au Madison Square Garden, 1995
+- [x] Reggie Miller, 8 points en 9 secondes au Madison Square Garden, 1995 — jeu. 17 déc. 2026
 - [ ] Michael Jordan, « The Shot » sur Craig Ehlo, 1989
 - [ ] Robert Horry, le 3 points au buzzer contre Sacramento, finale de conférence 2002 match 4
 - [ ] Tracy McGrady, 13 points en 33 secondes contre les Spurs, 2004
@@ -97,6 +97,39 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 9 — Reggie Miller 1995 (8 points en 9 secondes) — programmé le jeu. 17 déc. 2026, 12:30
+- Faits : 7 mai 1995, match 1 de demi-finale de conférence Est au Madison Square Garden (Wikipedia, NBA.com/Pacers) ;
+  Indiana mené 105-99 à 18,7 s → `clock` 0:18.7 (Wikipedia, NBA.com, SI, CBS ; AP « 18 seconds ») ; remise en jeu de Mark
+  Jackson pour Miller (Wikipedia + NBA.com) ; 3 points par-dessus John Starks (Wikipedia « over a trailing Starks » + CBS
+  « three over Starks ») → 102-105 (CBS + calcul) ; remise en jeu d'Anthony Mason (NBA.com, SI « errant inbounds pass »,
+  CBS), Greg Anthony tombe (NBA.com « Anthony fell », Wikipedia « slipped »), Miller intercepte (toutes) ; il recule
+  derrière la ligne et égalise 105-105 (Wikipedia, NBA.com, SI, AP) ; Starks rate ses deux lancers francs (toutes) ;
+  Ewing prend le rebond offensif et rate (Wikipedia, NBA.com, AP) ; Miller récupère, subit la faute et met ses deux
+  lancers à 7,5 s → `clock` 0:07.5 (AP, NBA.com, SI ; Wikipedia donne 7 et 7,5) ; 107-105 (toutes) ; 1994 : les Knicks
+  avaient éliminé Indiana en finale de conférence (NBA.com 1994 + CBS + Wikipedia) ; Indiana gagne la série au match 7 à
+  New York, 97-95 (Wikipedia + NBA.com + CBS « Game 7 by two points »).
+  Écartés : qui fait la faute sur Miller (Starks pour NBA.com, Mason pour CBS) → « il subit la faute » ; chrono des deux
+  3 points (16,4 s CBS / 16 s AP ; 13,2 s NBA.com / « just over 13 » CBS) — pas affichés ; Miller qui attrape « sur l'aile
+  gauche » et « se retourne » (NBA.com seul) ; plus de temps mort pour les Knicks (NBA.com seul) ; Sam Mitchell qui croit
+  Indiana encore mené (NBA.com seul) ; « Choke artists » dans le couloir (AP seul) ; geste de l'étranglement devant
+  Spike Lee en 1994 (Wikipedia + CBS, coupé pour rester à 150 mots) ; 31 points de Miller, 34 de Smits (coupés) ;
+  numéros et couleurs exactes (Indiana en bleu marine, Knicks en blanc à domicile — non vérifiés ; pions sans numéro).
+- Mise en scène : quatre actions enchaînées au même panier — 3 points sur l'aile gauche après la remise en jeu de
+  Jackson (depuis la ligne de touche), remise en jeu des Knicks sous le panier (Anthony « tombe », Miller intercepte),
+  recul derrière la ligne au ralenti, puis `cut` sur les lancers de Starks + raté d'Ewing (joués au même panier :
+  reconstitution) et `cut` sur les lancers de Miller. Raquette orange (`paint`) pour que les pions bleu marine se
+  détachent. Replay vu de haut avec 4 étapes (3 PTS / INTERCEPTION / 3 PTS / 2 LANCERS) : les deux tirs à 3 points
+  placés à deux endroits distincts de l'aile gauche pour que les étiquettes ne se chevauchent pas. Miniature au lâcher
+  du 2e tir (« L'ACTION QUI A / TOUT CHANGÉ », bandeau « 1995 · 8 POINTS EN 9 SECONDES »).
+- Amélioration testée : une « chute » sans toucher au moteur — `jumps` à hauteur négative (Greg Anthony qui tombe),
+  documentée dans le schéma. Question de débat élargie (« le plus grand money time de l'histoire ») : on revient à une
+  question ouverte au plus grand nombre, en complément des questions nominatives (Lillard, Fisher).
+- Durée : 41,9 s (152 mots).
+- Résultats (Instagram, relevé du 15 déc.) : Vince Carter 2000 = **40 likes, 1 commentaire** en deux jours (dim. 12:30),
+  toujours le post le plus aimé de la semaine ; à côté : chiffre de la nuit Wemby 38/0 et Mitchell 30/1, « 5 trucs fous »
+  Brunson 19/0, duels Russell–Wilt 17/2 et Nash–Kidd 16/1, drills 0–6. Fisher 2004 pas encore publié (mer. 16 déc.).
+  Les « action » restent en tête du compte, mais les commentaires restent rares (0–1). Vues toujours indisponibles
+  (permission insights refusée).
 ### Épisode 8 — Derek Fisher 2004 (le tir à 0,4 seconde) — programmé le mer. 16 déc. 2026, 20:00
 - Faits : 13 mai 2004, match 5 de demi-finale de conférence Ouest à San Antonio, série 2-2 (Wikipedia, Bleacher Report,
   AP via Deseret News) ; Spurs champions en titre (AP + Wikipedia) ; Lakers menaient de 16 points, les Spurs reviennent
