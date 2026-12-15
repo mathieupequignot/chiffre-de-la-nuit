@@ -332,8 +332,21 @@
   "yt_desc": "Le meilleur joueur de la nuit, c'est Flagg ! 🤯\nC. Flagg : 35 pts, 7 reb, 11 pd avec Dallas face à Milwaukee (victoire 119-104).\n\nQuelle note sur 10 pour ce match ? 👇\n\n#Shorts #NBA #Flagg",
   "at": "2026-12-15T08:00:00+01:00",
   "discord_mid": null,
-  "status": {},
-  "tiktok_caption": "Le meilleur joueur de la nuit, c'est Flagg ! 🤯\nC. Flagg : 35 pts, 7 reb, 11 pd avec Dallas face à Milwaukee (victoire 119-104).\n\nQuelle note sur 10 pour ce match ? 👇\n\n#Flagg #NBA #Mavericks #basketball #NBAFrance"
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
+  "tiktok_caption": "Le meilleur joueur de la nuit, c'est Flagg ! 🤯\nC. Flagg : 35 pts, 7 reb, 11 pd avec Dallas face à Milwaukee (victoire 119-104).\n\nQuelle note sur 10 pour ce match ? 👇\n\n#Flagg #NBA #Mavericks #basketball #NBAFrance",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7719422109092562947",
+   "instagram": "18137633161761917",
+   "facebook": "3852740844881599",
+   "youtube": "pIPfehPLJxc"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "drill_game-speed-shooting",
