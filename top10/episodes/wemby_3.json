@@ -1,0 +1,124 @@
+{
+  "file": "5_trucs_fous_wemby_3",
+  "nba_id": "wembavi01",
+  "photo": "wemby.png",
+  "title": [
+    "5 NOUVEAUX TRUCS",
+    "FOUS SUR WEMBY"
+  ],
+  "header": "5 NOUVEAUX TRUCS SUR WEMBY",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "WEMBY"
+  ],
+  "cover_tag": "BATMAN EN MATCH !",
+  "hook": "[excited] Quarante-six points en un match… et pourtant, c'est Batman qui lui a volé la vedette !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Dimanche dernier, contre les Clippers, les Spurs sont menés de vingt-quatre points. Wemby en met quarante-six… et ils gagnent en prolongation !",
+      "visual": {
+        "type": "big",
+        "value": "46",
+        "unit": " PTS",
+        "label": "CONTRE LES CLIPPERS",
+        "sub": "APRÈS -24 AU SCORE"
+      },
+      "sources": [
+        "https://www.thescore.com/nba/news/3683619",
+        "https://www.eurohoops.net/en/nba-news/2049328/victor-wembanyama-scores-46-points-nba-european-recap/"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. Meilleur défenseur de la NBA avec cent votes sur cent. Une première dans l'histoire… et à vingt-deux ans, le plus jeune !",
+      "visual": {
+        "type": "big",
+        "value": "100",
+        "unit": "/100",
+        "label": "VOTES DE MEILLEUR DÉFENSEUR",
+        "sub": "UNE PREMIÈRE DANS L'HISTOIRE"
+      },
+      "sources": [
+        "https://thescore.com/nba/news/3526876",
+        "https://wtop.com/nba/2026/04/victor-wembanyama-is-a-unanimous-selection-as-the-nbas-defensive-player-of-the-year/",
+        "https://www.fox26houston.com/sports/victor-wembanyama-wemby-unanimous-nba-defensive-player-year-dpoy-2026"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Avant même sa draft, LeBron le voit jouer et lâche : « Tout le monde est une licorne… lui, c'est plutôt un alien. » Le surnom est resté !",
+      "visual": {
+        "type": "versus",
+        "no": "LICORNE",
+        "yes": "ALIEN ✓",
+        "sub": "SIGNÉ LEBRON JAMES"
+      },
+      "sources": [
+        "https://www.cbssports.com/nba/news/lebron-james-raves-about-no-1-prospect-victor-wembanyama-after-seeing-him-play-like-an-alien",
+        "https://www.si.com/nba/2022/10/06/lebron-james-victor-wembanyama-alien-2023-nba-draft-prospect",
+        "https://www.nbcsports.com/nba/news/lebron-says-wembanyama-is-an-alien-and-a-generational-talent"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Il chausse du cinquante-cinq. Et à l'échauffement, il est pieds nus… et il avance sur le terrain rien qu'avec ses orteils !",
+      "visual": {
+        "type": "list",
+        "value": "POINTURE 55",
+        "label": "SON ÉCHAUFFEMENT :",
+        "items": [
+          "PIEDS NUS",
+          "MUSCU DES ORTEILS",
+          "IL AVANCE AVEC SES ORTEILS"
+        ]
+      },
+      "sources": [
+        "https://www.si.com/fannation/sneakers/news/victor-wembanyama-wears-size-20-5-shoe",
+        "https://africa.espn.com/nba/insider/story/_/id/37776298/the-man-keeping-7-foot-5-victor-wembanyama-healthy",
+        "https://www.nbcdfw.com/news/sports/watch-victor-wembanyamas-toe-workout-that-went-viral/3260937/"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. En plein match, une chauve-souris survole le terrain. La mascotte des Spurs revient… déguisée en Batman, avec un filet, et l'attrape ! Wemby va lui taper dans la main.",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🦇",
+        "top": "UNE CHAUVE-SOURIS EN MATCH",
+        "bottom": "LA MASCOTTE EN BATMAN !"
+      },
+      "sources": [
+        "https://www.ksat.com/sports/2024/01/28/spurs-mascot-the-coyote-captures-bat-with-net-to-the-delight-of-wembanyama/",
+        "https://www.si.com/nba/2024/01/28/spurs-mascot-catches-bat-earns-dap-victor-wembanyama",
+        "https://www.foxsports.com/articles/nba/spurs-mascot-the-coyote-captures-bat-with-net-to-the-delight-of-wembanyama"
+      ]
+    }
+  ],
+  "outro": "[excited] Pour toi, Wemby, c'est quoi ? Réponds en un mot : alien ou licorne !",
+  "end": [
+    "WEMBY, C'EST QUOI ?",
+    "ALIEN OU LICORNE ?"
+  ],
+  "caption": "5 nouveaux trucs fous sur Wemby 🤯 Le n°1 va te faire rire 🦇😂\nPour toi, Wemby c'est quoi ? Réponds en 1 mot : alien ou licorne ? 👇",
+  "yt_title": "5 nouveaux trucs fous sur Victor Wembanyama 🤯",
+  "hashtags": [
+    "#NBA",
+    "#Wembanyama",
+    "#Wemby",
+    "#Spurs",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "theScore",
+    "Eurohoops",
+    "AP (WTOP, KSAT)",
+    "Fox",
+    "CBS Sports",
+    "Sports Illustrated",
+    "NBC Sports",
+    "ESPN",
+    "NBC DFW"
+  ]
+}
