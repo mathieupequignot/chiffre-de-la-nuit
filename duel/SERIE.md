@@ -89,16 +89,36 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Anthony Edwards vs Shai Gilgeous-Alexander — programmé ven. 11 déc. 2026, 20:00 (passé devant Russell-Chamberlain et Nash-Kidd : 2 photos ; SGA absent depuis le lun. 7)
 - [x] LeBron James vs Kevin Durant — programmé mar. 15 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; LeBron absent depuis le 8 déc., Durant depuis le 30 nov.)
 - [x] Nikola Jokić vs Joel Embiid — programmé jeu. 17 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Jokić absent depuis le 10 déc., Embiid jamais vu)
+- [x] Victor Wembanyama vs Giannis Antetokounmpo — programmé ven. 18 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Wemby absent des duels depuis le 5 déc., Giannis depuis le 28 nov.)
 - [ ] Tim Duncan vs Kevin Garnett
 - [ ] Hakeem Olajuwon vs David Robinson
 - [ ] Michael Jordan vs Magic Johnson
-- [ ] Victor Wembanyama vs Giannis Antetokounmpo (2 photos)
 - [ ] Kobe Bryant vs Allen Iverson
 - [ ] Dirk Nowitzki vs Tim Duncan
 - [ ] Michael Jordan vs Larry Bird
+- [ ] Kevin Durant vs Kawhi Leonard
+- [ ] Chris Paul vs Stephen Curry
+- [ ] Jayson Tatum vs Jimmy Butler
+- [ ] Dwyane Wade vs Allen Iverson
+- [ ] Anthony Edwards vs Ja Morant (2 photos)
+- [ ] Luka Dončić vs Jayson Tatum (2 photos)
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 22 — Wemby vs Giannis — programmé le ven. 18 déc. 2026, 20:00
+- Préparé automatiquement le mer. 16 déc. Passé devant les 3 premiers non cochés (sans photo) : wemby.png ET giannis.png existent. Pas de nouvelle photo
+  de joueur du programme dans top10/assets/. Attention : un « 5 trucs fous » Wemby sort le sam. 19 à 12:30 (lendemain, autre format : acceptable).
+- Wemby = a (gris argent Spurs 125,135,148), Giannis = b (rouge Heat 200,16,46 ; photo en maillot des Bucks, décalage acceptable) : bon contraste.
+- Accroche « tu » : « Giannis a déjà marqué soixante-quatre points en un match… et pourtant, tu vas voir, le score va te surprendre ! », hook_tag « 64 POINTS… ET POURTANT ? ».
+  cover_tag « DUEL DE TITANS » (14 car., OK avec la chèvre). « Réponds en 1 mot » appliqué (« Wemby ou Giannis ? »).
+- Manches (palmarès surtout) : MVP 0 vs 2 (G), Rookie de l'année 1 vs 0 (W), titres 0 vs 1 (G), meilleur contreur 3 vs 0 (W), record en un match 52 vs 64 (G),
+  médailles olympiques 1 vs 0 (W, argent Paris 2024 ; Grèce éliminée en quart), All-Star 2 vs 10 (G), contres/match 3,5 vs 1,2 (W, `count: false`) → 4-4.
+  Écartés : DPOY (1-1), points/match (Wemby 24,3 en carrière, 31,6 cette saison : trop mouvant), meilleur marqueur (0-0), All-Defensive, Most Improved.
+- Sources : ESPN (Wemby 204 matchs, 3,5 contres au 13 déc.) + StatMuse, BBR + Wikiwand (meilleurs contreurs), NBA.com + Yahoo (52 pts ; 46 et 39 depuis : CBS, NerdSports),
+  NBA.com + theScore (64 pts), RealGM + StatMuse (Giannis : 2 776 contres en 918 matchs, palmarès, au Heat), olympics.com + NPR / AOL-AP + Greek Reporter (JO), duels 8 et 10.
+- Appris : vidéo de 37,0 s. Label « MÉDAILLES OLYMPIQUES » (20 car.) tient sur une ligne. Wemby tourne à 31,6 pts/match en 2026-27 : son record de 52 peut tomber,
+  revérifier avant de le réutiliser. WebFetch : LoB saison 2027 refusé (robots), ESPN africa vide ; ESPN .com, StatMuse, RealGM, BBR leaders, Wikiwand lisibles.
+- Résultats : à relever.
 ### Duel 21 — Jokić vs Embiid — programmé le jeu. 17 déc. 2026, 20:00
 - Préparé automatiquement le mar. 15 déc. Passé devant les 3 premiers non cochés (sans photo) : jokic.png ET embiid.png existent (Wemby-Giannis gardé
   pour un prochain créneau). Pas de nouvelle photo dans top10/assets/.
