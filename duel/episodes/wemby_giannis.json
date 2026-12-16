@@ -1,0 +1,63 @@
+{
+  "format": "duel",
+  "file": "duel_wemby_giannis",
+  "players": {
+    "a": {"name": "WEMBY", "photo": "wemby.png", "nba_id": 1641705, "color": [125, 135, 148]},
+    "b": {"name": "GIANNIS", "photo": "giannis.png", "nba_id": 203507, "color": [200, 16, 46]}
+  },
+  "hook": "[excited] Giannis a déjà marqué soixante-quatre points en un match… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "64 POINTS… ET POURTANT ?",
+  "rounds": [
+    {"label": "TITRES DE MVP", "a": "0", "b": "2", "win": "b", "note": "GIANNIS : 2019 ET 2020",
+     "voice": "Les MVP : deux pour Giannis, zéro pour Wemby. Point Giannis !"},
+    {"label": "ROOKIE DE L'ANNÉE", "a": "1", "b": "0", "win": "a", "note": "WEMBY ÉLU À L'UNANIMITÉ EN 2024",
+     "voice": "Rookie de l'année : Wemby, à l'unanimité ! Égalité !"},
+    {"label": "TITRES NBA", "a": "0", "b": "1", "win": "b", "note": "GIANNIS : MVP DES FINALES 2021",
+     "voice": "Les titres : Giannis a sa bague, pas encore Wemby. Point Giannis !"},
+    {"label": "MEILLEUR CONTREUR", "a": "3", "b": "0", "unit": "FOIS N°1 EN NBA", "win": "a", "note": "TROIS SAISONS DE SUITE",
+     "voice": "Meilleur contreur de la NBA : trois fois Wemby ! Deux partout !"},
+    {"label": "RECORD EN UN MATCH", "a": "52", "b": "64", "unit": "POINTS", "win": "b",
+     "voice": "Record en un match : soixante-quatre points pour Giannis. Il repasse devant !"},
+    {"label": "MÉDAILLES OLYMPIQUES", "a": "1", "b": "0", "unit": "AUX JEUX OLYMPIQUES", "win": "a", "note": "WEMBY : ARGENT À PARIS EN 2024",
+     "voice": "Les Jeux : l'argent à Paris pour Wemby. Trois partout !"},
+    {"label": "SÉLECTIONS ALL-STAR", "a": "2", "b": "10", "win": "b",
+     "voice": "Les All-Star : dix sélections pour Giannis, deux pour Wemby. Point Giannis !"},
+    {"label": "CONTRES PAR MATCH", "a": "3,5", "b": "1,2", "count": false, "unit": "MOYENNE EN CARRIÈRE", "win": "a",
+     "voice": "[excited] Dernière manche, les contres : trois virgule cinq par match pour Wemby… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Wemby ou Giannis ?",
+  "cover_tag": "DUEL DE TITANS",
+  "caption": "Wemby ou Giannis ? 8 stats, face à face 👽💪 L'extraterrestre des Spurs contre le Greek Freak… et le score final va faire débat 😳\nRéponds en 1 mot : Wemby ou Giannis ? 👇",
+  "yt_title": "Wemby vs Giannis : 8 stats, qui gagne ? 👽",
+  "hashtags": ["#NBA", "#Wembanyama", "#Giannis", "#Spurs", "#Heat", "#VictorWembanyama", "#GiannisAntetokounmpo", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "wemby": [
+      "https://www.espn.com/nba/player/stats/_/id/5104157",
+      "https://www.statmuse.com/nba/ask/wembanyama-blocks-per-game-all-time",
+      "https://www.basketball-reference.com/leaders/blk_per_g_yearly.html",
+      "https://wikiwand.com/en/articles/List_of_NBA_annual_blocks_leaders",
+      "https://pr.nba.com/victor-wembanyama-2025-26-kia-nba-defensive-player-of-the-year/",
+      "https://www.nba.com/news/spurs-victor-wembanyama-52-points-mavericks",
+      "https://sports.yahoo.com/articles/victor-wembanyama-sets-career-high-093707896.html",
+      "https://www.cbssports.com/fantasy/basketball/news/spurs-victor-wembanyama-explodes-for-46-points-sunday/",
+      "https://sports.yahoo.com/victor-wembanyama-wins-nba-rookie-of-the-year-after-delivering-on-unprecedented-hype-230342472.html",
+      "https://www.landofbasketball.com/nba_players/victor_wembanyama.htm",
+      "https://news4sanantonio.com/news/local/spurs-victor-wembanyama-selected-as-starter-for-2026-nba-all-star-game",
+      "https://olympics.com/en/news/victor-wembanyama-warns-opponents-after-paris-2024-silver-medal-i-m-worried-for-the-opponents-in-a-couple-of-years",
+      "https://www.npr.org/2024/08/10/g-s1-16487/us-mens-basketball-gold-paris-olympics"
+    ],
+    "giannis": [
+      "https://basketball.realgm.com/player/wd/Summary/49629",
+      "https://www.statmuse.com/nba/ask/giannis-bpg-carrer",
+      "https://www.nba.com/news/giannis-antetokounmpo-sets-bucks-record-with-64-points",
+      "https://www.thescore.com/nba/news/2793404",
+      "https://www.aol.com/giannis-antetokounmpos-first-olympics-ends-133942985.html",
+      "https://greekreporter.com/2024/08/06/greece-loses-germany-olympics/",
+      "https://en.wikipedia.org/wiki/Giannis_Antetokounmpo",
+      "https://www.basketball-reference.com/players/a/antetgi01.html"
+    ],
+    "note": "Saison régulière, au 16 déc. 2026. MVP : Giannis 2 (2019, 2020 : RealGM + duel 8 Wikipedia/BBR), Wemby 0 (MVP 2025-2026 : SGA). Rookie de l'année : Wemby 2024 à l'unanimité (AP/Yahoo + Land of Basketball, duel 10) ; Giannis non (All-Rookie 2e équipe 2014 selon RealGM ; ROY 2014 Michael Carter-Williams). Titres : Giannis 1 (2021, MVP des Finales : RealGM), Wemby 0 (titre 2026 : Knicks). Meilleur contreur : Wemby 2024, 2025, 2026 (BBR 3,58 / 3,83 / 3,08 + Wikiwand + NBA PR « third straight season ») ; Giannis jamais (BBR et Wikiwand, aucune saison en tête). Records en un match : Wemby 52 le 4 nov. 2026 vs Mavericks (NBA.com + Yahoo ; depuis, au plus 46 selon CBS, 39 le 15 déc.), Giannis 64 le 13 déc. 2023 vs Pacers (NBA.com + theScore ; duel 8 : seul match à 60+). JO : Wemby médaille d'argent à Paris 2024 (olympics.com + NPR) ; Giannis : 1ers JO en 2024, Grèce éliminée en quart par l'Allemagne (AOL/AP + Greek Reporter), aucune médaille olympique. All-Star : Giannis 10 (RealGM + duel 8), Wemby 2 (2025 + titulaire 2026 : Land of Basketball + News 4 San Antonio ; All-Star 2027 pas encore désigné). Contres par match en carrière : Wemby 3,5 (ESPN : 204 matchs au 13 déc. 2026, 3,7 en 2026-27 ; StatMuse 3,5 après 181 matchs), Giannis 1,2 (StatMuse + RealGM : 2 776 contres en 918 matchs). Écartés : Défenseur de l'année (1-1, Giannis 2020 / Wemby 2026), points par match (trop proches et mouvants : Wemby 24,3, 31,6 cette saison), meilleur marqueur (0-0), All-Defensive (non revérifié pour Giannis), Most Improved (Giannis 2017, moins parlant)."
+  }
+}
