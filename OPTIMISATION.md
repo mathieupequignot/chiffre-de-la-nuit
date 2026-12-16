@@ -65,6 +65,43 @@ reste dans ce journal et dans le résumé de la session ; notification télépho
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 16 déc. 2026 (mer.) — 7e passage
+**Chaîne.** OK : toutes les vidéos de la file jusqu'au 16 déc. 20:00 publiées (TikTok compris pour chiffre, « 5 trucs », duel, action ;
+exercice sur Instagram/Facebook/YouTube). Rapport : tourne (relève l'avant-veille, dernier relevé = vidéos du 14 déc.).
+**⚠️ Corrigé : stock d'exercices épuisé.** Les 33 exercices de drills.json ont tous été publiés (dernier : Beat the pro, 16 déc.). `next_drill`
+(drill/main.py) aurait alors renvoyé **le même exercice (form-shooting) tous les jours** (`len(done) % len(order)` ne bougeait plus).
+Corrigé : on reprend la boucle par l'exercice publié il y a le plus longtemps (crossover, 12 nov.), et `mark_done` le remet en fin de liste.
+Testé sur 36 tirages (33 différents, puis crossover, form-shooting, between-the-legs). Rendu inchangé. ⇒ à partir du 17 déc., les exercices sont
+des **re-publications** (~5 semaines plus tard) : à surveiller (originalité Reels/Shorts) ; de nouveaux exercices viendraient de Mathieu (programmes).
+**Mesure.** Abonnés : Instagram **470–471** (+1 depuis le 13 déc.), YouTube **70** (+5), Facebook 1, TikTok non relevé.
+- **YouTube, médiane des vues ~J+1, 8–14 déc. vs 24 nov.–7 déc.** : chiffre **867 vs 325** (898 / 927 / 774 / 836) ; duel 389 vs 409 (1 114 / 389 / 884 / **4 / 0**) ;
+  « 5 trucs » 306 vs 301 (562 / 306 / 336 / 118 ; Brown 0) ; exercice 348 vs 353 (495 / 238 / 458 / 831 / **5 / 4**) ; action 256 (Kawhi 225, Lillard 286).
+  **Relevés douteux** : Russell-Wilt 4, Nash-Kidd 0, exercices des 12 et 14 déc. 5 et 4, Brown 0 (compteur public, l'API refuse toujours le jeton :
+  « insufficient authentication scopes ») — exclus des verdicts ; à vérifier dans YouTube Studio par Mathieu si ça se répète.
+- **Instagram, médiane des likes, 10–16 déc. vs 26 nov.–9 déc.** : chiffre **18 vs 33** (Wemby 39 / 18, Flagg **0**, « c'est lui » 30 / 11) ;
+  « 5 trucs » **26 vs 34,5** (Trae 50, Mitchell 39, Brown 26, Brunson 22, Towns 21 en 10 h) ; duel **21 vs 27,5** mais **18 commentaires en 5 duels** (Edwards-SGA 8,
+  Jokić-Shaq 6) ; **exercice 6 vs 22 (−73 %)** : Around the world 41, Spot shooting 43 puis **6 / 0 / 2 / 1** (13–16 déc.) ; action **37 vs 28** (Vince Carter-Wemby 41,
+  Lillard 37, Fisher 2004 18 en 2 h).
+- Meilleures : duel LeBron-Durant 43, « 5 trucs » Trae 50, action Vince Carter 41, Wemby chiffre 39. Pires : exercices des 13–16 déc. (0–6), chiffre Flagg 0
+  (15 déc., 1re vidéo avec « c'est Flagg ! »), duels de légendes Russell-Wilt 17 et Nash-Kidd 16. Effet joueur toujours dominant ; heures fixes.
+**Verdicts.** Aucune date de bilan échue (« 5 trucs » DM : mer. 23 déc. ; chiffre accroche nommée : dim. 27 déc.). Points d'étape : chiffre « c'est Flagg ! »
+0 like (joueur peu porteur, pas l'accroche : 1 seule vidéo concernée) ; « 5 trucs » DM : Maxey/Mitchell/Brunson/Towns concernés, 39 / 22 / 21 likes, à trancher le 23.
+**Veille (16 déc.).** YouTube Shorts (TunePocket, SEJ, Tubefilter, MediaPost) : rien de neuf (fraîcheur, recherche, originalité). Reels (SocialPilot, MAJ sept.) :
+inchangé (partages en DM, temps de visionnage). TikTok (ttcalculator, récap 2026) : indexation « recherche d'abord » (voix, texte à l'écran, légende),
+temps de visionnage absolu, moins de découverte par hashtags. Facebook (Meta, mars 2026) : originalité récompensée, re-publications moins poussées.
+Comptes basket sans visage : pas de donnée chiffrée nouvelle. → rien qui change les priorités ; l'originalité confirme le risque des exercices republiés.
+**Changements (2).**
+1. *Exercice — reprise de la boucle* (drill/main.py) : correctif de chaîne ci-dessus (pas une expérience). Mesure : exercices republiés vs 1re diffusion
+   (likes Instagram, vues YouTube), bilan **dim. 27 déc.** ; si les republications font nettement moins, proposer à Mathieu de nouveaux exercices ou moins d'exercices.
+2. *Duel — stars en activité avec photo* (duel/SERIE.md : consigne du labo + 8 duels ajoutés en tête du programme : Wemby-Gobert, Dončić-LeBron, SGA-Jokić,
+   Tatum-Brown, Edwards-Morant, Curry-Trae, Brunson-Mitchell, Durant-Kyrie). Hypothèse : les 6 duels restants étaient tous des légendes en silhouette ;
+   les duels « 2 photos » font 28 likes / ~630 vues YouTube de médiane contre 25 / ~350. Règle : au plus 1 duel de légendes par semaine. Rythme et créneaux
+   inchangés (tâche programmée du duel non modifiée). Pas de changement de rendu. Mesure : likes + commentaires Instagram et vues YouTube des duels
+   (réf. 21 likes, 18 com. en 5 duels, ~390 vues). À partir du duel préparé jeu. 17 déc. (sam. 19). **Bilan : dim. 27 déc.**
+**Non changé, volontairement.** Chiffre et « 5 trucs » (expériences en cours). Action : 2 vues YouTube mesurées seulement, Instagram en hausse (37).
+**Idées en attente.** Action : titre YouTube plus « recherchable » (≥ 5 vues YouTube d'abord) ; TikTok : dire le mot-clé à voix haute dans la 1re phrase
+(indexation par la voix) ; exercices : nouveaux exercices (Mathieu) ou rythme réduit si la republication décroche ; jeton YouTube « lecture des stats » (Mathieu).
+
 ### 13 déc. 2026 (dim.) — 6e passage
 **Chaîne.** OK : toutes les vidéos de la file jusqu'au 13 déc. 18:00 publiées sur les 4 réseaux (TikTok compris). Pas de chiffre
 les 10 et 12 déc. : « Aucun match terminé cette nuit » (nuits creuses de la Coupe NBA, comportement normal). Rapport : relève l'avant-veille

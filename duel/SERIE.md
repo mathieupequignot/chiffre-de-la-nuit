@@ -57,6 +57,18 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
   de fin. Mesure : commentaires Instagram des duels (réf. 4 pour 5 duels) et vues YouTube (réf. médiane ~520). Bilan : dim. 13 déc.
   → **Bilan du 13 déc. : GARDÉ** (16 commentaires Instagram sur les 3 premiers duels concernés contre 4 sur 5 avant ; vues YouTube
   389 / 884, médiane +22 %). Consigne permanente.
+- **Test du 16 déc. 2026 — duels entre stars en activité qui ont leur photo** (à partir du prochain duel préparé, donc après
+  Wemby-Giannis du ven. 18 déc.) : les 6 duels restants du programme étaient tous des légendes sans photo (silhouettes). Or les
+  duels où les 2 joueurs ont leur photo font mieux : depuis le 28 nov., médiane **28 likes Instagram / ~630 vues YouTube**
+  (Luka-SGA 81, LeBron-Curry 122 / 1 114, Edwards-SGA 28 / 884, LeBron-Durant 43) contre **25 / ~350** pour les duels avec
+  au moins une silhouette (Russell-Wilt 17 / 4, Nash-Kidd 16 / 0, Jokić-Shaq 21 / 389, Kobe-Shaq 43 / 352).
+  Le labo a donc ajouté en tête du programme 8 duels « 2 photos » (photos déjà dans top10/assets/). Règles :
+  - toujours prendre le 1er duel non coché dont les 2 joueurs ont une photo, en évitant un joueur déjà vu dans les 2 duels
+    précédents ; **au plus 1 duel de légendes (silhouettes) par semaine** ;
+  - Wemby-Gobert : un seul angle « français » dans l'accroche ou une manche, sans rien de blessant pour Gobert ;
+  - chaque chiffre reste vérifié par 2 sources (règle 1), totaux du jour pour les joueurs en activité (règle 2).
+  Mesure : likes + commentaires Instagram et vues YouTube des duels (réf. 7 j au 16 déc. : médiane 21 likes, 18 commentaires
+  en 5 duels ; YouTube ~390 hors relevés à 0–4 douteux). Bilan : dim. 27 déc.
 
 ## Fabriquer un épisode
 1. `duel/episodes/<slug>.json` (modèle : duel/episodes/jordan_lebron.json ; `"format": "duel"` obligatoire).
@@ -90,6 +102,14 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] LeBron James vs Kevin Durant — programmé mar. 15 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; LeBron absent depuis le 8 déc., Durant depuis le 30 nov.)
 - [x] Nikola Jokić vs Joel Embiid — programmé jeu. 17 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Jokić absent depuis le 10 déc., Embiid jamais vu)
 - [x] Victor Wembanyama vs Giannis Antetokounmpo — programmé ven. 18 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Wemby absent des duels depuis le 5 déc., Giannis depuis le 28 nov.)
+- [ ] Victor Wembanyama vs Rudy Gobert (ajouté par le labo le 16 déc. : 2 photos, duel 100 % français)
+- [ ] Luka Dončić vs LeBron James (ajouté par le labo le 16 déc. : 2 photos)
+- [ ] Shai Gilgeous-Alexander vs Nikola Jokić (ajouté par le labo le 16 déc. : 2 photos)
+- [ ] Jayson Tatum vs Jaylen Brown (ajouté par le labo le 16 déc. : 2 photos)
+- [ ] Anthony Edwards vs Ja Morant (ajouté par le labo le 16 déc. : 2 photos)
+- [ ] Stephen Curry vs Trae Young (ajouté par le labo le 16 déc. : 2 photos)
+- [ ] Jalen Brunson vs Donovan Mitchell (ajouté par le labo le 16 déc. : 2 photos)
+- [ ] Kevin Durant vs Kyrie Irving (ajouté par le labo le 16 déc. : 2 photos)
 - [ ] Tim Duncan vs Kevin Garnett
 - [ ] Hakeem Olajuwon vs David Robinson
 - [ ] Michael Jordan vs Magic Johnson

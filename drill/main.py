@@ -329,13 +329,16 @@ def next_drill():
     for k in order:
         if k not in done:
             return k
-    return order[len(done) % len(order)]   # tout fait : on recommence la boucle
+    # Tout fait : on recommence la boucle par l'exercice publié il y a le plus longtemps (labo 16 déc. 2026 :
+    # l'ancien calcul len(done) % len(order) restait bloqué sur le même exercice, car `done` ne grandit plus).
+    return min(order, key=lambda k: done.index(k) if k in done else -1)
 
 
 def mark_done(k):
     st = _json.load(open(STATE)) if os.path.exists(STATE) else {"done": []}
-    if k not in st["done"]:
-        st["done"].append(k)
+    if k in st["done"]:
+        st["done"].remove(k)          # 2e passage : l'exercice repasse en fin de liste (= le plus récent)
+    st["done"].append(k)
     _json.dump(st, open(STATE, "w"), ensure_ascii=False, indent=1)
 
 
