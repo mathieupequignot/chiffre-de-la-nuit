@@ -49,7 +49,7 @@ Rythme (décidé par Mathieu le 23 nov. 2026, quiz supprimé) : 5 épisodes par 
 SAMEDI à 12:30. Préparés le samedi (→ lun), le dimanche (→ mar), le lundi (→ mer), le mercredi (→ ven) et le jeudi (→ sam),
 toujours sur le prochain créneau libre à au moins 2 jours. (Avant : 3 par semaine lun/mer/ven, décidé le 14 nov.) Ordre de passage par défaut : Si un joueur est très réclamé en commentaire ou fait l'actualité
 de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
-- [x] Victor Wembanyama — wemby.png (épisodes 1 et 2)
+- [x] Victor Wembanyama — wemby.png (épisodes 1 et 2 ; 3e épisode le sam. 19 déc. 2026, pris car d'actu et stock épuisé)
 - [x] LeBron James — lebron.png (épisode du 18 nov. 2026)
 - [x] Stephen Curry — curry.png (épisode du lun. 16 nov. 2026)
 - [x] Luka Dončić — doncic.png (épisode du ven. 20 nov. 2026)
@@ -128,6 +128,41 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 24 — Wemby, 3e épisode (« 5 nouveaux trucs fous sur Wemby ») — programmé le sam. 19 déc. 2026, 12:30
+- Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/). Réserve vérifiée : Sarr en
+  petite forme (2–13 pts sur ses 10 derniers matchs, ESPN), Banchero blessé (cheville, sans date de retour, RotoBaller),
+  Cunningham blessé ; rien de fort pour Reaves, Risacher, Coulibaly. → **Wemby 3e épisode** (option prévue au carnet de
+  Maxey) : n°1 du public FR et d'actu (finale de la Coupe NBA le 11/12, 30 pts / 14 rbd ; 46 pts / 15 rbd / 8 pd et −24
+  remontés contre les Clippers le 13/12 ; le chiffre de la nuit Wemby du 14/12 a fait 39 likes). Équipe : **Spurs**.
+  Créneau : ven. 18/12 pris (Maxey) → **sam. 19/12**. Couleur `wemby` de TEAM (noir, comme les épisodes 1–2).
+  Faits des épisodes 1–2 (taille à 11 ans, envergure, Barça, échecs, Shaolin, muscle, père, croissance) **non repris**.
+- Faits : 46 pts contre les Clippers après −24, victoire en prolongation (theScore, Eurohoops) ; 1er DPOY unanime de
+  l'histoire, 100 votes sur 100, plus jeune lauréat à 22 ans, 20/04/2026 (theScore, WTOP/AP, Fox) ; LeBron en 2022 :
+  « Everybody's been a unicorn… he's more like an alien » (CBS, SI, NBC Sports) ; pointure 55 (US 20,5) + échauffement
+  pieds nus en avançant avec les orteils, exercices de son préparateur (SI, ESPN, NBC DFW) ; n°1 : chauve-souris pendant
+  Spurs-Wolves (27/01/2024), la mascotte The Coyote revient en Batman, l'attrape au filet, check de Wemby (KSAT/AP, SI,
+  Fox Sports). Écartés : fan sur le terrain pour un selfie en finale NBA 2026 (pas drôle, bannissements), « au lit à
+  21 h » d'après Castle (paraphrase seule, pas de citation), règle « pas d'appel après 21 h 30 » (The Athletic repris par
+  des sites faibles), « je suis comme Shaq aux lancers francs » (une seule source : Eurohoops), marche pieds nus (CBS seul).
+- Améliorations testées : **aucune nouvelle variable** (4e mesure des tests en cours, Towns publié aujourd'hui, Maxey le
+  18/12) : **question de fin « Réponds en 1 mot : alien ou licorne ? »** (liée au n°3, débat léger) et **accroche
+  cliffhanger** (« Quarante-six points en un match… et c'est Batman qui lui vole la vedette ! »). Titre « 5 NOUVEAUX
+  TRUCS FOUS / SUR WEMBY » pour signaler la suite (les épisodes 1–2 existent). Attention code : le nom du pion de l'arène
+  = `title[1]` sans « SUR » (arena/top5.py) → la 2e ligne du titre doit être « SUR <NOM> » (1er rendu : pion « FOUS WEMBY »).
+- Tendances relevées : Virlo listicles sport toujours au 19/11 (inchangé), récap semaine 50 (7–13/12) vide ; rien de
+  nouveau et mesuré → pas de changement de gabarit ni de code.
+- Stats Instagram (16 déc. ~14:15, 470 abonnés) : Trae **50 / 0**, Mitchell **38 / 0** (~1 j, 1er « Réponds en 1 mot »
+  de la série : pas de commentaire pour l'instant), Brown 26 / 0, Brunson **22 / 0** (2 j, 1re ligne « 📩 Envoie-la à un
+  pote »), Towns 0 / 0 (publié il y a ~15 min) ; duels LeBron-Durant 35 / 1, Nash-Kidd 16 / 1, Ant-Shai 28 / 8, Jokić-Shaq
+  20 / 6 ; action Gobert/Vince Carter 41 / 1 ; chiffre Wemby 39 (14/12) et 17 / 1 (16/12), Mitchell 30 / 1, Flagg 0 ;
+  drills 0–43. → « Réponds en 1 mot » marche sur les duels, pas encore sur la série (1 seul épisode mesuré).
+- Rendu (arène) : 1er rendu à 166 mots annulé, texte ramené à **133 mots** → **35,7 s**. Aucun débordement, pion
+  visible, cartes complètes (3 cases), versus barré lisible, emoji 🦇 bien rendu, avatar centré. Miniature OK
+  (« BATMAN EN MATCH ! » ne touche pas l'emoji).
+- Photos : stock épuisé ; Mathieu prévenu le lun. 14/12 (cette semaine) → **pas de relance**. Relancer à partir du
+  lun. 21/12 si rien n'est arrivé (proposition : Jordan, Kobe, Shaq, Iverson, Magic, Bird, Dirk, Tony Parker, Kawhi
+  Leonard, Anthony Davis). D'ici là : réserve (celui qui fait l'actu) ou un 2e épisode d'un joueur très porteur (Morant,
+  Dončić, Curry, LeBron) avec des faits nouveaux.
 ### Épisode 23 — Tyrese Maxey (« 5 trucs fous sur Tyrese Maxey ») — programmé le ven. 18 déc. 2026, 12:30
 - Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/ depuis le 12/12) → on prend dans
   la réserve le plus connu qui fait l'actu : **Maxey** (ESPN/6abc 4/12/2026 : meilleur marqueur des Sixers, 25,1 pts,
