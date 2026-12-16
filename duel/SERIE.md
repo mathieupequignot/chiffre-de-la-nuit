@@ -96,12 +96,6 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [ ] Kobe Bryant vs Allen Iverson
 - [ ] Dirk Nowitzki vs Tim Duncan
 - [ ] Michael Jordan vs Larry Bird
-- [ ] Kevin Durant vs Kawhi Leonard
-- [ ] Chris Paul vs Stephen Curry
-- [ ] Jayson Tatum vs Jimmy Butler
-- [ ] Dwyane Wade vs Allen Iverson
-- [ ] Anthony Edwards vs Ja Morant (2 photos)
-- [ ] Luka Dončić vs Jayson Tatum (2 photos)
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
