@@ -13,10 +13,10 @@
     "WEMBY"
   ],
   "cover_tag": "BATMAN EN MATCH !",
-  "hook": "[excited] Quarante-six points en un match… et pourtant, c'est Batman qui lui a volé la vedette !",
+  "hook": "[excited] Quarante-six points en un match… et c'est Batman qui lui vole la vedette !",
   "facts": [
     {
-      "voice": "Numéro cinq. Dimanche dernier, contre les Clippers, les Spurs sont menés de vingt-quatre points. Wemby en met quarante-six… et ils gagnent en prolongation !",
+      "voice": "Numéro cinq. Dimanche dernier, les Spurs sont menés de vingt-quatre points par les Clippers. Wemby en met quarante-six… victoire !",
       "visual": {
         "type": "big",
         "value": "46",
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "voice": "Numéro quatre. Meilleur défenseur de la NBA avec cent votes sur cent. Une première dans l'histoire… et à vingt-deux ans, le plus jeune !",
+      "voice": "Numéro quatre. Meilleur défenseur avec cent votes sur cent : une première dans l'histoire. Et à vingt-deux ans, le plus jeune !",
       "visual": {
         "type": "big",
         "value": "100",
@@ -45,7 +45,7 @@
       ]
     },
     {
-      "voice": "Numéro trois. Avant même sa draft, LeBron le voit jouer et lâche : « Tout le monde est une licorne… lui, c'est plutôt un alien. » Le surnom est resté !",
+      "voice": "Numéro trois. Avant sa draft, LeBron lâche : « Tout le monde est une licorne… lui, c'est un alien. »",
       "visual": {
         "type": "versus",
         "no": "LICORNE",
@@ -59,7 +59,7 @@
       ]
     },
     {
-      "voice": "Numéro deux. Il chausse du cinquante-cinq. Et à l'échauffement, il est pieds nus… et il avance sur le terrain rien qu'avec ses orteils !",
+      "voice": "Numéro deux. Il chausse du cinquante-cinq. À l'échauffement, pieds nus, il avance… rien qu'avec ses orteils !",
       "visual": {
         "type": "list",
         "value": "POINTURE 55",
@@ -77,7 +77,7 @@
       ]
     },
     {
-      "voice": "[laughs] Et numéro un. En plein match, une chauve-souris survole le terrain. La mascotte des Spurs revient… déguisée en Batman, avec un filet, et l'attrape ! Wemby va lui taper dans la main.",
+      "voice": "[laughs] Et numéro un. En plein match, une chauve-souris survole le terrain. La mascotte revient déguisée en Batman, l'attrape au filet… et Wemby lui fait un check !",
       "visual": {
         "type": "emoji",
         "emoji": "🦇",
@@ -91,7 +91,7 @@
       ]
     }
   ],
-  "outro": "[excited] Pour toi, Wemby, c'est quoi ? Réponds en un mot : alien ou licorne !",
+  "outro": "[excited] Wemby, pour toi ? Réponds en un mot : alien ou licorne !",
   "end": [
     "WEMBY, C'EST QUOI ?",
     "ALIEN OU LICORNE ?"
