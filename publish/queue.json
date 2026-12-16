@@ -190,9 +190,22 @@
   "yt_desc": "Il reste 0,4 seconde. Duncan croit avoir gagné… et Derek Fisher attrape, se retourne et tire 😳 Lakers – Spurs, playoffs NBA 2004 🏀\nLe chrono est parti en retard : oui ou non ? Réponds en 1 mot 👇\n\n#Shorts #NBA #DerekFisher #Lakers #Spurs #Kobe #TimDuncan #Ginobili #NBAPlayoffs #basketball #NBAFrance #basket #pourtoi #fyp",
   "at": "2026-12-16T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Il reste 0,4 seconde. Duncan croit avoir gagné… et Derek Fisher attrape, se retourne et tire 😳 Lakers – Spurs, playoffs NBA 2004 🏀\nLe chrono est parti en retard : oui ou non ? Réponds en 1 mot 👇\n\n#NBA #DerekFisher #Lakers #Spurs #Kobe #TimDuncan #Ginobili #NBAPlayoffs #basketball #NBAFrance #basket #pourtoi #fyp",
-  "discord_video": "action_fisher_2004_discord.mp4"
+  "discord_video": "action_fisher_2004_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7719978691661285398",
+   "instagram": "18113685050628971",
+   "facebook": "30190140017270907",
+   "youtube": "R3g7Kx-7Am4"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "top5_5_trucs_fous_maxey",
