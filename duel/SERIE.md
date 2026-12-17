@@ -103,7 +103,7 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Nikola Jokić vs Joel Embiid — programmé jeu. 17 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Jokić absent depuis le 10 déc., Embiid jamais vu)
 - [x] Victor Wembanyama vs Giannis Antetokounmpo — programmé ven. 18 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Wemby absent des duels depuis le 5 déc., Giannis depuis le 28 nov.)
 - [ ] Victor Wembanyama vs Rudy Gobert (ajouté par le labo le 16 déc. : 2 photos, duel 100 % français)
-- [ ] Luka Dončić vs LeBron James (ajouté par le labo le 16 déc. : 2 photos)
+- [x] Luka Dončić vs LeBron James — programmé sam. 19 déc. 2026, 20:00 (passé devant Wemby-Gobert : Wemby déjà dans le duel du ven. 18 ; 2 photos)
 - [ ] Shai Gilgeous-Alexander vs Nikola Jokić (ajouté par le labo le 16 déc. : 2 photos)
 - [ ] Jayson Tatum vs Jaylen Brown (ajouté par le labo le 16 déc. : 2 photos)
 - [ ] Anthony Edwards vs Ja Morant (ajouté par le labo le 16 déc. : 2 photos)
@@ -119,6 +119,23 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 23 — Luka vs LeBron — programmé le sam. 19 déc. 2026, 20:00
+- Préparé automatiquement le jeu. 17 déc. Wemby-Gobert (1er non coché) laissé derrière : Wemby est dans le duel de la veille (ven. 18).
+  doncic.png ET lebron.png existent ; LeBron absent des duels depuis le 15 déc., Luka depuis le 7. Pas de nouvelle photo dans top10/assets/.
+  Un « 5 trucs fous » Dončić sort le lun. 21 à 12:30 (autre format : acceptable).
+- Luka = a (violet Lakers 100,45,155), LeBron = b (rouge 76ers 237,23,76 ; photo en maillot PHILA bleu) : bon contraste.
+- Accroche « tu » : « LeBron a presque trois fois plus de points que Luka… et pourtant, tu vas voir, le score va te surprendre ! »
+  (43 808 / 15 774 = 2,78), hook_tag « 3× PLUS DE POINTS… MAIS ? ». cover_tag « EX-COÉQUIPIERS » (14 car., OK avec la chèvre). « Réponds en 1 mot » appliqué.
+- Manches : record en un match 73 vs 61 (Lu), titres 0 vs 4 (LB), points/match « 29+ » vs 26,7 (Lu, `count: false`), MVP 0 vs 4 (LB),
+  meilleur marqueur 2 vs 1 (Lu, 2024 et 2026), points carrière « 15 400+ » vs « 43 800+ » (LB), triple-double à 60 pts OUI vs NON (Lu, 60-21-10 en 2022),
+  or olympique 0 vs 3 (LB) → 4-4. Écartés : All-Star (LeBron 2026 non confirmé), Rookie de l'année (1-1), triple-doubles en carrière, All-NBA.
+- Sources : ESPN (Luka 15 774 / 29,5 au 12 déc. ; LeBron 43 808 / 26,7 en 1 643 matchs) + StatMuse (Luka 15 414 / 29,4 au 10 nov. ; LeBron 26,7) + olympics.com (43 808),
+  RealGM « Bests » mis à jour le 17 déc. (73 pts toujours record), theScore + SI (60 pts en triple-double : seulement Harden avant Luka), StatMuse + ESPN (61 de LeBron, 2014),
+  Slovenia Times + Dallas News (4e à Tokyo) + CBS (Slovénie éliminée du TQO 2024), duels 14, 15, 20 pour le palmarès.
+- Appris : 1re version à 39,2 s → voix de manche raccourcies (~7-9 mots) et accroche allégée : 36,1 s. Le label « TRIPLE-DOUBLE À 60 PTS » (22 car.) touchait le bord :
+  « TRIPLE-DOUBLE À 60 » tient bien. Plancher « 15 400+ » pris sur la source la plus ancienne pour rester confirmé par 2 sources.
+  WebFetch : ESPN .com et .in, StatMuse, RealGM, theScore, SI, CBS, Slovenia Times lisibles ; StatMuse « lebron-james-games-most-scoring » en erreur.
+- Résultats : à relever.
 ### Duel 22 — Wemby vs Giannis — programmé le ven. 18 déc. 2026, 20:00
 - Préparé automatiquement le mer. 16 déc. Passé devant les 3 premiers non cochés (sans photo) : wemby.png ET giannis.png existent. Pas de nouvelle photo
   de joueur du programme dans top10/assets/. Attention : un « 5 trucs fous » Wemby sort le sam. 19 à 12:30 (lendemain, autre format : acceptable).
