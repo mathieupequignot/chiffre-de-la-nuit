@@ -29,7 +29,7 @@
       ]
     },
     {
-      "voice": "Numéro quatre. À l'été 2025, il arrête le basket pendant un mois, coupe le gluten et presque tout le sucre. Méconnaissable !",
+      "voice": "Numéro quatre. À l'été 2025, il arrête le basket un mois, coupe le gluten et presque tout le sucre. Méconnaissable !",
       "visual": {
         "type": "list",
         "value": "ÉTÉ 2025",
@@ -62,15 +62,30 @@
       ]
     },
     {
-      "voice": "Numéro deux. La saison dernière, il termine meilleur marqueur de la NBA : trente-trois points et demi par match, devant Shai et Anthony Edwards !",
+      "voice": "Numéro deux. La saison dernière, meilleur marqueur de la NBA : trente-trois points et demi par match, devant Shai et Edwards !",
       "visual": {
         "type": "bars",
         "value": "33,5",
         "label": "POINTS PAR MATCH 2025-26",
         "bars": [
-          ["DONCIC", "33,5", 1.0, "accent"],
-          ["SHAI", "31,1", 0.93, "silver"],
-          ["EDWARDS", "28,8", 0.86, "silver"]
+          [
+            "DONCIC",
+            "33,5",
+            1.0,
+            "accent"
+          ],
+          [
+            "SHAI",
+            "31,1",
+            0.93,
+            "silver"
+          ],
+          [
+            "EDWARDS",
+            "28,8",
+            0.86,
+            "silver"
+          ]
         ]
       },
       "sources": [
@@ -79,7 +94,7 @@
       ]
     },
     {
-      "voice": "[laughs] Et numéro un. Dallas vient de se qualifier pour la finale NBA. Luka boit une bière tranquille avec son père… et un dirigeant des Mavs la lui confisque !",
+      "voice": "[laughs] Et numéro un. Dallas vient de se qualifier pour la finale NBA. Luka boit une bière avec son père… et un dirigeant des Mavs la lui confisque !",
       "visual": {
         "type": "emoji",
         "emoji": "🍺",
