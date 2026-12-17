@@ -52,7 +52,7 @@ de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Victor Wembanyama — wemby.png (épisodes 1 et 2 ; 3e épisode le sam. 19 déc. 2026, pris car d'actu et stock épuisé)
 - [x] LeBron James — lebron.png (épisode du 18 nov. 2026)
 - [x] Stephen Curry — curry.png (épisode du lun. 16 nov. 2026)
-- [x] Luka Dončić — doncic.png (épisode du ven. 20 nov. 2026)
+- [x] Luka Dončić — doncic.png (épisode du ven. 20 nov. 2026 ; 2e épisode le lun. 21 déc. 2026, pris car d'actu et stock épuisé)
 - [x] Giannis Antetokounmpo — giannis.png (épisode du lun. 23 nov. 2026 ; joue au Heat depuis l'été 2026 → `color` Heat dans le JSON)
 - [x] Shai Gilgeous-Alexander — sga.png (épisode du mer. 25 nov. 2026)
 - [x] Anthony Edwards — edwards.png (épisode du ven. 27 nov. 2026)
@@ -128,6 +128,37 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 25 — Luka Dončić, 2e épisode (« 5 nouveaux trucs fous sur Luka ») — programmé le lun. 21 déc. 2026, 12:30
+- Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/). Option prévue au carnet de Wemby 3
+  (2e épisode d'un joueur très porteur) → **Dončić** : d'actu (35,9 pts de moyenne et meilleur marqueur avant sa
+  contusion au mollet, Eurohoops 15/12 ; chiffre de la nuit du 17/12 : 42 pts contre Minnesota), épisode 1 = 48 likes /
+  3 com. (2e meilleur de la série). Équipe vérifiée : **Lakers** (ABC7/AP, victoire à OKC le 6/12/2026). Créneau : sam. 19/12
+  pris (Wemby 3) → **lun. 21/12**. Couleur `doncic` de TEAM (violet Lakers). Faits de l'épisode 1 (Real à 16 ans, MVP
+  Euroligue, 73 pts, lancer raté exprès, faux enterrement) **non repris**.
+- Faits : champion d'Europe à 18 ans avec la Slovénie, 1er titre du pays, 93-85 contre la Serbie (FIBA, CBS) ; été 2025 :
+  un mois sans basket, sans gluten, peu de sucre (NBC News, ABC7, Al Jazeera) ; 60 pts à Miami le 19/03/2026, 1er Laker à
+  60 depuis le dernier match de Kobe (Yahoo via AOL, SI, WTOP/AP) ; meilleur marqueur 2025-26, 33,5 devant SGA 31,1 et
+  Edwards 28,8 (SI, NBA.com) ; n°1 : qualifié pour la finale 2024 à Minneapolis (30/05/2024), il boit une bière avec son
+  père et Michael Finley (dirigeant des Mavs) la lui confisque (Star Tribune, SI). Écartés : bousculade du fan des Spurs
+  et e-mail pour qu'il ne soit pas banni (ESPN/ABC7 + EssentiallySports, mais un doigt d'honneur rapporté → sujet trop
+  sensible), bière renversée sur Ben Affleck (une seule source : HITC/Yardbarker), 42 pts contre Minnesota cette nuit
+  (pas 2 sources trouvées → pas à la voix), 35,9 pts cette saison (Eurohoops seul).
+- Améliorations testées : **aucune nouvelle variable** (5e mesure des tests en cours) : **« Réponds en 1 mot : Luka ou
+  Shai ? »** (lié au n°2) et **accroche cliffhanger** (« Meilleur marqueur de la NBA… et on lui a confisqué sa bière ! »).
+  Titre « 5 NOUVEAUX TRUCS FOUS / SUR LUKA » (comme Wemby 3). 2e « 2e épisode » de la série : à comparer à Dončić 1.
+- Tendances relevées : Virlo (listicles sport et sans visage) toujours à jour du 19/11 ; rien de nouveau et mesuré → pas de
+  changement de gabarit ni de code.
+- Stats Instagram (17 déc. ~14:15, 473 abonnés) : Towns **32 / 1** (~1 j, 1er commentaire sur un « Réponds en 1 mot » de
+  la série), Mitchell **39 / 0** (2 j), Brunson 22 / 0, Trae 50 / 0, Brown 26 / 0 ; duels LeBron-Durant 44 / 1, Nash-Kidd
+  16 / 1 ; action Fisher 0,4 s 42 / 2 ; chiffre Dončić 18 (7 h), Wemby 19 / 1. → « Réponds en 1 mot » : 1 commentaire sur
+  2 épisodes mesurés ; on continue jusqu'au bilan.
+- Rendu (arène) : **35,4 s** (141 mots). Aucun débordement, pion « LUKA » visible, cartes complètes (3 cases, 3 barres
+  sans note), versus barré lisible, emoji 🍺 bien rendu, avatar centré. Miniature OK (« BIÈRE CONFISQUÉE ! » ne touche
+  pas l'emoji). Ligne « 📩 Envoie-la à un pote » présente dans la file.
+- Photos : stock épuisé ; Mathieu prévenu le lun. 14/12 (cette semaine) → **pas de relance**. **La tâche du lun. 21/12
+  doit envoyer la relance** si rien n'est arrivé (proposition : Jordan, Kobe, Shaq, Iverson, Magic, Bird, Dirk, Tony Parker,
+  Kawhi Leonard, Anthony Davis). D'ici là (tâches des 19 et 20/12) : réserve qui fait l'actu, ou 2e épisode de Morant,
+  Curry ou LeBron avec des faits nouveaux.
 ### Épisode 24 — Wemby, 3e épisode (« 5 nouveaux trucs fous sur Wemby ») — programmé le sam. 19 déc. 2026, 12:30
 - Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/). Réserve vérifiée : Sarr en
   petite forme (2–13 pts sur ses 10 derniers matchs, ESPN), Banchero blessé (cheville, sans date de retour, RotoBaller),
