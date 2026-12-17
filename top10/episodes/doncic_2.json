@@ -1,0 +1,126 @@
+{
+  "file": "5_trucs_fous_doncic_2",
+  "nba_id": "doncilu01",
+  "photo": "doncic.png",
+  "title": [
+    "5 NOUVEAUX TRUCS FOUS",
+    "SUR LUKA"
+  ],
+  "header": "5 NOUVEAUX TRUCS SUR LUKA",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "LUKA"
+  ],
+  "cover_tag": "BIÈRE CONFISQUÉE !",
+  "hook": "[excited] Meilleur marqueur de la NBA… et on lui a confisqué sa bière !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. À dix-huit ans, il est champion d'Europe avec la Slovénie. Le premier titre de l'histoire du pays !",
+      "visual": {
+        "type": "versus",
+        "no": "SERBIE",
+        "yes": "SLOVÉNIE ✓",
+        "sub": "CHAMPION D'EUROPE À 18 ANS"
+      },
+      "sources": [
+        "https://www.fiba.basketball/en/news/eurobasket-2017-news-slovenia-crowned-european-champions-for-the-first-time",
+        "https://www.cbssports.com/nba/news/heats-goran-dragic-powers-slovenia-to-first-eurobasket-championship"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. À l'été 2025, il arrête le basket pendant un mois, coupe le gluten et presque tout le sucre. Méconnaissable !",
+      "visual": {
+        "type": "list",
+        "value": "ÉTÉ 2025",
+        "label": "SA TRANSFORMATION :",
+        "items": [
+          "1 MOIS SANS BASKET",
+          "ZÉRO GLUTEN",
+          "PRESQUE PLUS DE SUCRE"
+        ]
+      },
+      "sources": [
+        "https://www.nbcnews.com/sports/nba/luka-doncic-lakers-nba-body-rcna221917",
+        "https://abc7.com/post/luka-doncic-body-looks-better-amid-offseason-training/17335841/",
+        "https://www.aljazeera.com/sports/2025/7/29/lakers-luka-doncic-shows-offseason-fitness-gains-in-mens-health"
+      ]
+    },
+    {
+      "voice": "Numéro trois. En mars, il met soixante points à Miami. Aucun Laker n'avait fait ça depuis le dernier match de Kobe !",
+      "visual": {
+        "type": "big",
+        "value": "60",
+        "unit": " PTS",
+        "label": "À MIAMI",
+        "sub": "1ER LAKER DEPUIS KOBE"
+      },
+      "sources": [
+        "https://www.aol.com/nba/article/luka-doncic-posts-lakers-first-60-point-game-since-kobe-bryants-farewell-performance-023741782.html",
+        "https://www.si.com/nba/lakers/onsi/news/luka-doncic-lakers-franchise-history",
+        "https://wtop.com/sports/2026/03/luka-doncic-scores-60-lebron-james-ties-games-played-mark-and-lakers-top-heat-for-8th-straight-win/"
+      ]
+    },
+    {
+      "voice": "Numéro deux. La saison dernière, il termine meilleur marqueur de la NBA : trente-trois points et demi par match, devant Shai et Anthony Edwards !",
+      "visual": {
+        "type": "bars",
+        "value": "33,5",
+        "label": "POINTS PAR MATCH 2025-26",
+        "bars": [
+          ["DONCIC", "33,5", 1.0, "accent"],
+          ["SHAI", "31,1", 0.93, "silver"],
+          ["EDWARDS", "28,8", 0.86, "silver"]
+        ]
+      },
+      "sources": [
+        "https://www.si.com/nba/lakers/onsi/news/luka-doncic-achieves-historic-feat-for-lakers-despite-hamstring",
+        "https://www.nba.com/news/10-players-to-watch-for-scoring-title-2026-27"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. Dallas vient de se qualifier pour la finale NBA. Luka boit une bière tranquille avec son père… et un dirigeant des Mavs la lui confisque !",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🍺",
+        "top": "QUALIFIÉ POUR LA FINALE",
+        "bottom": "SA BIÈRE CONFISQUÉE !"
+      },
+      "sources": [
+        "https://www.startribune.com/luka-doncic-dallas-mavericks-beer-taken-fulton-brewing-minneapolis-lonely-blonde-michael-finley/600370108",
+        "https://www.si.com/nba/mavs-michael-finley-took-luka-doncic-beer-western-conference-finals-video"
+      ]
+    }
+  ],
+  "outro": "[excited] Meilleur joueur de la NBA ? Réponds en un mot : Luka ou Shai !",
+  "end": [
+    "MEILLEUR JOUEUR NBA ?",
+    "LUKA OU SHAI ?"
+  ],
+  "caption": "5 nouveaux trucs fous sur Luka Doncic 🤯 Le n°1 va te faire rire 🍺😂\nMeilleur joueur de la NBA ? Réponds en 1 mot : Luka ou Shai ? 👇",
+  "yt_title": "5 nouveaux trucs fous sur Luka Doncic 🤯",
+  "hashtags": [
+    "#NBA",
+    "#LukaDoncic",
+    "#Doncic",
+    "#Lakers",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "FIBA",
+    "CBS Sports",
+    "NBC News",
+    "ABC7 (ESPN)",
+    "Al Jazeera",
+    "Yahoo Sports",
+    "Sports Illustrated",
+    "AP (WTOP)",
+    "NBA.com",
+    "Star Tribune"
+  ]
+}
