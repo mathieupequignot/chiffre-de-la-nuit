@@ -686,5 +686,37 @@
   "vues": {
    "youtube": 0
   }
+ },
+ "chiffre_2026-12-15": {
+  "date": "2026-12-15",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "C. Flagg : 35 pts, 7 reb, 11 pd cette nuit",
+  "accroche": "Le meilleur joueur de la nuit, c'est Flagg ! 🤯",
+  "vues": {}
+ },
+ "top5_5_trucs_fous_mitchell": {
+  "date": "2026-12-15",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 trucs fous sur Donovan Mitchell",
+  "accroche": "5 trucs fous sur Donovan Mitchell 🤯 Le n°1 va te faire rire 😂",
+  "vues": {}
+ },
+ "drill_game-speed-shooting": {
+  "date": "2026-12-15",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Tu rates tout quand tu es fatigué ? Exercice basket : Game-S",
+  "accroche": "Tu rates tout quand tu es fatigué ? 🏀 Game-speed shooting : sprint, réception, tir, retour en courant. Même mécanique, fatigué. 👇",
+  "vues": {}
+ },
+ "duel_duel_lebron_durant": {
+  "date": "2026-12-15",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "LeBron vs Durant : 8 stats, qui gagne ? 👑",
+  "accroche": "LeBron ou Durant ? 8 stats, face à face 👑🐍 Le roi des points contre le roi de l'or olympique… et le score final va faire débat 😳",
+  "vues": {}
  }
 }
