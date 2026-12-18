@@ -750,5 +750,45 @@
   "titre": "Le tir à 0,4 seconde de Derek Fisher contre les Spurs (2004)",
   "accroche": "Il reste 0,4 seconde. Duncan croit avoir gagné… et Derek Fisher attrape, se retourne et tire 😳 Lakers – Spurs, playoffs NBA 2004 🏀",
   "vues": {}
+ },
+ "chiffre_2026-12-17": {
+  "date": "2026-12-17",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Luka Doncic : 42 pts, 4 reb, 4 pd cette nuit",
+  "accroche": "Doncic était injouable cette nuit. 🤯",
+  "vues": {
+   "youtube": 276
+  }
+ },
+ "action_reggie_miller_1995": {
+  "date": "2026-12-17",
+  "heure": "12:30",
+  "format": "action",
+  "titre": "Reggie Miller : 8 points en 9 secondes contre les Knicks (19",
+  "accroche": "Mené de 6 points à 18 secondes de la fin, au Madison Square Garden… et Reggie Miller marque 8 points en 9 secondes 😳 Pacers – Knicks, playoffs NBA 199",
+  "vues": {
+   "youtube": 154
+  }
+ },
+ "drill_crossover": {
+  "date": "2026-12-17",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Ton crossover se fait voler ? Exercice basket : Crossover 🏀",
+  "accroche": "Ton crossover se fait voler ? 🏀 Crossover sur place : un seul rebond, bas et fort, au milieu entre tes pieds. 👇",
+  "vues": {
+   "youtube": 12
+  }
+ },
+ "duel_duel_jokic_embiid": {
+  "date": "2026-12-17",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "Jokić vs Embiid : 8 stats, qui gagne ? 🃏🔥",
+  "accroche": "Jokić ou Embiid ? 8 stats, face à face 🃏🔥 Le roi des triple-doubles contre la machine à points… et le score final va faire débat 😳",
+  "vues": {
+   "youtube": 0
+  }
  }
 }
