@@ -87,7 +87,7 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] Vince Carter, le dunk par-dessus Frédéric Weis, JO de Sydney 2000 (France !) — dim. 13 déc. 2026
 - [x] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs) — mer. 16 déc. 2026
 - [x] Reggie Miller, 8 points en 9 secondes au Madison Square Garden, 1995 — jeu. 17 déc. 2026
-- [ ] Michael Jordan, « The Shot » sur Craig Ehlo, 1989
+- [x] Michael Jordan, « The Shot » sur Craig Ehlo, 1989 — dim. 20 déc. 2026
 - [ ] Robert Horry, le 3 points au buzzer contre Sacramento, finale de conférence 2002 match 4
 - [ ] Tracy McGrady, 13 points en 33 secondes contre les Spurs, 2004
 - [ ] Larry Bird, l'interception contre les Pistons, finale de conférence 1987 match 5
@@ -97,6 +97,39 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 10 — Michael Jordan 1989 (« The Shot » sur Craig Ehlo) — programmé le dim. 20 déc. 2026, 12:30
+- Faits : 7 mai 1989, match 5 décisif (série au meilleur des 5, 2-2) à Richfield, près de Cleveland (Wikipedia, NBA.com
+  Bulls, NBA.com top moments) ; Cleveland 57 victoires, Chicago 47 (Wikipedia + NBA.com) ; Cavs 6-0 contre les Bulls en
+  saison (Wikipedia, SI, CBS, NBA.com Bulls) ; Jordan avait prédit une victoire en 4 matchs (SI, CBS, NBA.com Bulls) ;
+  à 6 s, tir de Jordan par-dessus Larry Nance → Bulls +1, 99-98 (CBS, SI, NBA.com Bulls « 6 seconds ») → `clock` 0:06 ;
+  Ehlo remet en jeu à Nance, récupère le ballon et marque → 100-99 Cleveland (Wikipedia, NBA.com Bulls, CBS, SI) ;
+  temps mort des Bulls, 3 s → `clock` 0:03 (Wikipedia, SI, NBA.com Bulls) ; remise en jeu de Brad Sellers (Wikipedia,
+  CBS, SI) ; Jordan pris à deux par Ehlo et Nance (Wikipedia + CBS) ; il se débarrasse de Nance, attrape, dribble vers
+  la ligne des lancers francs (Wikipedia, NBA.com « dribbled toward the key », SI « a couple of feet behind the free
+  throw line ») ; Ehlo saute, Jordan reste en l'air jusqu'à ce qu'il redescende (NBA.com top moments + CBS) ; 101-100 à
+  la sirène (Wikipedia, SI, NBA.com Bulls « at the final buzzer », titre ESPN « beats the buzzer ») ; 44 points (Wikipedia,
+  SI, NBA.com Bulls) ; 24 points d'Ehlo (CBS + SI) ; début de l'ascension, six titres en huit saisons (NBA.com Bulls,
+  NBA.com top moments, Wikipedia « beginning of the ascent »).
+  Écartés : distance du tir (15 pieds NBA.com Bulls, 18 pieds SI) ; nombre de dribbles (2, SI seul) ; « double-clutch »
+  et ballon qui tape l'arrière du cercle (SI seul) ; côté exact de la remise en jeu (SI « près du milieu de terrain »,
+  côté non trouvé → reconstitution) ; Harper qui voulait défendre sur Jordan (CBS seul) ; 50 points de Jordan au match 4
+  et lancer franc raté (une source chacun) ; chute d'Ehlo et poing levé (non retenus) ; numéros d'Ehlo/Nance/Sellers et
+  couleurs exactes (Bulls en rouge, Cavs en blanc à domicile — non vérifiés noir sur blanc ; seul le 23 de Jordan affiché).
+- Mise en scène : trois actions au même panier comme Fisher 2004 — `cut` sur le tir de Jordan à 6 s, `cut` sur le un-deux
+  d'Ehlo (Cavs à l'attaque, reconstitution), `cut` retour sur la remise en jeu de Sellers (près du milieu de terrain,
+  côté droit). Tir filmé de profil depuis la droite (Jordan à gauche, Ehlo entre lui et le cercle, cercle à droite) ;
+  Nance, Cartwright et Daugherty écartés du champ sur les plans serrés (ils masquaient l'image). Miniature à mi-saut, Ehlo
+  qui redescend. Raquette orange (`paint`) pour les pions rouges et blancs.
+- Amélioration testée : le chrono défile sur deux scènes à la suite (`clock_run` 3,0 → 1,4 puis 1,4 → 0,0 : réception puis
+  tir), pour faire sentir les 3 secondes qui fondent, sans toucher au moteur ; et un enjeu posé dès la 3e scène (la
+  promesse « en 4 matchs ») pour relancer avant l'action.
+- Durée : 41,4 s (152 mots).
+- Résultats (Instagram, relevé du 18 déc.) : Fisher 2004 = **48 likes, 2 commentaires** (mer. 20:00, 2 jours) — à égalité
+  avec le meilleur post de la semaine (duel LeBron–Durant 48/1) et 2 commentaires grâce à la question nominative ;
+  Reggie Miller 1995 = **4/0** après un jour (jeu. 12:30) — le plus faible des « action » (moment moins connu en France ?) ;
+  Vince Carter 2000 = 41/1. À côté : « 5 trucs fous » Towns 34/1, Mitchell 39/0 ; duels Jokic–Embiid 23/2 ; chiffre de la
+  nuit 0–39 ; drills 0–43. Piste : rester sur les moments ultra-connus (Jordan, finales) et la question nominative. Vues
+  toujours indisponibles (permission insights refusée).
 ### Épisode 9 — Reggie Miller 1995 (8 points en 9 secondes) — programmé le jeu. 17 déc. 2026, 12:30
 - Faits : 7 mai 1995, match 1 de demi-finale de conférence Est au Madison Square Garden (Wikipedia, NBA.com/Pacers) ;
   Indiana mené 105-99 à 18,7 s → `clock` 0:18.7 (Wikipedia, NBA.com, SI, CBS ; AP « 18 seconds ») ; remise en jeu de Mark
