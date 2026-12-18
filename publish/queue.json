@@ -117,31 +117,6 @@
   "discord_video": "top5_5_trucs_fous_maxey_discord.mp4"
  },
  {
-  "key": "chiffre_2026-12-15",
-  "video": "chiffre_2026-12-15.mp4",
-  "cover": "chiffre_2026-12-15.jpg",
-  "instagram": "Le meilleur joueur de la nuit, c'est Flagg ! 🤯\nC. Flagg : 35 pts, 7 reb, 11 pd avec Dallas face à Milwaukee (victoire 119-104).\n\nQuelle note sur 10 pour ce match ? 👇\n\nAbonne-toi pour le chiffre de chaque nuit 🔔\n\n#Flagg #NBA #Mavericks #Bucks #basketball #basket #NBAFrance #NBADailyNews #nbastats #sport",
-  "yt_title": "C. Flagg : 35 pts, 7 reb, 11 pd cette nuit 🤯 #NBA #Shorts",
-  "yt_desc": "Le meilleur joueur de la nuit, c'est Flagg ! 🤯\nC. Flagg : 35 pts, 7 reb, 11 pd avec Dallas face à Milwaukee (victoire 119-104).\n\nQuelle note sur 10 pour ce match ? 👇\n\n#Shorts #NBA #Flagg",
-  "at": "2026-12-15T08:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "Le meilleur joueur de la nuit, c'est Flagg ! 🤯\nC. Flagg : 35 pts, 7 reb, 11 pd avec Dallas face à Milwaukee (victoire 119-104).\n\nQuelle note sur 10 pour ce match ? 👇\n\n#Flagg #NBA #Mavericks #basketball #NBAFrance",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7719422109092562947",
-   "instagram": "18137633161761917",
-   "facebook": "3852740844881599",
-   "youtube": "pIPfehPLJxc"
-  },
-  "tiktok_sent": true,
-  "reported": true
- },
- {
   "key": "drill_game-speed-shooting",
   "video": "drill_game-speed-shooting.mp4",
   "cover": "drill_game-speed-shooting.jpg",
@@ -383,7 +358,20 @@
   "yt_desc": "Personne n'a fait mieux que Jokic cette nuit. 🤯\nNikola Jokic : 29 pts, 11 reb, 9 pd avec Denver face à Atlanta (défaite 115-122).\n\nIl lui manque quoi pour gagner ? 👇\n\n#Shorts #NBA #Jokic",
   "at": "2026-12-18T08:00:00+01:00",
   "discord_mid": null,
-  "status": {},
-  "tiktok_caption": "Personne n'a fait mieux que Jokic cette nuit. 🤯\nNikola Jokic : 29 pts, 11 reb, 9 pd avec Denver face à Atlanta (défaite 115-122).\n\nIl lui manque quoi pour gagner ? 👇\n\n#Jokic #NBA #Nuggets #basketball #NBAFrance"
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
+  "tiktok_caption": "Personne n'a fait mieux que Jokic cette nuit. 🤯\nNikola Jokic : 29 pts, 11 reb, 9 pd avec Denver face à Atlanta (défaite 115-122).\n\nIl lui manque quoi pour gagner ? 👇\n\n#Jokic #NBA #Nuggets #basketball #NBAFrance",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7720535312094578710",
+   "instagram": "18140231129507650",
+   "facebook": "1027830259764898",
+   "youtube": "dXhyeTiskFA"
+  },
+  "tiktok_sent": true,
+  "reported": true
  }
 ]
