@@ -26,32 +26,6 @@
   "reported": true
  },
  {
-  "key": "duel_duel_lebron_durant",
-  "video": "duel_duel_lebron_durant.mp4",
-  "cover": "duel_duel_lebron_durant.jpg",
-  "instagram": "LeBron ou Durant ? 8 stats, face à face 👑🐍 Le roi des points contre le roi de l'or olympique… et le score final va faire débat 😳\nRéponds en 1 mot : LeBron ou Durant ? 👇\n\nAbonne-toi pour le prochain duel 🔔\n\n#NBA #LeBron #KevinDurant #LeBronJames #KD #Sixers #Rockets #basketball #NBAFrance #basket",
-  "yt_title": "LeBron vs Durant : 8 stats, qui gagne ? 👑 #Shorts",
-  "yt_desc": "LeBron ou Durant ? 8 stats, face à face 👑🐍 Le roi des points contre le roi de l'or olympique… et le score final va faire débat 😳\nRéponds en 1 mot : LeBron ou Durant ? 👇\n\n#Shorts #NBA #LeBron #KevinDurant #LeBronJames #KD #Sixers #Rockets #basketball #NBAFrance #basket",
-  "at": "2026-12-15T20:00:00+01:00",
-  "discord_mid": null,
-  "status": {
-   "tiktok": "ok",
-   "instagram": "ok",
-   "facebook": "ok",
-   "youtube": "ok"
-  },
-  "tiktok_caption": "LeBron ou Durant ? 8 stats, face à face 👑🐍 Le roi des points contre le roi de l'or olympique… et le score final va faire débat 😳\nRéponds en 1 mot : LeBron ou Durant ? 👇\n\n#NBA #LeBron #KevinDurant #LeBronJames #KD #Sixers #Rockets #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_lebron_durant_discord.mp4",
-  "ids": {
-   "tiktok": "v_inbox_file~v2.7719607789790021654",
-   "instagram": "18093300137288454",
-   "facebook": "1508913651147259",
-   "youtube": "esmqwMlU3t0"
-  },
-  "tiktok_sent": true,
-  "reported": true
- },
- {
   "key": "action_fisher_2004",
   "video": "action_fisher_2004.mp4",
   "cover": "action_fisher_2004.jpg",
@@ -229,9 +203,22 @@
   "yt_desc": "Wemby ou Giannis ? 8 stats, face à face 👽💪 L'extraterrestre des Spurs contre le Greek Freak… et le score final va faire débat 😳\nRéponds en 1 mot : Wemby ou Giannis ? 👇\n\n#Shorts #NBA #Wembanyama #Giannis #Spurs #Heat #VictorWembanyama #GiannisAntetokounmpo #basketball #NBAFrance #basket",
   "at": "2026-12-18T20:00:00+01:00",
   "discord_mid": null,
-  "status": {},
+  "status": {
+   "tiktok": "ok",
+   "instagram": "ok",
+   "facebook": "ok",
+   "youtube": "ok"
+  },
   "tiktok_caption": "Wemby ou Giannis ? 8 stats, face à face 👽💪 L'extraterrestre des Spurs contre le Greek Freak… et le score final va faire débat 😳\nRéponds en 1 mot : Wemby ou Giannis ? 👇\n\n#NBA #Wembanyama #Giannis #Spurs #Heat #VictorWembanyama #GiannisAntetokounmpo #basketball #NBAFrance #basket",
-  "discord_video": "duel_duel_wemby_giannis_discord.mp4"
+  "discord_video": "duel_duel_wemby_giannis_discord.mp4",
+  "ids": {
+   "tiktok": "v_inbox_file~v2.7720721042607589398",
+   "instagram": "18149519488607239",
+   "facebook": "1123744760717317",
+   "youtube": "88P0A42uK7M"
+  },
+  "tiktok_sent": true,
+  "reported": true
  },
  {
   "key": "chiffre_2026-12-17",
