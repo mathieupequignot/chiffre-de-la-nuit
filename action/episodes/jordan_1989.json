@@ -1,0 +1,1957 @@
+{
+ "file": "action_jordan_1989",
+ "title": "« The Shot » : Michael Jordan sur Craig Ehlo (Bulls – Cavaliers, playoffs 1989)",
+ "teams": {
+  "A": {
+   "code": "CHI",
+   "color": [
+    206,
+    17,
+    65
+   ],
+   "num": [
+    255,
+    255,
+    255
+   ],
+   "shorts": [
+    170,
+    12,
+    50
+   ]
+  },
+  "B": {
+   "code": "CLE",
+   "color": [
+    238,
+    238,
+    242
+   ],
+   "num": [
+    0,
+    58,
+    140
+   ],
+   "shorts": [
+    232,
+    232,
+    236
+   ]
+  }
+ },
+ "floor_text": "PLAYOFFS NBA 1989",
+ "paint": [
+  232,
+  120,
+  30
+ ],
+ "players": {
+  "jordan": {
+   "team": "A",
+   "num": "23",
+   "label": "JORDAN",
+   "pos": [
+    5,
+    12
+   ]
+  },
+  "sellers": {
+   "team": "A",
+   "label": "SELLERS",
+   "pos": [
+    26.5,
+    30
+   ]
+  },
+  "cartwright": {
+   "team": "A",
+   "height": 7.0,
+   "pos": [
+    -5,
+    7
+   ]
+  },
+  "hodges": {
+   "team": "A",
+   "pos": [
+    -18,
+    22
+   ]
+  },
+  "b5": {
+   "team": "A",
+   "pos": [
+    -7,
+    31
+   ]
+  },
+  "ehlo": {
+   "team": "B",
+   "label": "EHLO",
+   "pos": [
+    3,
+    10
+   ]
+  },
+  "nance": {
+   "team": "B",
+   "label": "NANCE",
+   "height": 6.9,
+   "pos": [
+    6.5,
+    14.5
+   ]
+  },
+  "daugherty": {
+   "team": "B",
+   "height": 7.0,
+   "pos": [
+    -3.5,
+    9
+   ]
+  },
+  "c4": {
+   "team": "B",
+   "pos": [
+    -16,
+    19.5
+   ]
+  },
+  "c5": {
+   "team": "B",
+   "pos": [
+    -6,
+    28
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "PLAYOFFS NBA · IL RESTE",
+   "big": "3 SECONDES",
+   "color": "yellow",
+   "voice": "[excited] Trois secondes. Jordan est mené d'un point… et toute sa saison tient dans un tir.",
+   "score": [
+    99,
+    100
+   ],
+   "clock": "0:03",
+   "cam": {
+    "from": [
+     [
+      15,
+      74,
+      50
+     ],
+     [
+      11,
+      18,
+      0
+     ],
+     1300
+    ],
+    "to": [
+     [
+      13,
+      68,
+      44
+     ],
+     [
+      10,
+      17,
+      1
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "jordan"
+   ],
+   "glow": [
+    "jordan"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "sellers",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "MAI 1989 · MATCH 5 DÉCISIF",
+   "big": "CAVS : 6 SUR 6",
+   "color": "silver",
+   "voice": "Mai 1989, match cinq décisif, à Cleveland. Les Cavs ont battu les Bulls six fois sur six.",
+   "score": [
+    99,
+    100
+   ],
+   "clock": "0:03",
+   "cam": {
+    "from": [
+     [
+      0,
+      70,
+      46
+     ],
+     [
+      0,
+      15,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      12,
+      66,
+      42
+     ],
+     [
+      2,
+      16,
+      0
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "jordan",
+    "ehlo",
+    "nance"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "sellers",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "PROM",
+   "small": "AVANT LA SÉRIE, JORDAN PROMET",
+   "big": "« EN 4 MATCHS »",
+   "color": "white",
+   "voice": "Jordan avait promis : victoire en quatre matchs.",
+   "score": [
+    99,
+    100
+   ],
+   "clock": "0:03",
+   "cam": {
+    "from": [
+     [
+      -14,
+      40,
+      16
+     ],
+     [
+      4,
+      13,
+      5
+     ],
+     1400
+    ],
+    "to": [
+     [
+      -12,
+      36,
+      14
+     ],
+     [
+      4,
+      13,
+      5.5
+     ],
+     1600
+    ]
+   },
+   "focus": [
+    "jordan"
+   ],
+   "glow": [
+    "jordan"
+   ],
+   "labels": [
+    "jordan"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "sellers",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "J6",
+   "small": "À 6 SECONDES, SUR NANCE",
+   "big": "BULLS DEVANT",
+   "color": "green",
+   "voice": "À six secondes, il marque par-dessus Larry Nance : Bulls devant.",
+   "score": [
+    97,
+    98
+   ],
+   "clock": "0:06",
+   "cut": true,
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      34,
+      40,
+      22
+     ],
+     [
+      8,
+      12,
+      5
+     ],
+     1250
+    ],
+    "to": [
+     [
+      32,
+      36,
+      20
+     ],
+     [
+      7,
+      11,
+      6
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "jordan",
+    "nance"
+   ],
+   "moves": {
+    "jordan": {
+     "from": [
+      17,
+      22
+     ],
+     "to": [
+      13,
+      17
+     ],
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    "nance": {
+     "from": [
+      15,
+      19.5
+     ],
+     "to": [
+      11.5,
+      15
+     ],
+     "p": [
+      0.02,
+      0.38
+     ]
+    },
+    "ehlo": {
+     "from": [
+      -14,
+      18
+     ],
+     "to": [
+      -14,
+      18
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "sellers": {
+     "from": [
+      -8,
+      24
+     ],
+     "to": [
+      -8,
+      24
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "cartwright": {
+     "from": [
+      -3,
+      7
+     ],
+     "to": [
+      -3,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "daugherty": {
+     "from": [
+      -1.5,
+      9
+     ],
+     "to": [
+      -1.5,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "hodges": {
+     "from": [
+      -20,
+      12
+     ],
+     "to": [
+      -20,
+      12
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "c4": {
+     "from": [
+      -18,
+      10
+     ],
+     "to": [
+      -18,
+      10
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b5": {
+     "from": [
+      4,
+      27
+     ],
+     "to": [
+      4,
+      27
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "c5": {
+     "from": [
+      5,
+      24.5
+     ],
+     "to": [
+      5,
+      24.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "jumps": {
+    "jordan": [
+     0.38,
+     0.62,
+     2.0
+    ],
+    "nance": [
+     0.42,
+     0.62,
+     1.4
+    ]
+   },
+   "arms": {
+    "jordan": [
+     0.36,
+     0.58
+    ],
+    "nance": [
+     0.42,
+     0.64
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.86
+    ],
+    [
+     "roar",
+     0.88
+    ]
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "jordan",
+     "h": 8,
+     "p": [
+      0.35,
+      0.44
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "jordan",
+     "result": "make",
+     "apex": 6,
+     "p": [
+      0.44,
+      0.86
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.86,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "EHLO",
+   "small": "CRAIG EHLO · UN-DEUX…",
+   "big": "CAVS DEVANT",
+   "color": "red",
+   "voice": "Mais Craig Ehlo remet en jeu, récupère le ballon… et marque.",
+   "score": [
+    99,
+    98
+   ],
+   "clock": "0:06",
+   "cut": true,
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      17,
+      66,
+      44
+     ],
+     [
+      12,
+      16,
+      0
+     ],
+     1300
+    ],
+    "to": [
+     [
+      12,
+      60,
+      40
+     ],
+     [
+      9,
+      15,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "ehlo",
+    "nance"
+   ],
+   "glow": [
+    "ehlo"
+   ],
+   "moves": {
+    "ehlo": {
+     "from": [
+      25.5,
+      30
+     ],
+     "to": [
+      3,
+      6
+     ],
+     "p": [
+      0.25,
+      0.7
+     ]
+    },
+    "nance": {
+     "from": [
+      16,
+      24
+     ],
+     "to": [
+      14,
+      22
+     ],
+     "p": [
+      0.1,
+      0.25
+     ]
+    },
+    "hodges": {
+     "from": [
+      20,
+      24
+     ],
+     "to": [
+      7,
+      9
+     ],
+     "p": [
+      0.3,
+      0.75
+     ]
+    },
+    "jordan": {
+     "from": [
+      13,
+      20
+     ],
+     "to": [
+      13,
+      20
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "daugherty": {
+     "from": [
+      -4,
+      9
+     ],
+     "to": [
+      -4,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "cartwright": {
+     "from": [
+      -3,
+      11
+     ],
+     "to": [
+      -3,
+      11
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "c4": {
+     "from": [
+      -18,
+      18
+     ],
+     "to": [
+      -18,
+      18
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "sellers": {
+     "from": [
+      -16,
+      16
+     ],
+     "to": [
+      -16,
+      16
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "c5": {
+     "from": [
+      -6,
+      30
+     ],
+     "to": [
+      -6,
+      30
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b5": {
+     "from": [
+      -5,
+      27
+     ],
+     "to": [
+      -5,
+      27
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "jumps": {
+    "ehlo": [
+     0.7,
+     0.86,
+     2.2
+    ]
+   },
+   "arms": {
+    "ehlo": [
+     0.68,
+     0.86
+    ]
+   },
+   "sfx": [
+    [
+     "swish",
+     0.9
+    ],
+    [
+     "roar",
+     0.92
+    ]
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "ehlo",
+     "h": 6,
+     "p": [
+      0,
+      0.08
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "ehlo",
+     "to": "nance",
+     "apex": 2,
+     "p": [
+      0.08,
+      0.2
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "nance",
+     "h": 5,
+     "p": [
+      0.2,
+      0.36
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "nance",
+     "to": "ehlo",
+     "apex": 2,
+     "p": [
+      0.36,
+      0.52
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "ehlo",
+     "p": [
+      0.52,
+      0.7
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "ehlo",
+     "result": "make",
+     "apex": 1.5,
+     "p": [
+      0.7,
+      0.9
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.9,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "INB",
+   "small": "TEMPS MORT · REMISE DE SELLERS",
+   "big": "PRIS À DEUX",
+   "color": "red",
+   "voice": "Temps mort. Brad Sellers remet en jeu. Jordan est pris à deux.",
+   "score": [
+    99,
+    100
+   ],
+   "clock": "0:03",
+   "cut": true,
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      14,
+      70,
+      46
+     ],
+     [
+      11,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      12,
+      66,
+      42
+     ],
+     [
+      10,
+      17,
+      0
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "sellers",
+    "jordan",
+    "ehlo",
+    "nance"
+   ],
+   "moves": {
+    "jordan": {
+     "from": [
+      5,
+      12
+     ],
+     "to": [
+      5,
+      12
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "nance": {
+     "from": [
+      6.5,
+      14.5
+     ],
+     "to": [
+      6.5,
+      14.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "ehlo": {
+     "from": [
+      3,
+      10
+     ],
+     "to": [
+      3,
+      10
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "sellers": {
+     "from": [
+      26.5,
+      30
+     ],
+     "to": [
+      26.5,
+      30
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "cartwright": {
+     "from": [
+      -5,
+      7
+     ],
+     "to": [
+      -5,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "daugherty": {
+     "from": [
+      -3.5,
+      9
+     ],
+     "to": [
+      -3.5,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "hodges": {
+     "from": [
+      -18,
+      22
+     ],
+     "to": [
+      -18,
+      22
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "c4": {
+     "from": [
+      -16,
+      19.5
+     ],
+     "to": [
+      -16,
+      19.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "b5": {
+     "from": [
+      -7,
+      31
+     ],
+     "to": [
+      -7,
+      31
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "c5": {
+     "from": [
+      -6,
+      28
+     ],
+     "to": [
+      -6,
+      28
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "sellers",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE JORDAN",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Michael Jordan.",
+   "score": [
+    99,
+    100
+   ],
+   "clock": "0:03",
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -20,
+      40,
+      18
+     ],
+     [
+      5,
+      14,
+      4
+     ],
+     1400
+    ],
+    "to": [
+     [
+      -18,
+      36,
+      15
+     ],
+     [
+      5,
+      14,
+      4
+     ],
+     1600
+    ]
+   },
+   "focus": [
+    "jordan",
+    "ehlo",
+    "nance"
+   ],
+   "glow": [
+    "jordan"
+   ],
+   "labels": [
+    "jordan",
+    "ehlo",
+    "nance"
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "sellers",
+     "h": 5
+    }
+   ]
+  },
+  {
+   "cue": "CATCH",
+   "small": "IL SE DÉBARRASSE DE NANCE…",
+   "big": "IL ATTRAPE",
+   "color": "white",
+   "voice": "Il se débarrasse de Nance, attrape, dribble vers les lancers francs…",
+   "score": [
+    99,
+    100
+   ],
+   "clock_run": [
+    3.0,
+    1.4,
+    0.15,
+    1.0
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      14,
+      70,
+      46
+     ],
+     [
+      11,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      9,
+      62,
+      40
+     ],
+     [
+      8,
+      17,
+      1
+     ],
+     1350
+    ]
+   },
+   "focus": [
+    "jordan",
+    "ehlo",
+    "nance",
+    "sellers"
+   ],
+   "labels": [
+    "jordan",
+    "ehlo",
+    "nance"
+   ],
+   "moves": {
+    "jordan": {
+     "to": [
+      13,
+      26
+     ],
+     "p": [
+      0.05,
+      0.4
+     ]
+    },
+    "nance": {
+     "to": [
+      9,
+      18
+     ],
+     "p": [
+      0.1,
+      0.4
+     ]
+    },
+    "ehlo": {
+     "to": [
+      10,
+      22
+     ],
+     "p": [
+      0.25,
+      0.9
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "sellers",
+     "h": 5,
+     "p": [
+      0,
+      0.18
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "sellers",
+     "to": "jordan",
+     "apex": 3,
+     "p": [
+      0.18,
+      0.42
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "jordan",
+     "p": [
+      0.42,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "SHOT",
+   "small": "EHLO SAUTE…",
+   "big": "IL TIRE !",
+   "color": "white",
+   "voice": "Ehlo saute devant lui… Jordan reste en l'air… et tire.",
+   "score": [
+    99,
+    100
+   ],
+   "clock_run": [
+    1.4,
+    0.0,
+    0.0,
+    1.0
+   ],
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      28,
+      18,
+      10
+     ],
+     [
+      0,
+      16,
+      7.5
+     ],
+     1250
+    ],
+    "to": [
+     [
+      27,
+      17,
+      10
+     ],
+     [
+      0,
+      16,
+      7.5
+     ],
+     1300
+    ]
+   },
+   "focus": [
+    "jordan",
+    "ehlo"
+   ],
+   "labels": [
+    "jordan",
+    "ehlo"
+   ],
+   "moves": {
+    "jordan": {
+     "to": [
+      2,
+      21
+     ],
+     "p": [
+      0,
+      0.22
+     ]
+    },
+    "ehlo": {
+     "to": [
+      1,
+      17
+     ],
+     "p": [
+      0.05,
+      0.45
+     ]
+    },
+    "nance": {
+     "to": [
+      -5,
+      25
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    }
+   },
+   "jumps": {
+    "jordan": [
+     0.24,
+     0.92,
+     2.6
+    ],
+    "ehlo": [
+     0.15,
+     0.55,
+     2.4
+    ]
+   },
+   "arms": {
+    "jordan": [
+     0.24,
+     0.72
+    ],
+    "ehlo": [
+     0.15,
+     0.55
+    ]
+   },
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "jordan",
+     "p": [
+      0,
+      0.22
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "jordan",
+     "h": 8.0,
+     "p": [
+      0.22,
+      0.62
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "jordan",
+     "result": "make",
+     "apex": 4.5,
+     "p": [
+      0.62,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS ! À LA SIRÈNE",
+   "big": "101 – 100",
+   "color": "green",
+   "voice": "[excited] Dedans ! À la sirène ! Cent un, cent !",
+   "score": [
+    101,
+    100
+   ],
+   "clock": "0:00.0",
+   "cam": {
+    "from": [
+     [
+      0,
+      24,
+      15
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1600
+    ],
+    "to": [
+     [
+      0,
+      26,
+      16
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1450
+    ]
+   },
+   "labels": false,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "moves": {
+    "jordan": {
+     "to": [
+      -8,
+      36
+     ],
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    "ehlo": {
+     "to": [
+      7,
+      36
+     ],
+     "p": [
+      0,
+      0.3
+     ]
+    },
+    "cartwright": {
+     "from": [
+      -15,
+      9
+     ],
+     "to": [
+      -15,
+      9
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "daugherty": {
+     "from": [
+      -13,
+      11.5
+     ],
+     "to": [
+      -13,
+      11.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "arms": {
+    "jordan": [
+     0.3,
+     1
+    ]
+   },
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "REPLAY · 44 POINTS POUR JORDAN",
+   "big": "HÉROS 3 SECONDES",
+   "color": "yellow",
+   "voice": "Quarante-quatre points. Et Ehlo, vingt-quatre points, était le héros… pendant trois secondes.",
+   "score": [
+    101,
+    100
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      8,
+      50,
+      70
+     ],
+     [
+      8,
+      20,
+      0
+     ],
+     1150
+    ],
+    "to": [
+     [
+      8,
+      48,
+      66
+     ],
+     [
+      8,
+      20,
+      0
+     ],
+     1180
+    ]
+   },
+   "labels": [
+    "jordan",
+    "ehlo",
+    "nance",
+    "sellers"
+   ],
+   "moves": {
+    "jordan": {
+     "from": [
+      5,
+      12
+     ],
+     "to": [
+      13,
+      26
+     ],
+     "p": [
+      0.05,
+      0.3
+     ]
+    },
+    "nance": {
+     "from": [
+      6.5,
+      14.5
+     ],
+     "to": [
+      9,
+      18
+     ],
+     "p": [
+      0.05,
+      0.3
+     ]
+    },
+    "ehlo": {
+     "from": [
+      10,
+      22
+     ],
+     "to": [
+      1,
+      17
+     ],
+     "p": [
+      0.4,
+      0.7
+     ]
+    }
+   },
+   "jumps": {
+    "jordan": [
+     0.62,
+     0.85,
+     2.2
+    ],
+    "ehlo": [
+     0.6,
+     0.75,
+     2.0
+    ]
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       26.5,
+       30
+      ],
+      [
+       13,
+       26
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0.12,
+      0.3
+     ]
+    },
+    {
+     "pts": [
+      [
+       5,
+       12
+      ],
+      [
+       13,
+       26
+      ],
+      [
+       2,
+       21
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0.05,
+      0.6
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.05,
+     "1 · REMISE",
+     [
+      24,
+      34,
+      4
+     ]
+    ],
+    [
+     0.32,
+     "2 · DRIBBLE",
+     [
+      16,
+      30,
+      5
+     ]
+    ],
+    [
+     0.66,
+     "3 · TIR · 0:00",
+     [
+      -6,
+      22,
+      6
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "hold",
+     "who": "sellers",
+     "h": 5,
+     "p": [
+      0,
+      0.12
+     ]
+    },
+    {
+     "do": "pass",
+     "from": "sellers",
+     "to": "jordan",
+     "apex": 3,
+     "p": [
+      0.12,
+      0.3
+     ]
+    },
+    {
+     "do": "dribble",
+     "who": "jordan",
+     "p": [
+      0.3,
+      0.62
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "jordan",
+     "result": "make",
+     "apex": 8,
+     "p": [
+      0.66,
+      0.95
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WIN",
+   "small": "LE DÉBUT DE LA LÉGENDE",
+   "big": "6 TITRES",
+   "color": "green",
+   "voice": "Le début de la légende : six titres en huit saisons.",
+   "score": [
+    101,
+    100
+   ],
+   "clock": "FINAL",
+   "labels": [
+    "jordan"
+   ],
+   "celebrate": [
+    "jordan",
+    "sellers",
+    "cartwright",
+    "hodges",
+    "b5"
+   ],
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      60,
+      26
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      12,
+      56,
+      30
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ]
+   },
+   "moves": {
+    "jordan": {
+     "to": [
+      -1,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "sellers": {
+     "to": [
+      -5,
+      32
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "hodges": {
+     "to": [
+      3,
+      33
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "cartwright": {
+     "to": [
+      6,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "b5": {
+     "to": [
+      -3,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "ehlo": {
+     "to": [
+      16,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "nance": {
+     "to": [
+      -16,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "daugherty": {
+     "to": [
+      20,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "c4": {
+     "to": [
+      -20,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "c5": {
+     "to": [
+      10,
+      8
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "jordan",
+     "h": 9
+    }
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "LE PLUS GRAND TIR DE SA CARRIÈRE ?",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Le plus grand tir de la carrière de Jordan : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    101,
+    100
+   ],
+   "cam": {
+    "from": [
+     [
+      -20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "jordan"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "SHOT",
+  "p": 0.5,
+  "lines": [
+   "LE TIR QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "1989 · 101-100 À LA SIRÈNE"
+ },
+ "caption": "Il reste 3 secondes, les Bulls sont menés d'un point… et Michael Jordan reste en l'air au-dessus de Craig Ehlo 😳 « The Shot », Cavaliers – Bulls, playoffs NBA 1989 🏀\nLe plus grand tir de sa carrière : oui ou non ? Réponds en 1 mot 👇",
+ "yt_title": "« The Shot » : Michael Jordan à la sirène sur Craig Ehlo (1989) 😳",
+ "hashtags": [
+  "#NBA",
+  "#MichaelJordan",
+  "#Jordan",
+  "#Bulls",
+  "#Cavaliers",
+  "#TheShot",
+  "#NBAPlayoffs",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "Wikipedia (The Shot, Bulls–Cavaliers)",
+  "NBA.com (Bulls history)",
+  "NBA.com (top moments 1989)",
+  "Sports Illustrated",
+  "CBS Sports",
+  "ESPN Stats & Info"
+ ],
+ "sources": [
+  "https://en.wikipedia.org/wiki/The_Shot_(Bulls%E2%80%93Cavaliers)",
+  "https://www.nba.com/bulls/history/the-shot",
+  "https://www.nba.com/news/history-top-moments-jordan-shot-cavaliers-1989",
+  "https://www.si.com/nba/2015/05/07/michael-jordan-craig-ehlo-shot",
+  "https://www.cbssports.com/nba/news/michael-jordan-hits-the-shot-over-craig-ehlo-what-the-last-dance-doesnt-say-about-iconic-bulls-moment",
+  "https://www.espn.com/blog/statsinfo/post/_/id/131745/on-this-date-michael-jordan-beats-the-buzzer"
+ ]
+}
