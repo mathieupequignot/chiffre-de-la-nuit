@@ -104,7 +104,7 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] Victor Wembanyama vs Giannis Antetokounmpo — programmé ven. 18 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Wemby absent des duels depuis le 5 déc., Giannis depuis le 28 nov.)
 - [ ] Victor Wembanyama vs Rudy Gobert (ajouté par le labo le 16 déc. : 2 photos, duel 100 % français)
 - [x] Luka Dončić vs LeBron James — programmé sam. 19 déc. 2026, 20:00 (passé devant Wemby-Gobert : Wemby déjà dans le duel du ven. 18 ; 2 photos)
-- [ ] Shai Gilgeous-Alexander vs Nikola Jokić (ajouté par le labo le 16 déc. : 2 photos)
+- [x] Shai Gilgeous-Alexander vs Nikola Jokić — programmé lun. 21 déc. 2026, 20:00 (passé devant Wemby-Gobert : Wemby dans le duel du ven. 18 ; 2 photos)
 - [ ] Jayson Tatum vs Jaylen Brown (ajouté par le labo le 16 déc. : 2 photos)
 - [ ] Anthony Edwards vs Ja Morant (ajouté par le labo le 16 déc. : 2 photos)
 - [ ] Stephen Curry vs Trae Young (ajouté par le labo le 16 déc. : 2 photos)
@@ -119,6 +119,21 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 24 — Shai vs Jokić — programmé le lun. 21 déc. 2026, 20:00
+- Préparé automatiquement le sam. 19 déc. Wemby-Gobert (1er non coché) encore laissé derrière : Wemby est dans le duel du ven. 18 (règle des 2 duels précédents).
+  sga.png ET jokic.png existent ; SGA absent des duels depuis le 11 déc., Jokić depuis le 17 (4 jours : acceptable). Pas de nouvelle photo dans top10/assets/.
+- Shai = a (orange Thunder 239,59,36 ; photo en maillot bleu), Jokić = b (bleu Nuggets 25,85,165) : très bon contraste.
+- Accroche « tu » : « Jokić a cent fois plus de triple-doubles que Shai… et pourtant, tu vas voir, le score va te surprendre ! » (204 / 2),
+  hook_tag « 200 À 2… ET POURTANT ? ». cover_tag « 5 MVP À DEUX » (12 car., OK avec la chèvre). « Réponds en 1 mot » appliqué (« Shai ou Jokić ? »).
+- Manches : points/match « 25+ » vs « 22+ » (S), MVP 2 vs 3 (J), record de Wilt battu OUI vs NON (S, 141 matchs de suite à 20 pts), triple-doubles 2 vs « 200+ » (J),
+  meilleur marqueur 1 vs 0 (S, 2025), record en un match 55 vs 61 (J), lancers francs 86 % vs 83 % (S), médailles olympiques 0 vs 2 (J, argent 2016 + bronze 2024) → 4-4.
+  Écartés : titres (1-1), MVP des Finales (1-1), All-Star (8 vs 4, en réserve), points en carrière (ancienneté), meilleure saison 32,7 vs 29,6 (redondante).
+- Sources : BBR (fiches des deux, mises à jour les 16-17 déc. ; leaders triple-doubles du 19 déc. : Jokić 204, Shai 2) + ESPN + StatMuse + Land of Basketball + Hoopsmatic,
+  Inquirer + Yahoo (record de Wilt battu le 12 mars 2026) + AP/US News + NBC Sports (série finie à 141 fin oct. 2026, contre les Nuggets), olympics.com + NBA.com (JO de Jokić).
+- Appris : vidéo de 37,7 s du premier coup (voix de manche ~10-12 mots). « RECORD DE WILT BATTU » (20 car.) tient juste sur une ligne. Une manche OUI/NON avec note
+  permet d'utiliser un record exclusif (série de 141) sans chiffre de comparaison pour l'autre joueur. La page « leaders/trp_dbl_career » de BBR est lisible et à jour
+  (pratique pour les triple-doubles). WebFetch : BBR fiches joueurs lisibles cette fois ; ESPN article et LoB saison 2025 refusés/vides ; StatMuse partiel.
+- Résultats : à relever.
 ### Duel 23 — Luka vs LeBron — programmé le sam. 19 déc. 2026, 20:00
 - Préparé automatiquement le jeu. 17 déc. Wemby-Gobert (1er non coché) laissé derrière : Wemby est dans le duel de la veille (ven. 18).
   doncic.png ET lebron.png existent ; LeBron absent des duels depuis le 15 déc., Luka depuis le 7. Pas de nouvelle photo dans top10/assets/.
