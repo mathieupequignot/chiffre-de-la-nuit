@@ -51,7 +51,7 @@ toujours sur le prochain créneau libre à au moins 2 jours. (Avant : 3 par sema
 de la semaine, on peut le faire passer devant. Joueur traité = on le coche [x].
 - [x] Victor Wembanyama — wemby.png (épisodes 1 et 2 ; 3e épisode le sam. 19 déc. 2026, pris car d'actu et stock épuisé)
 - [x] LeBron James — lebron.png (épisode du 18 nov. 2026)
-- [x] Stephen Curry — curry.png (épisode du lun. 16 nov. 2026)
+- [x] Stephen Curry — curry.png (épisode du lun. 16 nov. 2026 ; 2e épisode le mar. 22 déc. 2026, pris car d'actu et stock épuisé)
 - [x] Luka Dončić — doncic.png (épisode du ven. 20 nov. 2026 ; 2e épisode le lun. 21 déc. 2026, pris car d'actu et stock épuisé)
 - [x] Giannis Antetokounmpo — giannis.png (épisode du lun. 23 nov. 2026 ; joue au Heat depuis l'été 2026 → `color` Heat dans le JSON)
 - [x] Shai Gilgeous-Alexander — sga.png (épisode du mer. 25 nov. 2026)
@@ -128,6 +128,38 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 26 — Stephen Curry, 2e épisode (« 5 nouveaux trucs fous sur Curry ») — programmé le mar. 22 déc. 2026, 12:30
+- Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/). Option prévue au carnet de
+  Dončić 2 (2e épisode de Morant, Curry ou LeBron) → **Curry** : d'actu (retour à l'entraînement après blessure, ABC7 ;
+  23 pts dans la victoire 142-117 contre Denver, theScore/TSN), n°3 du public FR, et lien JO de Paris contre la France.
+  LeBron écarté (duel Dončić-LeBron ce soir, Dončić 2 lundi). Équipe : **Warriors**. Créneau : lun. 21/12 pris
+  (Dončić 2) → **mar. 22/12**. Couleur `curry` de TEAM. Faits de l'épisode 1 (même hôpital que LeBron, 402 trois-points,
+  Ayesha, 4 000 trois-points, gaffe Nike) **non repris**.
+- Faits : aucune bourse des grandes facs, même Virginia Tech (fac où son père est une légende) ne lui propose qu'une
+  place de walk-on → Davidson (Yahoo Sports, Bleacher Report) ; 1er MVP unanime, 131 votes sur 131 en 2016 (SI, NBC
+  Sports) ; finale des JO 2024 contre la France : 4 trois-points dans les 2:43–2:46 de la fin + geste « night night »
+  (AP via ABC News, theScore, Olympics.com) ; golf 2023 : trou en un au 7e le samedi, victoire à l'American Century avec un
+  eagle au 18e (CBS Sacramento, PGA Tour) ; n°1 : conférence de presse après le match 1 de la finale de conférence 2015,
+  Riley (2 ans) le coupe, il lui dit « hold on a second », elle répond « Be quiet » → « Tais-toi ! » (SI/AP, CBS SF).
+  Écartés : tir à ~30 m avant son retour (The Athletic seul), possession à 7 points contre Denver (ClutchPoints seul).
+- Améliorations testées : **aucune nouvelle variable** (6e mesure des tests en cours) : **« Réponds en 1 mot : Curry ou
+  Magic ? »** (meilleur meneur de l'histoire, débat ouvert) et **accroche cliffhanger** (« Il a endormi la France aux JO…
+  et sa fille de deux ans l'a fait taire ! »). Titre « 5 NOUVEAUX TRUCS FOUS / SUR CURRY ».
+- Tendances relevées : Virlo listicles sport toujours au 19/11 (accroches « avertissement » 25,8 %, affirmation choc
+  21,6 %) ; rien de neuf côté FR (takema, metricool) → pas de changement de gabarit ni de code.
+- Stats Instagram (19 déc. ~14:15, 478 abonnés) : Wemby 3 **17 / 1** (~2 h), Maxey **24 / 0** (1 j), Towns 34 / 1, Mitchell
+  39 / 0, Brunson 22 / 0, Trae 50 / 0 ; duels Wemby-Giannis **65 / 6**, LeBron-Durant 48 / 1, Jokić-Embiid 25 / 2 ; action
+  Fisher 0,4 s 48 / 2 ; chiffre Dončić 36 (7 h), Jokić 27 / 1. → « Réponds en 1 mot » : 2 commentaires sur 4 épisodes
+  mesurés (Towns, Wemby 3), contre 6 sur le duel Wemby-Giannis ; les épisodes « réserve » (Maxey, Brunson) restent
+  sous les 25 likes → les 2e épisodes de stars sont la meilleure option tant que le stock est vide.
+- Rendu (arène) : 1er rendu **35,3 s** avec `shout` « MDR ! » au n°1 → il **chevauche le bandeau du haut** de la carte
+  emoji (à éviter en arène avec un emoji : pas de `shout`) ; retiré, 2e rendu **32,0 s**, propre. Pion visible, cartes
+  complètes (versus, 131/131, 3 cases, ⛳ et 🤫 bien rendus), avatar centré. Miniature OK (« SA FILLE LE FAIT TAIRE ! »).
+  Ligne « 📩 Envoie-la à un pote » présente dans la file.
+- Photos : stock épuisé ; Mathieu prévenu le lun. 14/12 (semaine du 14 au 20/12) → **pas de relance aujourd'hui**.
+  **La tâche du lun. 21/12 doit envoyer la relance** si rien n'est arrivé (Jordan, Kobe, Shaq, Iverson, Magic, Bird,
+  Dirk, Tony Parker, Kawhi Leonard, Anthony Davis). Tâche du dim. 20/12 : 2e épisode de Morant (meilleur épisode, 139
+  likes) ou de LeBron avec des faits nouveaux.
 ### Épisode 25 — Luka Dončić, 2e épisode (« 5 nouveaux trucs fous sur Luka ») — programmé le lun. 21 déc. 2026, 12:30
 - Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/). Option prévue au carnet de Wemby 3
   (2e épisode d'un joueur très porteur) → **Dončić** : d'actu (35,9 pts de moyenne et meilleur marqueur avant sa
