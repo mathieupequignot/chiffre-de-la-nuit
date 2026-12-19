@@ -1,0 +1,61 @@
+{
+  "format": "duel",
+  "file": "duel_sga_jokic",
+  "players": {
+    "a": {"name": "SHAI", "photo": "sga.png", "nba_id": 1628983, "color": [239, 59, 36]},
+    "b": {"name": "JOKIĆ", "photo": "jokic.png", "nba_id": 203999, "color": [25, 85, 165]}
+  },
+  "hook": "[excited] Jokić a cent fois plus de triple-doubles que Shai… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "200 À 2… ET POURTANT ?",
+  "rounds": [
+    {"label": "POINTS PAR MATCH", "a": "25+", "b": "22+", "count": false, "unit": "MOYENNE EN CARRIÈRE", "win": "a",
+     "voice": "Points par match en carrière : plus de vingt-cinq pour Shai. Point Shai !"},
+    {"label": "TITRES DE MVP", "a": "2", "b": "3", "win": "b", "note": "JOKIĆ : 2021, 2022 ET 2024",
+     "voice": "Les trophées de MVP : trois pour Jokić, deux pour Shai. Égalité !"},
+    {"label": "RECORD DE WILT BATTU", "a": "OUI", "b": "NON", "count": false, "win": "a", "note": "SHAI : 141 MATCHS DE SUITE À 20 PTS OU PLUS",
+     "voice": "Cent quarante et un matchs de suite à vingt points : record pour Shai !"},
+    {"label": "TRIPLE-DOUBLES", "a": "2", "b": "200+", "count": false, "unit": "EN CARRIÈRE", "win": "b",
+     "voice": "Triple-doubles : plus de deux cents pour Jokić. Deux partout !"},
+    {"label": "MEILLEUR MARQUEUR", "a": "1", "b": "0", "unit": "FOIS N°1 EN NBA", "win": "a", "note": "SHAI : 32,7 PTS PAR MATCH EN 2025",
+     "voice": "Meilleur marqueur de la NBA : Shai l'a été, pas Jokić. Point Shai !"},
+    {"label": "RECORD EN UN MATCH", "a": "55", "b": "61", "unit": "POINTS", "win": "b",
+     "voice": "Record en un match : soixante et un points pour Jokić. Trois partout !"},
+    {"label": "LANCERS FRANCS", "a": "86 %", "b": "83 %", "count": false, "unit": "RÉUSSITE EN CARRIÈRE", "win": "a",
+     "voice": "Aux lancers francs, quatre-vingt-six pour cent pour Shai. Il repasse devant !"},
+    {"label": "MÉDAILLES OLYMPIQUES", "a": "0", "b": "2", "win": "b", "note": "JOKIĆ : ARGENT 2016, BRONZE 2024",
+     "voice": "[excited] Dernière manche, les Jeux olympiques : deux médailles pour Jokić… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Shai ou Jokić ?",
+  "cover_tag": "5 MVP À DEUX",
+  "caption": "Shai ou Jokić ? 8 stats, face à face ⚡🃏 Deux champions, cinq trophées de MVP à eux deux… et le score final va faire débat 😳\nRéponds en 1 mot : Shai ou Jokić ? 👇",
+  "yt_title": "SGA vs Jokić : 8 stats, qui gagne ? 🔥",
+  "hashtags": ["#NBA", "#SGA", "#Jokic", "#Thunder", "#Nuggets", "#ShaiGilgeousAlexander", "#NikolaJokic", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "shai": [
+      "https://www.basketball-reference.com/players/g/gilgesh01.html",
+      "https://www.espn.com/nba/player/stats/_/id/4278073",
+      "https://www.statmuse.com/nba/ask/sga-career-stats",
+      "https://hoopsmatic.com/milestones/players/shai-gilgeous-alexander-1628983/",
+      "https://www.landofbasketball.com/nba_players_stats/top_pts/shai_gilgeous_alexander.htm",
+      "https://www.landofbasketball.com/nba_players_stats/triple_doubles/shai_gilgeous_alexander.htm",
+      "https://www.statmuse.com/nba/ask/shai-td3",
+      "https://sports.yahoo.com/articles/most-consecutive-20-point-games-072001486.html",
+      "https://www.inquirer.com/sixers/shai-gilgeous-alexander-wilt-chamberlain-20-point-game-record-broken-20260312.html",
+      "https://www.usnews.com/news/sports/articles/2026-10-23/thunder-star-and-nba-mvp-shai-gilgeous-alexanders-record-20-point-streak-ends-at-141-games",
+      "https://www.nbcsports.com/nba/news/shai-gilgeous-alexanders-historic-streak-scoring-20-points-in-141-games-ends",
+      "https://www.nba.com/thunder/news/release-sgamvp2-260517",
+      "https://www.nba.com/news/2024-25-nba-scoring-champion-shai-gilgeous-alexander"
+    ],
+    "jokic": [
+      "https://www.basketball-reference.com/players/j/jokicni01.html",
+      "https://www.espn.com/nba/player/stats/_/id/3112335",
+      "https://www.basketball-reference.com/leaders/trp_dbl_career.html",
+      "https://www.thebiglead.com/nikola-jokic-russel-westbrook-200-triple-double-nba-record-2026/",
+      "https://olympics.com/en/athletes/nikola-jokic",
+      "https://www.nba.com/news/serbia-germany-bronze-medal-paris-olympics"
+    ],
+    "note": "Saison régulière, au 19 déc. 2026. Points par match : Shai 25,6 (BBR, 555 matchs au 16 déc.), 25,4 (StatMuse) et 25,3 (ESPN) → « 25+ » ; Jokić 22,3 (BBR au 17 déc. + ESPN) → « 22+ ». MVP : Jokić 3 (2021, 2022, 2024 : BBR, duels 8 et 21), Shai 2 (2025, 2026 : BBR + NBA.com Thunder, duel 14). Série de matchs consécutifs à 20 pts : Shai record NBA, a dépassé les 126 de Wilt le 12 mars 2026 (Inquirer + Yahoo), série arrêtée à 141 fin oct. 2026 contre les Nuggets (AP via US News + NBC Sports) ; Jokić absent du top 12 historique (Yahoo, 12e = 62) → personne d'autre que Shai n'a battu ce record. Triple-doubles : Jokić 204 (BBR mis à jour le 19 déc. 2026 ; 200e en nov. : The Big Lead), Shai 2 (BBR + Land of Basketball + StatMuse : 2020 et 2021). Meilleur marqueur : Shai 2024-25 à 32,7 (BBR + NBA.com), Jokić aucun titre (BBR). Record en un match : Shai 55 le 23 oct. 2025 à Indiana (BBR + Hoopsmatic au 2 déc. + LoB), Jokić 61 (BBR, duels 16 et 21). Lancers francs : Shai 86,3 % (BBR) / 86,4 % (ESPN, StatMuse) → « 86 % » ; Jokić 82,6 % (BBR + ESPN) → « 83 % ». JO : Jokić 1 argent + 1 bronze (olympics.com : Rio 2016 et Paris 2024, bronze contre l'Allemagne : NBA.com) ; Shai 0 (Canada éliminé en quart à Paris 2024, duels 17 et 22). Écartés : titres (1-1), MVP des Finales (1-1), All-Star (8 vs 4, gardé en réserve), points en carrière (écart d'ancienneté), meilleure saison 32,7 vs 29,6 (redondante avec le titre de meilleur marqueur)."
+  }
+}
