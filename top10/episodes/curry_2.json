@@ -1,0 +1,121 @@
+{
+  "file": "5_trucs_fous_curry_2",
+  "nba_id": "curryst01",
+  "photo": "curry.png",
+  "title": [
+    "5 NOUVEAUX TRUCS FOUS",
+    "SUR CURRY"
+  ],
+  "header": "5 NOUVEAUX TRUCS SUR CURRY",
+  "cover": [
+    "5 TRUCS",
+    "FOUS SUR",
+    "CURRY"
+  ],
+  "cover_tag": "SA FILLE LE FAIT TAIRE !",
+  "hook": "[excited] Il a endormi la France aux JO… et sa fille de deux ans l'a fait taire !",
+  "facts": [
+    {
+      "voice": "Numéro cinq. Trop frêle : aucune grande fac ne lui offre de bourse, même pas celle de son père ! Il file à Davidson.",
+      "visual": {
+        "type": "versus",
+        "no": "VIRGINIA TECH",
+        "yes": "DAVIDSON ✓",
+        "sub": "AUCUNE BOURSE DES GRANDES FACS"
+      },
+      "sources": [
+        "https://sports.yahoo.com/how-stephen-curry-went-from-ignored-college-recruit-to-possible-nba-mvp-011555328.html",
+        "https://bleacherreport.com/articles/2814780-stephen-curry-virginia-tech-offered-walk-on-role-were-not-interested"
+      ]
+    },
+    {
+      "voice": "Numéro quatre. En 2016, il est élu MVP avec cent trente et un votes sur cent trente et un. Une première !",
+      "visual": {
+        "type": "big",
+        "value": "131",
+        "unit": "/131",
+        "label": "VOTES MVP 2016",
+        "sub": "1ER MVP UNANIME DE L'HISTOIRE"
+      },
+      "sources": [
+        "https://www.si.com/nba/2016/05/10/stephen-curry-unanimous-mvp-golden-state-warriors",
+        "https://www.nbcsports.com/nba/news/stephen-curry-is-first-ever-unanimous-nba-mvp"
+      ]
+    },
+    {
+      "voice": "Numéro trois. Finale des JO contre la France : quatre trois-points en moins de trois minutes… et le geste « dodo » !",
+      "visual": {
+        "type": "list",
+        "value": "PARIS 2024",
+        "label": "FINALE CONTRE LA FRANCE :",
+        "items": [
+          "4 TROIS-POINTS",
+          "EN MOINS DE 3 MINUTES",
+          "GESTE « DODO »"
+        ]
+      },
+      "sources": [
+        "https://abcnews.go.com/US/wireStory/golden-steph-currys-late-barrage-seals-olympic-mens-112747998",
+        "https://www.thescore.com/news/3052185",
+        "https://olympics.com/en/news/paris-2024-mens-basketball-chef-curry-dices-up-france-usa-fifth-gold-medal"
+      ]
+    },
+    {
+      "voice": "Numéro deux. Au golf, en 2023 : un trou en un… puis la victoire au tournoi des stars avec un eagle au dernier trou !",
+      "visual": {
+        "type": "emoji",
+        "emoji": "⛳",
+        "top": "UN TROU EN UN",
+        "bottom": "+ UN EAGLE POUR GAGNER"
+      },
+      "sources": [
+        "https://www.cbsnews.com/sacramento/news/stephen-curry-closes-eagle-wins-celebrity-golf-championship-lake-tahoe",
+        "https://www.pgatour.com/article/news/latest/2023/07/16/stephen-curry-walk-off-eagle-wins-american-century-championship-tahoe-electric-golden-state-warriors"
+      ]
+    },
+    {
+      "voice": "[laughs] Et numéro un. En conférence de presse, sa fille Riley, deux ans, lui coupe la parole. Il lui dit d'attendre… elle répond : « Tais-toi ! »",
+      "visual": {
+        "type": "emoji",
+        "emoji": "🤫",
+        "top": "SA FILLE DE 2 ANS",
+        "bottom": "« TAIS-TOI ! »",
+        "shout": "MDR !"
+      },
+      "sources": [
+        "https://www.si.com/nba/2015/05/20/ap-bkn-currys-daughter",
+        "https://www.cbsnews.com/sanfrancisco/news/steph-curry-daughter-riley-steals-spotlight-golden-state-warriors-news-conference"
+      ]
+    }
+  ],
+  "outro": "[excited] Meilleur meneur de l'histoire ? Réponds en un mot : Curry ou Magic !",
+  "end": [
+    "MEILLEUR MENEUR ?",
+    "CURRY OU MAGIC ?"
+  ],
+  "caption": "5 nouveaux trucs fous sur Steph Curry 🤯 Le n°1 va te faire rire 🤫😂\nMeilleur meneur de l'histoire ? Réponds en 1 mot : Curry ou Magic ? 👇",
+  "yt_title": "5 nouveaux trucs fous sur Steph Curry 🤯",
+  "hashtags": [
+    "#NBA",
+    "#StephenCurry",
+    "#Curry",
+    "#Warriors",
+    "#basketball",
+    "#NBAFrance",
+    "#basket",
+    "#lesaviezvous",
+    "#pourtoi",
+    "#fyp"
+  ],
+  "sources": [
+    "Yahoo Sports",
+    "Bleacher Report",
+    "Sports Illustrated",
+    "NBC Sports",
+    "AP (ABC News)",
+    "theScore",
+    "Olympics.com",
+    "CBS News",
+    "PGA Tour"
+  ]
+}
