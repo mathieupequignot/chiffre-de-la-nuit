@@ -828,5 +828,43 @@
   "titre": "Wemby vs Giannis : 8 stats, qui gagne ? 👽",
   "accroche": "Wemby ou Giannis ? 8 stats, face à face 👽💪 L'extraterrestre des Spurs contre le Greek Freak… et le score final va faire débat 😳",
   "vues": {}
+ },
+ "chiffre_2026-12-19": {
+  "date": "2026-12-19",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Luka Doncic : 42 pts, 7 reb, 11 pd cette nuit",
+  "accroche": "Tu as vu ce que Doncic a fait cette nuit ? 🤯",
+  "vues": {
+   "youtube": 2
+  }
+ },
+ "top5_5_trucs_fous_wemby_3": {
+  "date": "2026-12-19",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 nouveaux trucs fous sur Victor Wembanyama",
+  "accroche": "5 nouveaux trucs fous sur Wemby 🤯 Le n°1 va te faire rire 🦇😂",
+  "vues": {}
+ },
+ "drill_between-the-legs": {
+  "date": "2026-12-19",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Ton between the legs bloque ? Exercice basket : Between The ",
+  "accroche": "Ton between the legs tape dans ton pied ? 🏀 En fente, rebond sous ton centre de gravité, change de pied devant. 👇",
+  "vues": {
+   "youtube": 9
+  }
+ },
+ "duel_duel_doncic_lebron": {
+  "date": "2026-12-19",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "Luka vs LeBron : 8 stats, qui gagne ? 👑",
+  "accroche": "Luka ou LeBron ? 8 stats, face à face 🪄👑 L'ancien duo des Lakers, le prodige contre le King… et le score final va faire débat 😳",
+  "vues": {
+   "youtube": 1
+  }
  }
 }
