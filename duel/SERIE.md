@@ -102,7 +102,7 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 - [x] LeBron James vs Kevin Durant — programmé mar. 15 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; LeBron absent depuis le 8 déc., Durant depuis le 30 nov.)
 - [x] Nikola Jokić vs Joel Embiid — programmé jeu. 17 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Jokić absent depuis le 10 déc., Embiid jamais vu)
 - [x] Victor Wembanyama vs Giannis Antetokounmpo — programmé ven. 18 déc. 2026, 20:00 (passé devant Duncan-Garnett, Hakeem-Robinson et Jordan-Magic : 2 photos ; Wemby absent des duels depuis le 5 déc., Giannis depuis le 28 nov.)
-- [ ] Victor Wembanyama vs Rudy Gobert (ajouté par le labo le 16 déc. : 2 photos, duel 100 % français)
+- [ ] Victor Wembanyama vs Rudy Gobert (ajouté par le labo le 16 déc. : 2 photos, duel 100 % français) — JSON prêt (duel/episodes/wemby_gobert.json), EN ATTENTE du quota ElevenLabs (20 déc.)
 - [x] Luka Dončić vs LeBron James — programmé sam. 19 déc. 2026, 20:00 (passé devant Wemby-Gobert : Wemby déjà dans le duel du ven. 18 ; 2 photos)
 - [x] Shai Gilgeous-Alexander vs Nikola Jokić — programmé lun. 21 déc. 2026, 20:00 (passé devant Wemby-Gobert : Wemby dans le duel du ven. 18 ; 2 photos)
 - [ ] Jayson Tatum vs Jaylen Brown (ajouté par le labo le 16 déc. : 2 photos)
@@ -119,6 +119,22 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
+### Duel 25 (EN ATTENTE) — Wemby vs Gobert — visé le mar. 22 déc. 2026, 20:00, NON programmé
+- **Blocage (dim. 20 déc.)** : aperçu top10.yml en échec, **quota ElevenLabs épuisé** (401 quota_exceeded : 192 crédits restants, 334 demandés
+  pour un seul segment ; même blocage que « 5 trucs fous » Morant 2 le même jour). Rien n'est programmé, rien n'est coché ; Mathieu prévenu par notification.
+  **La prochaine tâche duel rend ce JSON (déjà vérifié) et le programme** sur le prochain créneau libre dès que le quota est rétabli
+  (revérifier avant que le record de Wemby est toujours 52 et que rien n'a changé), puis cocher, compléter ce bloc, supprimer docs/proto.
+- Choix : 1er non coché, enfin éligible (Wemby absent des 2 duels précédents, 19 et 21 déc.) ; wemby.png ET gobert.png existent. Pas de nouvelle photo dans top10/assets/.
+- Wemby = a (gris argent Spurs 125,135,148), Gobert = b (bleu Wolves 35,97,160 ; toujours à Minnesota en 2026-27 : StatMuse, ESPN, RealGM).
+- Accroche « tu » : « Gobert a quatre trophées de Défenseur de l'année, Wemby un seul… et pourtant, tu vas voir, le score va te surprendre ! »,
+  hook_tag « 4 DPOY À 1… ET POURTANT ? ». Seul angle « français » : cover_tag « 100 % FRANÇAIS » (14 car.) + légende. « Réponds en 1 mot » appliqué.
+- Manches : DPOY 1 vs 4 (G, co-record avec Mutombo et Wallace), Rookie de l'année 1 vs 0 (W), All-Star 2 vs 3 (G), meilleur contreur 3 vs 1 (W ; Gobert 2016-17),
+  All-NBA 1 vs 4 (G), draft N°1 vs N°27 (W, `count: false`), médailles olympiques 1 vs 2 (G, argent Tokyo + Paris), record en un match 52 vs 35 (W) → 4-4.
+  Écartés : rebonds/match (11,6-11,7 vs 11,2 en hausse : trop serré), 3 pts (0 pour Gobert : moqueur), adresse (sources à ±0,1), All-Defensive (décomptes divergents).
+- Sources : RealGM + Wikiwand (fiche Gobert : DPOY, All-Star, All-NBA, JO, draft, contreur 2016-17), NBA.com + ESPN (4e DPOY 2024), BBR leaders contres (19 déc.),
+  StatMuse + CBS (35 pts), olympics.com (« 2 argent »), News 4 SA + Hoops Rumors (1er All-NBA de Wemby 2026, Gobert absent), NBA.com (52 pts ; 50 le 22 nov. « 2 short »).
+- Appris : WebFetch Land of Basketball fiche Gobert refusée (robots) ; BBR leaders lisible via un lien de recherche ; RealGM, Wikiwand, StatMuse, ESPN, Hoops Rumors lisibles.
+  RealGM et StatMuse diffèrent de 0,1 sur les moyennes de Gobert : préférer palmarès et records.
 ### Duel 24 — Shai vs Jokić — programmé le lun. 21 déc. 2026, 20:00
 - Préparé automatiquement le sam. 19 déc. Wemby-Gobert (1er non coché) encore laissé derrière : Wemby est dans le duel du ven. 18 (règle des 2 duels précédents).
   sga.png ET jokic.png existent ; SGA absent des duels depuis le 11 déc., Jokić depuis le 17 (4 jours : acceptable). Pas de nouvelle photo dans top10/assets/.
