@@ -65,6 +65,45 @@ reste dans ce journal et dans le résumé de la session ; notification télépho
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 20 déc. 2026 (dim.) — 8e passage
+**Chaîne.** Publication OK jusqu'au 20 déc. 18:00 (chiffre Flagg, action Jordan 1989, exercice Mikan ; duel du 21 et « 5 trucs » des 21–22 déc. en file).
+**⚠️ Blocage en cours (déjà notifié à Mathieu par les tâches du jour) : quota de voix ElevenLabs épuisé** (401 quota_exceeded, 192 crédits restants le 20 déc.) →
+« 5 trucs » Morant 2 (visé mer. 23) et duel Wemby-Gobert (visé mar. 22) prêts mais NON rendus ni programmés. Le labo ne touche pas au compte ElevenLabs.
+Toutes les vidéos voix (chiffre, exercice, action, duel, « 5 trucs ») puisent dans le même quota : d'où le changement 1 ci-dessous.
+**⚠️ Mesure YouTube peu fiable.** Depuis le 12 déc., la plupart des relevés J+1 sont à 0–12 vues (exercices 5 / 4 / 12 / 8, duels Russell-Wilt 4, Nash-Kidd 0, Jokić-Embiid 0,
+Maxey 1, chiffre Jokić **0** le 18 déc.) alors que les abonnés montent (65 → 72) et que d'autres vidéos des mêmes jours ont 154–836 vues. Compteur public lu
+par le rapport (l'API refuse toujours le jeton : « insufficient authentication scopes ») ; le labo ne peut pas ouvrir YouTube d'ici (réseau bloqué) pour trancher
+entre compteur raté et vraie chute. → YouTube exclu des verdicts tant que ça dure ; à vérifier dans YouTube Studio par Mathieu (ou jeton « lecture des stats »).
+**Mesure.** Abonnés : Instagram **478** (+7 depuis le 16 déc.), YouTube **72** (+2, relevé du 19), Facebook 1, TikTok non relevé.
+- **Instagram, médiane des likes, 14–20 déc. vs 30 nov.–13 déc.** (ig-stats du 20 déc. 21h45) :
+  duel **40 vs 27 (+48 %)**, **11 commentaires en 5 duels** (Wemby-Giannis **77 / 6**, LeBron-Durant 48, Luka-LeBron 40, Jokić-Embiid 25, Nash-Kidd 16) ;
+  chiffre **27 vs 30 (−10 %)** (Dončić 48, Wemby 39, Flagg 35, Jokić 27, Dončić 19, Wemby 19, Flagg 0) ;
+  « 5 trucs » **25 vs 38,5 (−35 %)** (Mitchell 39, Towns 34, Maxey 24, Wemby 3 25, Brunson 22) ; action **28 vs 41** (Fisher 49, Jordan 1989 28, **Reggie Miller 4**) ;
+  **exercice 2 vs 14 (−86 %)** : 0 / 2 / 7 / 4 / 0 / 1 / 8 (dont 4 republications depuis le 17 déc. : 4 / 0 / 1 / 8) contre 41 et 43 les 11–12 déc.
+- **YouTube** (relevés douteux, voir plus haut) : chiffre Wemby 836, Dončić 276 ; action Reggie Miller 154 ; « 5 trucs » Brunson 118 ; le reste 0–12.
+- Meilleures : duel Wemby-Giannis 77 / 6 com., chiffre Dončić 48, action Fisher 49, duel LeBron-Durant 48. Pires : exercices (0–8), chiffre Flagg 15 déc. 0, action Reggie Miller 4.
+  Effet joueur toujours dominant (Wemby, LeBron, Dončić) ; heures fixes.
+**Verdicts.** Aucune date de bilan échue (« 5 trucs » DM : mer. 23 déc. ; chiffre accroche nommée, duel stars en activité, exercices republiés : dim. 27 déc.).
+Points d'étape : duel « stars en activité » très bien parti (Luka-LeBron 40, Wemby-Giannis 77 / 6 com. ; réf. 21 likes) ; « 5 trucs » DM en baisse (25 vs 38,5) mais
+joueurs moins porteurs (Maxey, Brunson, Towns) → à trancher le 23 ; exercices republiés : 0–8 likes, la tendance est déjà nette.
+**Veille (20 déc.).** YouTube Shorts (PPC Land, annonce TeamYouTube du 1er oct. ; TunePocket, SEJ, Tubefilter) : rien de neuf — fraîcheur, originalité, et
+« production de masse à partir de gabarits, changements minimes » visée par la politique anti-spam. Reels (SocialPilot, MAJ sept. ; PetaPixel avr. 2026) : inchangé
+(partages en DM, temps de visionnage, re-publications moins poussées). TikTok (OpusClip, Buffer) : qualité > volume (« 3–5 vidéos fortes par semaine »),
+3–5 hashtags précis, mots-clés en légende et à l'écran. Facebook (Meta, mars 2026 ; Social Media Examiner) : originalité récompensée. Comptes basket sans visage :
+pas de donnée chiffrée nouvelle. → la veille va dans le sens de moins de vidéos « gabarit » republiées.
+**Changement (1).**
+1. *Exercice — 3 par semaine au lieu de 7* (.github/workflows/drill.yml : en mode automatique, l'exercice n'est fabriqué que le **mardi, le jeudi et le dimanche** ;
+   TikTok toujours le jeudi et le dimanche ; lancement manuel inchangé ; rendu inchangé, pas d'aperçu nécessaire). Hypothèses : (a) les exercices, republiés depuis
+   le 17 déc., ne touchent plus personne sur Instagram (médiane 2 likes, −86 %) et les plateformes poussent moins les re-publications et les gabarits ;
+   (b) chaque exercice consomme ~1 voix ElevenLabs alors que le quota épuisé bloque les formats qui marchent (duel 40 likes, « 5 trucs » 25) ;
+   moins d'exercices = 4 voix par semaine rendues aux duels / « 5 trucs ». Mesure : likes Instagram par exercice (réf. médiane 2 sur 7 j), et absence de
+   nouveau blocage de quota pour duels / « 5 trucs ». À partir du lun. 21 déc. (pas d'exercice lun. 21, mer. 23, ven. 25, sam. 26). **Bilan : dim. 3 janv.**
+   Si les exercices restants remontent (≥ +20 %) ou si Mathieu apporte de nouveaux exercices (1re diffusion), revenir à un rythme plus élevé ; s'ils restent à ~0,
+   proposer à Mathieu de les garder pour YouTube/Facebook seulement.
+**Non changé, volontairement.** Chiffre, « 5 trucs », duel : expériences en cours. Action : rien à mesurer sur YouTube, et pas de nouvelle voix à dépenser.
+**Idées en attente.** Cache des voix d'exercice (réutiliser l'audio à la 3e diffusion, 0 crédit) ; action : titre YouTube « recherchable » (quand YouTube sera
+lisible) ; TikTok : mot-clé dit à voix haute dans la 1re phrase ; jeton YouTube « lecture des stats » (Mathieu) ; vérifier les vues YouTube dans le Studio (Mathieu).
+
 ### 16 déc. 2026 (mer.) — 7e passage
 **Chaîne.** OK : toutes les vidéos de la file jusqu'au 16 déc. 20:00 publiées (TikTok compris pour chiffre, « 5 trucs », duel, action ;
 exercice sur Instagram/Facebook/YouTube). Rapport : tourne (relève l'avant-veille, dernier relevé = vidéos du 14 déc.).

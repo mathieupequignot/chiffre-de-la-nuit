@@ -2,7 +2,7 @@ name: Exercice de la semaine (Playground Lab)
 
 on:
   schedule:
-    - cron: "17 9 * * *"   # tous les jours ~10h Paris : exercice du jour publié à 18:00 (Facebook + YouTube + Instagram ; + TikTok le jeudi et le dimanche)
+    - cron: "17 9 * * *"   # ~10h Paris : exercice publié à 18:00 le mardi, le jeudi et le dimanche seulement (labo 20 déc. 2026 ; + TikTok le jeudi et le dimanche)
   workflow_dispatch:
     inputs:
       drill:
@@ -58,6 +58,9 @@ jobs:
               echo "Exercice du jour déjà programmé : rien à faire"; exit 0
             fi
             DOW=$(TZ=Europe/Paris date +%u)   # 4 = jeudi, 7 = dimanche : tous les comptes ; sinon Facebook + YouTube + Instagram
+            # Labo du 20 déc. 2026 : 3 exercices par semaine (mar., jeu., dim.) au lieu de 7 (likes Instagram 2 de médiane depuis
+            # le 14 déc., exercices republiés, quota de voix ElevenLabs épuisé qui bloque duels et « 5 trucs »). Revenir à 7 : retirer ce test.
+            case "$DOW" in 2|4|7) ;; *) echo "Pas d'exercice aujourd'hui (mar., jeu., dim. seulement : labo du 20 déc.)"; exit 0;; esac
             if [ "$DOW" = "4" ] || [ "$DOW" = "7" ]; then PLAT=""; else PLAT="facebook,youtube,instagram"; fi
           fi
           if [ -n "$AT" ]; then
