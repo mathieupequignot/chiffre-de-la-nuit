@@ -1,0 +1,68 @@
+{
+  "format": "duel",
+  "file": "duel_wemby_gobert",
+  "players": {
+    "a": {"name": "WEMBY", "photo": "wemby.png", "nba_id": 1641705, "color": [125, 135, 148]},
+    "b": {"name": "GOBERT", "photo": "gobert.png", "nba_id": 203497, "color": [35, 97, 160]}
+  },
+  "hook": "[excited] Gobert a quatre trophées de Défenseur de l'année, Wemby un seul… et pourtant, tu vas voir, le score va te surprendre !",
+  "hook_tag": "4 DPOY À 1… ET POURTANT ?",
+  "rounds": [
+    {"label": "DÉFENSEUR DE L'ANNÉE", "a": "1", "b": "4", "win": "b", "note": "GOBERT CO-RECORDMAN DE L'HISTOIRE",
+     "voice": "Défenseur de l'année : quatre trophées pour Gobert, un record ! Point Gobert !"},
+    {"label": "ROOKIE DE L'ANNÉE", "a": "1", "b": "0", "win": "a", "note": "WEMBY ÉLU À L'UNANIMITÉ EN 2024",
+     "voice": "Rookie de l'année : Wemby, à l'unanimité ! Égalité !"},
+    {"label": "SÉLECTIONS ALL-STAR", "a": "2", "b": "3", "win": "b",
+     "voice": "Les All-Star : trois sélections pour Gobert, deux pour Wemby. Point Gobert !"},
+    {"label": "MEILLEUR CONTREUR", "a": "3", "b": "1", "unit": "FOIS N°1 EN NBA", "win": "a",
+     "voice": "Meilleur contreur de la NBA : trois fois Wemby, une fois Gobert. Deux partout !"},
+    {"label": "SÉLECTIONS ALL-NBA", "a": "1", "b": "4", "win": "b",
+     "voice": "Les équipes All-NBA : quatre pour Gobert, une pour Wemby. Gobert repasse devant !"},
+    {"label": "CHOIX DE DRAFT", "a": "N°1", "b": "N°27", "count": false, "unit": "À LA DRAFT", "win": "a",
+     "voice": "La draft : Wemby, numéro un… Gobert, vingt-septième ! Trois partout !"},
+    {"label": "MÉDAILLES OLYMPIQUES", "a": "1", "b": "2", "win": "b", "note": "GOBERT : ARGENT À TOKYO ET À PARIS",
+     "voice": "Les Jeux : deux médailles d'argent pour Gobert, une pour Wemby. Point Gobert !"},
+    {"label": "RECORD EN UN MATCH", "a": "52", "b": "35", "unit": "POINTS", "win": "a",
+     "voice": "[excited] Dernière manche, record en un match : cinquante-deux points pour Wemby… et il égalise !"}
+  ],
+  "verdict": "ÉGALITÉ PARFAITE !",
+  "cta": "RÉPONDS EN 1 MOT 👇",
+  "outro": "[surprised] Quatre partout ! Alors… réponds en un mot en commentaire : Wemby ou Gobert ?",
+  "cover_tag": "100 % FRANÇAIS",
+  "caption": "Wemby ou Gobert ? 8 stats, face à face 👽🧱 Le duel 100 % français entre les deux géants des Bleus… et le score final va faire débat 😳\nRéponds en 1 mot : Wemby ou Gobert ? 👇",
+  "yt_title": "Wemby vs Gobert : 8 stats, qui gagne ? 👽",
+  "hashtags": ["#NBA", "#Wembanyama", "#Gobert", "#Spurs", "#Timberwolves", "#VictorWembanyama", "#RudyGobert", "#basketball", "#NBAFrance", "#basket"],
+  "sources": {
+    "wemby": [
+      "https://www.espn.com/nba/player/stats/_/id/5104157",
+      "https://www.statmuse.com/nba/ask/wembanyama-career-stats",
+      "https://www.basketball-reference.com/leaders/blk_per_g_yearly.html",
+      "https://www.wikiwand.com/en/articles/List_of_NBA_annual_blocks_leaders",
+      "https://pr.nba.com/victor-wembanyama-2025-26-kia-nba-defensive-player-of-the-year/",
+      "https://www.nba.com/news/spurs-victor-wembanyama-52-points-mavericks",
+      "https://thescore.com/nba/news/3645709/wemby-goes-off-for-career-high-52-points-i-can-still-do-more",
+      "https://www.nba.com/news/victor-wembanyama-finds-another-first-with-a-2nd-50-15-5-stat-line",
+      "https://clutchpoints.com/nba/san-antonio-spurs/spurs-news-victor-wembanyama-crossing-cavs-career-feat",
+      "https://sports.yahoo.com/victor-wembanyama-wins-nba-rookie-of-the-year-after-delivering-on-unprecedented-hype-230342472.html",
+      "https://news4sanantonio.com/news/local/spurs-victor-wembanyama-selected-as-starter-for-2026-nba-all-star-game",
+      "https://news4sanantonio.com/news/local/victor-wembanyama-named-to-all-nba-first-team-first-spur-since-2017",
+      "https://www.hoopsrumors.com/2026/05/nba-announces-2025-26-all-nba-teams.html",
+      "https://www.nba.com/spurs/news/spurs-select-victor-wembanyama-with-no-1-pick-in-2023-nba-draft",
+      "https://olympics.com/en/news/2023-nba-draft",
+      "https://olympics.com/en/news/victor-wembanyama-warns-opponents-after-paris-2024-silver-medal-i-m-worried-for-the-opponents-in-a-couple-of-years",
+      "https://www.npr.org/2024/08/10/g-s1-16487/us-mens-basketball-gold-paris-olympics"
+    ],
+    "gobert": [
+      "https://basketball.realgm.com/player/wd/Summary/25858",
+      "https://wikiwand.com/en/articles/Rudy_Gobert",
+      "https://www.nba.com/news/timberwolves-rudy-gobert-2023-24-kia-nba-defensive-player-of-the-year",
+      "https://www.espn.com/nba/story/_/id/40102549/timberwolves-rudy-gobert-named-defensive-player-year",
+      "https://www.statmuse.com/nba/ask/rudy-gobert-career-stats",
+      "https://statmuse.com/nba/ask/rudy-gobert-career-high-points",
+      "https://cbssports.com/fantasy/basketball/news/timberwolves-rudy-gobert-ties-career-scoring-high-friday",
+      "https://olympics.com/fr/athletes/rudy-gobert",
+      "https://www.espn.com/nba/player/stats/_/id/3032976"
+    ],
+    "note": "Saison régulière, au 20 déc. 2026. Défenseur de l'année : Gobert 4 (2018, 2019, 2021, 2024 ; record partagé avec Mutombo et Ben Wallace : NBA.com + Wikiwand + RealGM), Wemby 1 (2026, NBA PR ; duels 10 et 13). Rookie de l'année : Wemby 2024 à l'unanimité (Yahoo/AP, duels 10 et 22) ; Gobert jamais (ROY 2014 : Michael Carter-Williams ; aucun ROY dans RealGM ni Wikiwand). All-Star : Gobert 3 (2020, 2021, 2022 : RealGM + Wikiwand), Wemby 2 (2025 + titulaire 2026 : News 4 San Antonio + duel 22 ; All-Star 2027 pas encore désigné). Meilleur contreur (moyenne) : Wemby 2024, 2025, 2026 (BBR + Wikiwand, en tête aussi en 2026-27 en cours, non compté), Gobert 2016-17 seulement (BBR 2,64 + Wikiwand fiche Gobert ; en 2020-21 plus gros total mais Turner en tête à la moyenne). All-NBA : Gobert 4 (2e équipe 2017, 3e équipe 2019, 2020, 2021 : RealGM + Wikiwand ; absent en 2026 : Hoops Rumors), Wemby 1 (1re équipe 2026, « first All-NBA selection » : News 4 San Antonio + Hoops Rumors). Draft : Wemby n°1 en 2023 (NBA.com + olympics.com), Gobert n°27 en 2013 par Denver, échangé le soir même à Utah (RealGM + Wikiwand). JO : Gobert 2 médailles d'argent, Tokyo 2020 et Paris 2024 (Wikiwand + RealGM « 2x Silver Medalist » + olympics.com « 2 argent »), Wemby 1 (argent Paris 2024 : olympics.com + NPR). Record en un match : Wemby 52 le 4 nov. 2026 vs Dallas (NBA.com + theScore ; 50 le 22 nov. « two points short of his career high » : NBA.com ; 39 le 16 déc. : ClutchPoints), Gobert 35 (22 mars 2017 vs Knicks et avr. 2025 vs Nets : StatMuse + CBS). Écartés : rebonds par match (Gobert 11,6-11,7 vs Wemby 11,2 en hausse, 12,5 cette saison : trop serré et mouvant), contres par match (redondant), paniers à 3 pts (0 pour Gobert : moqueur), adresse au tir (sources à ±0,1 et Wemby en hausse), All-Defensive (décomptes différents selon les sources), titres (0-0)."
+  }
+}
