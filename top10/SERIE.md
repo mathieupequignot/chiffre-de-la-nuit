@@ -128,6 +128,28 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 27 (EN ATTENTE) — Ja Morant, 2e épisode — prévu le mer. 23 déc. 2026, 12:30, NON programmé
+- **Blocage (dim. 20/12)** : aperçu top10.yml en échec, **quota ElevenLabs épuisé** (401 quota_exceeded : 192 crédits
+  restants, 298 demandés pour un seul segment). Rien n'est programmé ; Mathieu prévenu par notification. Le JSON
+  `top10/episodes/morant_2.json` est prêt et vérifié (139 mots) : **la prochaine tâche le rend et le programme** sur le
+  prochain créneau libre dès que le quota est rétabli (puis cocher, compléter ce bloc, supprimer docs/proto).
+- Choix : stock toujours épuisé → **Morant 2** (option prévue au carnet de Curry 2 ; Morant 1 = 139 likes, record).
+  Équipe vérifiée : **Trail Blazers** (ESPN, 16-11 ; expulsé avec Jokić après une échauffourée cette semaine → non
+  utilisé, règle 3). Créneau : lun. 21/12 trop proche, mar. 22/12 pris (Curry 2) → **mer. 23/12**. `color` Blazers.
+- Faits : savait à peine dunker (≈ 1 sur 25) avant l'été de sa terminale (NBA.com, Complex) ; coéquipier AAU de Zion
+  (South Carolina Hornets, 2014) puis Zion n°1 / Ja n°2 de la draft 2019 (NBA.com, 12up, ESPN) ; rookie, 27/10/2019 :
+  panier égalisateur, contre sur Kyrie au buzzer, passe décisive pour Crowder au buzzer de la prolongation, 134-133
+  (NBC Sports, CBS/AP) ; ROY 2020 avec 99 votes de 1re place sur 100, le seul autre à Zion (ESPN, NBA.com, NBC Sports) ;
+  n°1 : refuse de taper dans la main d'un petit fan en maillot de Steph Curry (11/01/2022), « disrespectful », le club
+  lance un échange de maillots et Ja lui dédicace un maillot Morant le 28/03/2022 (ESPN, Yahoo, Audacy). Lien avec Curry 2
+  (la veille). Écartés : pierre-feuille-ciseaux pour ses chaussures (SI seul), « starstruck » par Kyrie (Audacy seul),
+  chaussures Kobe offertes puis regrettées (BroBible seul).
+- Améliorations : aucune nouvelle variable (7e mesure, bilan du labo le 23/12) : « Réponds en 1 mot : Ja ou Zion ? » +
+  accroche cliffhanger. Tendances : Virlo listicles toujours au 19/11, Revid 19/12 sans détail basket → rien de neuf.
+- Stats Instagram (20 déc. ~14:15, 479 abonnés) : Wemby 3 **25 / 2** (1 j), Maxey 24 / 0, Towns 34 / 1, Mitchell 39 / 0 ;
+  duels Wemby-Giannis 76 / 6, Luka-LeBron 35 / 1 ; action Jordan 1989 25 / 0 (3 h) ; chiffre Dončić 48, Flagg 35.
+  → « Réponds en 1 mot » : 3 commentaires sur 5 épisodes mesurés (Towns 1, Wemby 3 2).
+- Photos : stock épuisé ; la tâche du lun. 21/12 doit envoyer la relance (nouvelle semaine).
 ### Épisode 26 — Stephen Curry, 2e épisode (« 5 nouveaux trucs fous sur Curry ») — programmé le mar. 22 déc. 2026, 12:30
 - Choix du joueur : **stock toujours épuisé** (aucune nouvelle photo dans top10/assets/). Option prévue au carnet de
   Dončić 2 (2e épisode de Morant, Curry ou LeBron) → **Curry** : d'actu (retour à l'entraînement après blessure, ABC7 ;
