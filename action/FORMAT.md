@@ -88,7 +88,8 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 - [x] Derek Fisher, le tir à 0,4 seconde, demi-finale de conférence 2004 (Spurs) — mer. 16 déc. 2026
 - [x] Reggie Miller, 8 points en 9 secondes au Madison Square Garden, 1995 — jeu. 17 déc. 2026
 - [x] Michael Jordan, « The Shot » sur Craig Ehlo, 1989 — dim. 20 déc. 2026
-- [ ] Robert Horry, le 3 points au buzzer contre Sacramento, finale de conférence 2002 match 4
+- [ ] Robert Horry, le 3 points au buzzer contre Sacramento, finale de conférence 2002 match 4 — **épisode prêt
+  (action/episodes/horry_2002.json), NON programmé** : quota ElevenLabs épuisé le 21 déc. (voir carnet)
 - [ ] Tracy McGrady, 13 points en 33 secondes contre les Spurs, 2004
 - [ ] Larry Bird, l'interception contre les Pistons, finale de conférence 1987 match 5
 - [ ] Magic Johnson, le « junior sky hook », finale 1987 match 4
@@ -97,6 +98,43 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Épisode 11 — Robert Horry 2002 (le 3 points au buzzer contre Sacramento) — PRÊT, NON PROGRAMMÉ (créneau visé : mer. 23 déc. 2026, 20:00)
+- **Blocage (21 déc.)** : l'aperçu avec voix (action.yml) a échoué — ElevenLabs « quota_exceeded » (10 crédits restants,
+  353 nécessaires). Rien n'a été programmé. À faire une fois le quota rechargé : action.yml avec
+  `episode=action/episodes/horry_2002.json` (aperçu, vérifier durée 38–52 s, puis `git rm -r docs/proto`), puis avec
+  `queue_at` sur le prochain créneau libre ; cocher alors la ligne du programme.
+- Faits : 26 mai 2002, match 4 de la finale de l'Ouest à Los Angeles (Lakers Nation, NBA.com Lakers « on this day », AP
+  « Sunday ») ; Sacramento mène 2-1, une défaite = 1-3 (AP via LJWorld/News On 6, Lakers Nation, Yahoo/Sporting News) ;
+  Lakers menés de 24 points (AP, NBA.com, Wikipedia Horry) ; 99-97 pour les Kings après un lancer franc sur deux de
+  Divac (AP, NBA.com, Yahoo, Wikipedia, SLAM) ; Kobe attaque face à Christie et rate (AP, NBA.com, Grantland, SLAM) ; Shaq
+  rate la reprise (AP, NBA.com, Grantland, Wikipedia, SLAM) ; Divac tape le ballon loin du panier (AP, NBA.com, SLAM,
+  Wikipedia « in an attempt to run out the clock », Yahoo « to stop a put-back ») ; Horry seul derrière la ligne, face
+  au panier (NBA.com « top of the key », AP « straightaway », SLAM « dead-center », Yahoo « open just beyond ») ; Webber
+  se jette sur lui (NBA.com « sprinted », Lakers Nation « over the reach of Webber ») ; 3 points au buzzer, 100-99
+  (toutes) ; 2-2 ; les Lakers gagnent le match 7 en prolongation à Sacramento (Grantland, NBA.com saison 2001-02, SLAM)
+  puis balaient les Nets 4-0 (NBA.com saison 2001-02 + SLAM) : 3e titre de suite (NBA.com Lakers « three-peat », SLAM,
+  Lakers Nation) ; Horry, 7 titres NBA (Wikipedia + Fox Sports) ; Divac parle de chance (AP « Just a lucky shot » +
+  SLAM « dismissed the shot as pure luck »).
+  Écartés : chrono exact (11,8 s AP/Wikipedia/Yahoo, 11,3 s SLAM, 11 s NBA.com) → voix « onze secondes », pas de
+  `clock` avant le 0:00.0 du buzzer ; tir de Kobe contré ou simplement raté (Grantland vs NBA.com/SLAM) → « raté » ;
+  remise en jeu de Shaq pour Horry puis Kobe (SLAM seul) ; « I wanted the three all the way » (AP seul) ; citation de
+  Webber « pas de la chance » (SLAM seul) ; 61 victoires des Kings (Grantland seul) ; surnom « Big Shot Bob/Rob »
+  (graphies différentes) ; numéros (8, 34, 5, 21, 4 : légende Lakers Nation + notoriété) ; couleurs (Lakers en or à
+  domicile, Kings en violet — non vérifiés noir sur blanc).
+- Mise en scène : quatre « gestes » au même panier sans `cut` (Kobe → Shaq → tape de Divac → Horry) ; le ballon reste
+  en l'air de scène en scène (tape de Divac, rebond au sol pendant « Et là… regarde bien Robert Horry », réception) ;
+  tir filmé de profil depuis la droite (Horry à gauche, Webber entre lui et le cercle), arc abaissé (`apex` 3) pour ne
+  pas passer sous le score ; raquette bleue (`paint`) pour détacher l'or et le violet. Replay vu de haut, 4 étapes
+  (KOBE : RATÉ / SHAQ : RATÉ / DIVAC TAPE / HORRY). Miniature à mi-saut, ballon au-dessus de Horry et Webber.
+- Amélioration testée : question de débat appuyée sur la citation du perdant (« Divac a parlé d'un tir chanceux. Il
+  avait raison : oui ou non ? ») — même mécanique nominative que Fisher (2 commentaires) ; et un enjeu « 2-1 / 1-3 »
+  posé dès la 2e scène.
+- Voix : 151 mots (13 scènes) — durée réelle inconnue tant que l'aperçu n'a pas tourné.
+- Résultats (Instagram, relevé du 21 déc.) : Jordan 1989 = **28 likes, 0 commentaire** en un jour (dim. 12:30) ;
+  Fisher 2004 = 49/2 ; Reggie Miller 1995 = 4/0 ; Vince Carter 2000 = 41/1. À côté : duels Wemby–Giannis **77/6** et
+  Luka–LeBron 40/1, Jokic–Embiid 25/2 ; « 5 trucs fous » 24–34 ; chiffre de la nuit 19–48 ; drills 0–37. Les duels
+  reprennent la tête et restent les seuls à faire commenter ; les « action » oscillent (Fisher 49, Jordan 28 à J+1).
+  Vues toujours indisponibles (permission insights refusée).
 ### Épisode 10 — Michael Jordan 1989 (« The Shot » sur Craig Ehlo) — programmé le dim. 20 déc. 2026, 12:30
 - Faits : 7 mai 1989, match 5 décisif (série au meilleur des 5, 2-2) à Richfield, près de Cleveland (Wikipedia, NBA.com
   Bulls, NBA.com top moments) ; Cleveland 57 victoires, Chicago 47 (Wikipedia + NBA.com) ; Cavs 6-0 contre les Bulls en
