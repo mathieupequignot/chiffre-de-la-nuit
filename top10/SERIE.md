@@ -128,6 +128,21 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Tâche du lun. 21 déc. 2026 — toujours bloqué (ElevenLabs), rien de programmé
+- Relance de l'aperçu de `morant_2.json` (top10.yml) : **à nouveau en échec, quota ElevenLabs épuisé** (401
+  quota_exceeded : **10 crédits restants** sur 33 007, 298 demandés pour un segment). Mer. 23/12 reste donc **sans
+  épisode** ; Mathieu prévenu par notification. Aucun nouvel épisode écrit (Morant 2 est prêt, inutile d'en empiler un
+  autre tant que la voix ne marche pas). **Prochaine tâche** : relancer d'abord l'aperçu de Morant 2 ; s'il passe, le
+  programmer sur le prochain créneau libre (ven. 25/12 si mer. 23/12 est trop proche) et compléter le bloc 27.
+- Stats Instagram (21 déc. ~13:15, 480 abonnés) : **Dončić 2 = 20 / 4 en ~2 h** (record de commentaires de la série
+  depuis Dončić 1 ; « Réponds en 1 mot : Luka ou Shai ? ») ; Wemby 3 25 / 2, Maxey 24 / 0, Towns 34 / 1 ; duels
+  Wemby-Giannis 77 / 6, Luka-LeBron 40 / 1, Jokić-Embiid 25 / 2 ; action Jordan 1989 28 / 0, Fisher 0,4 s 49 / 2 ;
+  chiffre Dončić 48, Flagg 35, Giannis 33 ; drill Mikan 37. → « Réponds en 1 mot » : 7 commentaires sur 6 épisodes
+  mesurés, dont 6 sur les 2 derniers (Wemby 3, Dončić 2) : la formule prend, à garder.
+- Tendances : Virlo listicles sport toujours au 19/11 ; Virvid (mars 2026) : listicle 30–50 s, hook dans les 2 premières
+  secondes → gabarit conforme, rien à changer.
+- **Alerte photos envoyée à Mathieu le 21/12** (notification, nouvelle semaine) : stock épuisé ; proposition Jordan,
+  Kobe, Shaq, Iverson, Magic, Bird, Dirk, Tony Parker, Kawhi Leonard, Anthony Davis. Ne pas relancer avant le lun. 28/12.
 ### Épisode 27 (EN ATTENTE) — Ja Morant, 2e épisode — prévu le mer. 23 déc. 2026, 12:30, NON programmé
 - **Blocage (dim. 20/12)** : aperçu top10.yml en échec, **quota ElevenLabs épuisé** (401 quota_exceeded : 192 crédits
   restants, 298 demandés pour un seul segment). Rien n'est programmé ; Mathieu prévenu par notification. Le JSON
