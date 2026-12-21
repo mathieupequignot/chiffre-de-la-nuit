@@ -1,0 +1,1694 @@
+{
+ "file": "action_horry_2002",
+ "title": "Le tir de Robert Horry au buzzer contre Sacramento (finale de l'Ouest 2002, match 4)",
+ "teams": {
+  "A": {
+   "code": "LAL",
+   "color": [
+    253,
+    185,
+    39
+   ],
+   "num": [
+    85,
+    37,
+    130
+   ],
+   "shorts": [
+    240,
+    172,
+    30
+   ]
+  },
+  "B": {
+   "code": "SAC",
+   "color": [
+    91,
+    43,
+    130
+   ],
+   "num": [
+    255,
+    255,
+    255
+   ],
+   "shorts": [
+    70,
+    32,
+    100
+   ]
+  }
+ },
+ "floor_text": "FINALE DE L'OUEST 2002",
+ "paint": [
+  30,
+  100,
+  160
+ ],
+ "players": {
+  "kobe": {
+   "team": "A",
+   "num": "8",
+   "label": "KOBE",
+   "pos": [
+    10,
+    27
+   ]
+  },
+  "shaq": {
+   "team": "A",
+   "num": "34",
+   "label": "SHAQ",
+   "height": 7.1,
+   "pos": [
+    -6,
+    9
+   ]
+  },
+  "horry": {
+   "team": "A",
+   "num": "5",
+   "label": "HORRY",
+   "pos": [
+    -10,
+    26
+   ]
+  },
+  "l4": {
+   "team": "A",
+   "pos": [
+    -22,
+    4
+   ]
+  },
+  "l5": {
+   "team": "A",
+   "pos": [
+    22,
+    5
+   ]
+  },
+  "christie": {
+   "team": "B",
+   "label": "CHRISTIE",
+   "pos": [
+    8.5,
+    24
+   ]
+  },
+  "divac": {
+   "team": "B",
+   "num": "21",
+   "label": "DIVAC",
+   "height": 7.0,
+   "pos": [
+    -3.5,
+    7
+   ]
+  },
+  "webber": {
+   "team": "B",
+   "num": "4",
+   "label": "WEBBER",
+   "height": 6.9,
+   "pos": [
+    -8,
+    19
+   ]
+  },
+  "k4": {
+   "team": "B",
+   "pos": [
+    -19,
+    8
+   ]
+  },
+  "k5": {
+   "team": "B",
+   "pos": [
+    18,
+    9
+   ]
+  }
+ },
+ "scenes": [
+  {
+   "cue": "H",
+   "small": "IL RESTE 11 SECONDES",
+   "big": "MENÉS DE 2",
+   "color": "yellow",
+   "voice": "[excited] Onze secondes. Les Lakers, doubles champions en titre, sont menés de deux points.",
+   "score": [
+    97,
+    99
+   ],
+   "cam": {
+    "from": [
+     [
+      30,
+      64,
+      40
+     ],
+     [
+      4,
+      18,
+      0
+     ],
+     1300
+    ],
+    "to": [
+     [
+      24,
+      58,
+      34
+     ],
+     [
+      4,
+      18,
+      2
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "kobe"
+   ],
+   "glow": [
+    "kobe"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kobe"
+    }
+   ]
+  },
+  {
+   "cue": "CTX",
+   "small": "MAI 2002 · FINALE DE L'OUEST",
+   "big": "KINGS 2–1",
+   "color": "silver",
+   "voice": "Mai 2002, finale de l'Ouest. Sacramento mène deux victoires à une.",
+   "score": [
+    97,
+    99
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      70,
+      46
+     ],
+     [
+      0,
+      15,
+      0
+     ],
+     1500
+    ],
+    "to": [
+     [
+      10,
+      66,
+      42
+     ],
+     [
+      2,
+      15,
+      0
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "kobe",
+    "shaq",
+    "horry",
+    "divac",
+    "webber"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kobe"
+    }
+   ]
+  },
+  {
+   "cue": "BACK",
+   "small": "DANS CE MATCH, ILS ONT ÉTÉ MENÉS DE",
+   "big": "24 POINTS",
+   "color": "red",
+   "voice": "Ils ont été menés de vingt-quatre points. Ils sont revenus… à deux points.",
+   "score": [
+    97,
+    99
+   ],
+   "cam": {
+    "from": [
+     [
+      -26,
+      66,
+      66
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1100
+    ],
+    "to": [
+     [
+      24,
+      66,
+      66
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1100
+    ]
+   },
+   "labels": [
+    "kobe"
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kobe"
+    }
+   ]
+  },
+  {
+   "cue": "KOBE",
+   "small": "KOBE ATTAQUE LE CERCLE…",
+   "big": "RATÉ !",
+   "color": "red",
+   "voice": "Kobe Bryant attaque le cercle… raté !",
+   "score": [
+    97,
+    99
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      26,
+      44,
+      24
+     ],
+     [
+      3,
+      12,
+      4
+     ],
+     1350
+    ],
+    "to": [
+     [
+      22,
+      36,
+      18
+     ],
+     [
+      2,
+      9,
+      5
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "kobe",
+    "christie",
+    "shaq",
+    "divac"
+   ],
+   "moves": {
+    "kobe": {
+     "to": [
+      3.5,
+      9
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "christie": {
+     "to": [
+      4.5,
+      11
+     ],
+     "p": [
+      0.02,
+      0.52
+     ]
+    },
+    "webber": {
+     "to": [
+      -2.5,
+      13
+     ],
+     "p": [
+      0.1,
+      0.6
+     ]
+    },
+    "horry": {
+     "to": [
+      0,
+      30.5
+     ],
+     "p": [
+      0.1,
+      0.9
+     ]
+    },
+    "shaq": {
+     "to": [
+      -3,
+      7.5
+     ],
+     "p": [
+      0.3,
+      0.9
+     ]
+    },
+    "divac": {
+     "to": [
+      -1.5,
+      6.5
+     ],
+     "p": [
+      0.3,
+      0.9
+     ]
+    }
+   },
+   "jumps": {
+    "kobe": [
+     0.5,
+     0.75,
+     2.6
+    ],
+    "divac": [
+     0.52,
+     0.74,
+     2.0
+    ]
+   },
+   "arms": {
+    "kobe": [
+     0.48,
+     0.72
+    ],
+    "divac": [
+     0.52,
+     0.74
+    ]
+   },
+   "rim_shake": [
+    0.8,
+    0.92
+   ],
+   "sfx": [
+    [
+     "clang",
+     0.8
+    ]
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kobe",
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "kobe",
+     "h": 8.5,
+     "p": [
+      0.5,
+      0.6
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "kobe",
+     "hf": 9.5,
+     "result": "miss",
+     "apex": 3,
+     "p": [
+      0.6,
+      0.8
+     ]
+    },
+    {
+     "do": "arc",
+     "from": [
+      -0.6,
+      5.25,
+      10.6
+     ],
+     "to": [
+      -2,
+      6.5,
+      11
+     ],
+     "apex": 1.5,
+     "p": [
+      0.8,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "SHAQ",
+   "small": "SHAQ REPREND…",
+   "big": "RATÉ AUSSI !",
+   "color": "red",
+   "voice": "Shaq reprend sous le panier… raté aussi !",
+   "score": [
+    97,
+    99
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      14,
+      28,
+      14
+     ],
+     [
+      -1,
+      7,
+      7
+     ],
+     1400
+    ],
+    "to": [
+     [
+      16,
+      26,
+      13
+     ],
+     [
+      -1,
+      7,
+      7.5
+     ],
+     1450
+    ]
+   },
+   "labels": [
+    "shaq",
+    "divac"
+   ],
+   "focus": [
+    "shaq",
+    "divac",
+    "kobe",
+    "webber"
+   ],
+   "jumps": {
+    "shaq": [
+     0.05,
+     0.55,
+     2.4
+    ],
+    "divac": [
+     0.1,
+     0.55,
+     2.2
+    ]
+   },
+   "arms": {
+    "shaq": [
+     0.05,
+     0.55
+    ],
+    "divac": [
+     0.1,
+     0.6
+    ]
+   },
+   "rim_shake": [
+    0.6,
+    0.72
+   ],
+   "sfx": [
+    [
+     "clang",
+     0.6
+    ]
+   ],
+   "ball": [
+    {
+     "do": "arc",
+     "from": [
+      -2,
+      6.5,
+      11
+     ],
+     "to": "shaq",
+     "ht": 9.5,
+     "apex": 0.5,
+     "p": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "shaq",
+     "h": 9.5,
+     "p": [
+      0.2,
+      0.32
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "shaq",
+     "hf": 9.5,
+     "to": [
+      0.3,
+      5.0,
+      10.4
+     ],
+     "apex": 1.5,
+     "p": [
+      0.32,
+      0.6
+     ]
+    },
+    {
+     "do": "arc",
+     "from": [
+      0.3,
+      5.0,
+      10.4
+     ],
+     "to": [
+      -1.5,
+      7.5,
+      10.8
+     ],
+     "apex": 1.2,
+     "p": [
+      0.6,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "TAP",
+   "small": "VLADE DIVAC",
+   "big": "ÉLOIGNE LE BALLON",
+   "color": "white",
+   "voice": "Alors Vlade Divac tape le ballon loin du panier, pour que personne ne le reprenne.",
+   "score": [
+    97,
+    99
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -16,
+      30,
+      14
+     ],
+     [
+      -1,
+      9,
+      7
+     ],
+     1400
+    ],
+    "to": [
+     [
+      -18,
+      34,
+      16
+     ],
+     [
+      -1,
+      12,
+      6
+     ],
+     1400
+    ]
+   },
+   "labels": [
+    "divac",
+    "shaq"
+   ],
+   "focus": [
+    "divac",
+    "shaq"
+   ],
+   "glow": [
+    "divac"
+   ],
+   "jumps": {
+    "divac": [
+     0.05,
+     0.4,
+     2.6
+    ],
+    "shaq": [
+     0.08,
+     0.38,
+     1.8
+    ]
+   },
+   "arms": {
+    "divac": [
+     0.05,
+     0.42
+    ],
+    "shaq": [
+     0.08,
+     0.38
+    ]
+   },
+   "ball": [
+    {
+     "do": "arc",
+     "from": [
+      -1.5,
+      7.5,
+      10.8
+     ],
+     "to": "divac",
+     "ht": 10.5,
+     "apex": 0.4,
+     "p": [
+      0,
+      0.22
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "divac",
+     "hf": 10.5,
+     "to": [
+      0,
+      17,
+      5
+     ],
+     "apex": 2,
+     "p": [
+      0.22,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "LOOK",
+   "small": "ET LÀ…",
+   "big": "REGARDE HORRY",
+   "color": "yellow",
+   "voice": "Et là… regarde bien Robert Horry.",
+   "score": [
+    97,
+    99
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      -10,
+      46,
+      16
+     ],
+     [
+      0,
+      24,
+      5
+     ],
+     1350
+    ],
+    "to": [
+     [
+      -8,
+      44,
+      14
+     ],
+     [
+      0,
+      25,
+      5
+     ],
+     1550
+    ]
+   },
+   "labels": [
+    "horry"
+   ],
+   "focus": [
+    "horry",
+    "webber"
+   ],
+   "glow": [
+    "horry"
+   ],
+   "ball": [
+    {
+     "do": "arc",
+     "from": [
+      0,
+      17,
+      5
+     ],
+     "to": [
+      0,
+      22,
+      0.4
+     ],
+     "apex": 0.6,
+     "p": [
+      0,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "CATCH",
+   "small": "SEUL, DERRIÈRE LA LIGNE",
+   "big": "IL ATTRAPE",
+   "color": "white",
+   "voice": "Le ballon rebondit droit sur lui. Seul, derrière la ligne à trois points.",
+   "score": [
+    97,
+    99
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      0,
+      62,
+      30
+     ],
+     [
+      0,
+      20,
+      3
+     ],
+     1500
+    ],
+    "to": [
+     [
+      4,
+      56,
+      26
+     ],
+     [
+      0,
+      20,
+      3
+     ],
+     1500
+    ]
+   },
+   "labels": [
+    "horry",
+    "webber"
+   ],
+   "focus": [
+    "horry",
+    "webber"
+   ],
+   "glow": [
+    "horry"
+   ],
+   "moves": {
+    "webber": {
+     "to": [
+      0.8,
+      22
+     ],
+     "p": [
+      0.35,
+      1
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "arc",
+     "from": [
+      0,
+      22,
+      0.4
+     ],
+     "to": "horry",
+     "ht": 5,
+     "apex": 2.5,
+     "p": [
+      0,
+      0.4
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "horry",
+     "h": 5,
+     "p": [
+      0.4,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "SHOT",
+   "small": "WEBBER SE JETTE…",
+   "big": "IL TIRE !",
+   "color": "white",
+   "voice": "Chris Webber se jette sur lui… Horry tire au buzzer.",
+   "score": [
+    97,
+    99
+   ],
+   "slowmo": true,
+   "sfx": [
+    [
+     "heartbeat"
+    ]
+   ],
+   "chip": "RECONSTITUTION SIMPLIFIÉE",
+   "cam": {
+    "from": [
+     [
+      23,
+      30,
+      9
+     ],
+     [
+      0,
+      26.5,
+      8.8
+     ],
+     1250
+    ],
+    "to": [
+     [
+      22,
+      29,
+      9
+     ],
+     [
+      0,
+      26,
+      8.8
+     ],
+     1300
+    ]
+   },
+   "labels": [
+    "horry",
+    "webber"
+   ],
+   "focus": [
+    "horry",
+    "webber"
+   ],
+   "moves": {
+    "webber": {
+     "to": [
+      0.5,
+      27
+     ],
+     "p": [
+      0,
+      0.4
+     ]
+    }
+   },
+   "jumps": {
+    "horry": [
+     0.2,
+     0.75,
+     2.0
+    ],
+    "webber": [
+     0.35,
+     0.8,
+     2.6
+    ]
+   },
+   "arms": {
+    "horry": [
+     0.2,
+     0.6
+    ],
+    "webber": [
+     0.35,
+     0.85
+    ]
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "horry",
+     "h": 8.0,
+     "p": [
+      0,
+      0.45
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "horry",
+     "hf": 9.5,
+     "result": "make",
+     "apex": 3,
+     "p": [
+      0.45,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "IN",
+   "small": "DEDANS ! AU BUZZER",
+   "big": "100 – 99",
+   "color": "green",
+   "voice": "[excited] Dedans ! Cent à quatre-vingt-dix-neuf !",
+   "score": [
+    100,
+    99
+   ],
+   "clock": "0:00.0",
+   "cam": {
+    "from": [
+     [
+      0,
+      24,
+      15
+     ],
+     [
+      0,
+      5.5,
+      9.5
+     ],
+     1600
+    ],
+    "to": [
+     [
+      0,
+      26,
+      16
+     ],
+     [
+      0,
+      6,
+      9
+     ],
+     1450
+    ]
+   },
+   "labels": false,
+   "cut": true,
+   "shake": true,
+   "flash": true,
+   "swish": true,
+   "sfx": [
+    [
+     "swish",
+     0
+    ],
+    [
+     "roar",
+     0.05
+    ]
+   ],
+   "moves": {
+    "shaq": {
+     "from": [
+      -9,
+      8
+     ],
+     "to": [
+      -9,
+      8
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "divac": {
+     "from": [
+      -6,
+      7
+     ],
+     "to": [
+      -6,
+      7
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "kobe": {
+     "from": [
+      8,
+      8
+     ],
+     "to": [
+      8,
+      8
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "christie": {
+     "from": [
+      10,
+      10
+     ],
+     "to": [
+      10,
+      10
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "through",
+     "p": [
+      0,
+      0.35
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0,
+      5.25,
+      2
+     ],
+     "p": [
+      0.35,
+      0.5
+     ]
+    },
+    {
+     "do": "at",
+     "at": [
+      0.8,
+      6.5,
+      0.8
+     ],
+     "p": [
+      0.5,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WHY",
+   "small": "PAS UN HASARD",
+   "big": "7 TITRES NBA",
+   "color": "yellow",
+   "voice": "Pas un hasard : Horry finira sa carrière avec sept titres NBA.",
+   "score": [
+    100,
+    99
+   ],
+   "chip": "REPLAY · RECONSTITUTION",
+   "cam": {
+    "from": [
+     [
+      0,
+      48,
+      64
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1150
+    ],
+    "to": [
+     [
+      0,
+      46,
+      62
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1170
+    ]
+   },
+   "labels": [
+    "kobe",
+    "shaq",
+    "divac",
+    "horry"
+   ],
+   "moves": {
+    "kobe": {
+     "from": [
+      10,
+      27
+     ],
+     "to": [
+      3.5,
+      9
+     ],
+     "p": [
+      0,
+      0.25
+     ]
+    },
+    "shaq": {
+     "from": [
+      -3,
+      7.5
+     ],
+     "to": [
+      -3,
+      7.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "divac": {
+     "from": [
+      -1.5,
+      6.5
+     ],
+     "to": [
+      -1.5,
+      6.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "christie": {
+     "from": [
+      4.5,
+      11
+     ],
+     "to": [
+      4.5,
+      11
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    },
+    "webber": {
+     "from": [
+      -2.5,
+      13
+     ],
+     "to": [
+      0.5,
+      27
+     ],
+     "p": [
+      0.55,
+      0.8
+     ]
+    },
+    "horry": {
+     "from": [
+      0,
+      30.5
+     ],
+     "to": [
+      0,
+      30.5
+     ],
+     "p": [
+      0,
+      0.001
+     ]
+    }
+   },
+   "paths": [
+    {
+     "pts": [
+      [
+       10,
+       27
+      ],
+      [
+       3.5,
+       9
+      ]
+     ],
+     "color": "yellow",
+     "p": [
+      0,
+      0.25
+     ]
+    },
+    {
+     "pts": [
+      [
+       -1.5,
+       6.5
+      ],
+      [
+       0,
+       30.5
+      ]
+     ],
+     "color": "white",
+     "p": [
+      0.45,
+      0.65
+     ]
+    }
+   ],
+   "steps": [
+    [
+     0.02,
+     "1 · KOBE : RATÉ",
+     [
+      10,
+      22,
+      6
+     ]
+    ],
+    [
+     0.25,
+     "2 · SHAQ : RATÉ",
+     [
+      -12,
+      10,
+      8
+     ]
+    ],
+    [
+     0.45,
+     "3 · DIVAC TAPE",
+     [
+      9,
+      6,
+      8
+     ]
+    ],
+    [
+     0.66,
+     "4 · HORRY",
+     [
+      -9,
+      30,
+      4
+     ]
+    ]
+   ],
+   "ball": [
+    {
+     "do": "dribble",
+     "who": "kobe",
+     "p": [
+      0,
+      0.2
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "kobe",
+     "result": "miss",
+     "apex": 3,
+     "p": [
+      0.2,
+      0.28
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "rim",
+     "to": "shaq",
+     "ht": 9.5,
+     "apex": 1,
+     "p": [
+      0.28,
+      0.34
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "shaq",
+     "hf": 9.5,
+     "to": "rim",
+     "apex": 1,
+     "p": [
+      0.34,
+      0.41
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "rim",
+     "to": "divac",
+     "ht": 10.5,
+     "apex": 0.5,
+     "p": [
+      0.41,
+      0.47
+     ]
+    },
+    {
+     "do": "arc",
+     "from": "divac",
+     "hf": 10.5,
+     "to": "horry",
+     "ht": 5,
+     "apex": 4,
+     "p": [
+      0.47,
+      0.66
+     ]
+    },
+    {
+     "do": "hold",
+     "who": "horry",
+     "h": 8,
+     "p": [
+      0.66,
+      0.7
+     ]
+    },
+    {
+     "do": "shot",
+     "who": "horry",
+     "result": "make",
+     "apex": 6,
+     "p": [
+      0.7,
+      0.95
+     ]
+    },
+    {
+     "do": "through",
+     "p": [
+      0.95,
+      1
+     ]
+    }
+   ]
+  },
+  {
+   "cue": "WIN",
+   "small": "MATCH 7 EN PROLONGATION, PUIS LES NETS",
+   "big": "3E TITRE DE SUITE",
+   "color": "green",
+   "voice": "Deux partout. Les Lakers gagnent le match sept en prolongation, puis balaient les Nets. Troisième titre de suite !",
+   "score": [
+    100,
+    99
+   ],
+   "clock": "FINAL",
+   "labels": [
+    "horry"
+   ],
+   "celebrate": [
+    "horry",
+    "kobe",
+    "shaq",
+    "l4",
+    "l5"
+   ],
+   "confetti": true,
+   "sfx": [
+    [
+     "chord",
+     0.1
+    ],
+    [
+     "roar",
+     0.4
+    ]
+   ],
+   "cam": {
+    "from": [
+     [
+      0,
+      60,
+      26
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ],
+    "to": [
+     [
+      12,
+      56,
+      30
+     ],
+     [
+      0,
+      26,
+      4
+     ],
+     1300
+    ]
+   },
+   "moves": {
+    "horry": {
+     "to": [
+      0,
+      30
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "kobe": {
+     "to": [
+      -4,
+      32
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "shaq": {
+     "to": [
+      4,
+      33
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "l4": {
+     "to": [
+      -7,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "l5": {
+     "to": [
+      7,
+      35
+     ],
+     "p": [
+      0,
+      0.5
+     ]
+    },
+    "christie": {
+     "to": [
+      16,
+      12
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "divac": {
+     "to": [
+      -4,
+      6
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "webber": {
+     "to": [
+      -16,
+      14
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "k4": {
+     "to": [
+      -20,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    },
+    "k5": {
+     "to": [
+      20,
+      22
+     ],
+     "p": [
+      0,
+      0.6
+     ]
+    }
+   },
+   "ball": [
+    {
+     "do": "hold",
+     "who": "horry",
+     "h": 9
+    }
+   ]
+  },
+  {
+   "cue": "E",
+   "small": "DIVAC : « UN TIR CHANCEUX »",
+   "big": "OUI OU NON ?",
+   "color": "yellow",
+   "voice": "[excited] Divac a parlé d'un tir chanceux. Il avait raison : oui ou non ? Dis-le en commentaire !",
+   "score": [
+    100,
+    99
+   ],
+   "cam": {
+    "from": [
+     [
+      -20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ],
+    "to": [
+     [
+      20,
+      70,
+      46
+     ],
+     [
+      0,
+      18,
+      0
+     ],
+     1350
+    ]
+   },
+   "labels": [
+    "horry",
+    "divac"
+   ]
+  }
+ ],
+ "cover": {
+  "scene": "SHOT",
+  "p": 0.5,
+  "lines": [
+   "LE TIR QUI A",
+   "TOUT CHANGÉ"
+  ],
+  "band": "2002 · 100-99 AU BUZZER"
+ },
+ "caption": "Il reste 11 secondes, les Lakers sont menés de 2… Kobe rate, Shaq rate, et Vlade Divac tape le ballon… droit sur Robert Horry 😳 Lakers – Kings, finale de l'Ouest 2002 🏀\nDivac a parlé d'un tir chanceux. Il avait raison : oui ou non ? Réponds en 1 mot 👇",
+ "yt_title": "Robert Horry au buzzer contre les Kings (2002) : le tir qui a tout changé 😳",
+ "hashtags": [
+  "#NBA",
+  "#RobertHorry",
+  "#Lakers",
+  "#Kings",
+  "#Kobe",
+  "#Shaq",
+  "#NBAPlayoffs",
+  "#basketball",
+  "#NBAFrance",
+  "#basket",
+  "#pourtoi",
+  "#fyp"
+ ],
+ "source_names": [
+  "AP (Lawrence Journal-World, News On 6)",
+  "NBA.com (Lakers, on this day)",
+  "Wikipedia (Robert Horry)",
+  "SLAM",
+  "Lakers Nation",
+  "Sporting News via Yahoo",
+  "Grantland (oral history)",
+  "NBA.com (saison 2001-02)",
+  "Fox Sports"
+ ],
+ "sources": [
+  "https://www2.ljworld.com/news/2002/may/27/lakers_rally_to/",
+  "https://www.newson6.com/story/5e3682af2f69d76f62097536/lakers-100-kings-99",
+  "https://www.nba.com/lakers/features/on-this-day-robert-horry-big-shot-vs-sacramento-5-26-22",
+  "https://en.wikipedia.org/wiki/Robert_Horry",
+  "https://www.slamonline.com/nba/decades-best-playoff-shot/",
+  "https://lakersnation.com/throwback-thursday-robert-horry-saves-the-lakers-season",
+  "https://sports.yahoo.com/date-robert-horry-delivers-painful-160018830.html",
+  "https://grantland.com/features/2002-western-conference-oral-history-los-angeles-lakers-sacramento-kings/",
+  "https://www.nba.com/news/history-season-review-2001-02",
+  "https://www.foxsports.com/stories/nba/tom-brady-robert-horry-respect-seven-championships-super-bowl"
+ ]
+}
