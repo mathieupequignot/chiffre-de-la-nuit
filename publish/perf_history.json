@@ -896,5 +896,35 @@
   "vues": {
    "youtube": 9
   }
+ },
+ "chiffre_2026-12-21": {
+  "date": "2026-12-21",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "Giannis Antetokounmpo : 33 pts, 10 reb, 6 pd cette nuit",
+  "accroche": "Le meilleur joueur de la nuit, c'est Antetokounmpo ! 🤯",
+  "vues": {
+   "youtube": 0
+  }
+ },
+ "top5_5_trucs_fous_doncic_2": {
+  "date": "2026-12-21",
+  "heure": "12:30",
+  "format": "5 trucs fous",
+  "titre": "5 nouveaux trucs fous sur Luka Doncic",
+  "accroche": "5 nouveaux trucs fous sur Luka Doncic 🤯 Le n°1 va te faire rire 🍺😂",
+  "vues": {
+   "youtube": 759
+  }
+ },
+ "duel_duel_sga_jokic": {
+  "date": "2026-12-21",
+  "heure": "20:00",
+  "format": "Duel",
+  "titre": "SGA vs Jokić : 8 stats, qui gagne ? 🔥",
+  "accroche": "Shai ou Jokić ? 8 stats, face à face ⚡🃏 Deux champions, cinq trophées de MVP à eux deux… et le score final va faire débat 😳",
+  "vues": {
+   "youtube": 0
+  }
  }
 }
