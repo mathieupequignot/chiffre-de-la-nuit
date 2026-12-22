@@ -98,7 +98,16 @@ Critère : action ultra-connue, avec un vrai suspense et un geste lisible en rec
 Quand il reste moins de 5 actions non cochées, en ajouter (moments très connus, toutes époques).
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
-### Épisode 11 — Robert Horry 2002 (le 3 points au buzzer contre Sacramento) — PRÊT, NON PROGRAMMÉ (créneau visé : mer. 23 déc. 2026, 20:00)
+### Épisode 11 — Robert Horry 2002 (le 3 points au buzzer contre Sacramento) — PRÊT, NON PROGRAMMÉ (créneau visé : mer. 23 déc. puis jeu. 24 déc. 2026, 12:30)
+- **Toujours bloqué (22 déc.)** : nouvel essai de l'aperçu action.yml (run 51036173629) → ElevenLabs « quota_exceeded »
+  (10 crédits restants sur 33 007, 353 nécessaires) ; même erreur ce matin pour le chiffre de la nuit et l'exercice.
+  Rien de programmé pour le jeu. 24 déc. ; pas de nouvel épisode préparé (Horry reste le prochain, prêt à tourner dès
+  que le quota est rechargé). Mathieu prévenu par notification.
+- Résultats (Instagram, relevé du 22 déc.) : Jordan 1989 = **28 likes, 0 commentaire** à J+2 (inchangé) ; Fisher 2004 =
+  49/2 ; Reggie Miller 1995 = 4/0. À côté : « 5 trucs fous » Doncic 2 = **62/7** (record de commentaires du format),
+  Wemby 3 = 25/2 ; duels Wemby–Giannis 78/6, Luka–LeBron 41/1, SGA–Jokic 25/1 ; chiffre de la nuit 27–49 ; drills 0–38.
+  Les questions « Réponds en 1 mot : X ou Y ? » (duels, 5 trucs) font commenter, les « action » non : piste pour la
+  suite, une question de débat en « X ou Y » nominatif plutôt qu'en oui/non.
 - **Blocage (21 déc.)** : l'aperçu avec voix (action.yml) a échoué — ElevenLabs « quota_exceeded » (10 crédits restants,
   353 nécessaires). Rien n'a été programmé. À faire une fois le quota rechargé : action.yml avec
   `episode=action/episodes/horry_2002.json` (aperçu, vérifier durée 38–52 s, puis `git rm -r docs/proto`), puis avec
