@@ -866,5 +866,35 @@
   "vues": {
    "youtube": 1
   }
+ },
+ "chiffre_2026-12-20": {
+  "date": "2026-12-20",
+  "heure": "08:00",
+  "format": "Chiffre de la nuit",
+  "titre": "C. Flagg : 48 pts, 7 reb, 8 pd cette nuit",
+  "accroche": "Tu as vu ce que Flagg a fait cette nuit ? 🤯",
+  "vues": {
+   "youtube": 0
+  }
+ },
+ "action_jordan_1989": {
+  "date": "2026-12-20",
+  "heure": "12:30",
+  "format": "action",
+  "titre": "« The Shot » : Michael Jordan à la sirène sur Craig Ehlo (19",
+  "accroche": "Il reste 3 secondes, les Bulls sont menés d'un point… et Michael Jordan reste en l'air au-dessus de Craig Ehlo 😳 « The Shot », Cavaliers – Bulls, play",
+  "vues": {
+   "youtube": 889
+  }
+ },
+ "drill_mikan": {
+  "date": "2026-12-20",
+  "heure": "18:00",
+  "format": "Drill",
+  "titre": "Tu rates les lay-ups faciles ? Exercice basket : Mikan Drill",
+  "accroche": "Tu rates les lay-ups faciles ? 🏀 Mikan drill : main droite côté droit, main gauche côté gauche, ballon au-dessus des épaules. 👇",
+  "vues": {
+   "youtube": 9
+  }
  }
 }
