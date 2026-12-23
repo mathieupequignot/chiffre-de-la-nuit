@@ -119,7 +119,9 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
 Si un duel fait l'actualité ou est réclamé en commentaire, il peut passer devant.
 
 ## Carnet (le plus récent en haut)
-### Duel 25 (EN ATTENTE) — Wemby vs Gobert — visé le mar. 22 déc. puis le jeu. 24 déc. 2026, 20:00, NON programmé
+### Duel 25 (EN ATTENTE) — Wemby vs Gobert — visé le mar. 22, le jeu. 24 puis le ven. 25 déc. 2026, 20:00, NON programmé
+- **Toujours bloqué (mer. 23 déc., 15:50)** : aperçu top10.yml (run 51360842834) → ElevenLabs « quota_exceeded » (10 crédits restants sur 33 007,
+  334 demandés) ; même erreur pour le chiffre de la nuit à 15:49. Rien de programmé pour le ven. 25 déc. (ni le jeu. 24). Mathieu prévenu par notification.
 - **Toujours bloqué (mar. 22 déc., 15:50)** : nouvel aperçu top10.yml (run 51087152204) → ElevenLabs « quota_exceeded » (10 crédits restants
   sur 33 007, 334 demandés). Même erreur toute la journée pour le chiffre de la nuit, l'exercice et « L'action ». Le créneau du mar. 22 est passé sans duel ;
   rien de programmé pour le jeu. 24 déc. Pas de nouveau JSON préparé (Wemby-Gobert reste prêt, Tatum-Brown est le suivant). Mathieu prévenu par notification.
