@@ -65,6 +65,38 @@ reste dans ce journal et dans le résumé de la session ; notification télépho
   (terrain, pions, titres en deux lignes, mention « reconstitution simplifiée ») peut être amélioré, pas dégradé.
 
 ## Journal du labo (le plus récent en haut)
+### 23 déc. 2026 (mer.) — 9e passage
+**⚠️ Chaîne à l'arrêt (notifié à Mathieu) : quota de voix ElevenLabs épuisé** (401 quota_exceeded, 10 crédits restants sur 33 007 depuis le 21 déc.).
+**Dernière vidéo publiée : « 5 trucs » Curry 2, mar. 22 déc. 12:30.** Depuis : aucun chiffre (22 et 23 déc.), aucun duel (Wemby-Gobert prêt), aucun exercice
+(mar. 22 en échec), aucune action (Horry 2002 prêt), aucun « 5 trucs » (Morant 2 prêt). Le labo ne touche pas au compte ElevenLabs ; à régler par Mathieu
+(recharge / changement d'offre, ou date de renouvellement du quota). Les workflows d'exercice du mer. 23 ont bien sauté le jour (rythme 3/semaine OK).
+**Mesure.** Abonnés : Instagram **479–481** (+1 à +3 depuis le 20 déc.), YouTube **73** (+1), Facebook 1, TikTok non relevé.
+- **Instagram, médiane des likes, 17–23 déc. vs 3–16 déc.** (ig-stats du 23 déc. 21h45) : **duel 35,5 vs 27 (+31 %)** (Wemby-Giannis **78 / 6**, Luka-LeBron 41,
+  SGA-Jokić 30, Jokić-Embiid 25) ; **chiffre 35 vs 11** (Dončić 50, Giannis 38, Flagg 35, Jokić 27, Dončić 19) ; « 5 trucs » 25 (Dončić 2 **69 / 7**, Wemby 3 25,
+  Maxey 24, **Curry 2 5 / 1 en 34 h**) ; action 28 vs 38,5 (Fisher 50, Jordan 1989 28, Reggie Miller 4) ; exercice 2,5 vs 6,5 (4 / 0 / 1 puis **Mikan 38**, dim. 20,
+  1er exercice du rythme 3/semaine, tous réseaux).
+- **YouTube** : toujours peu fiable (chiffre 0 / 2 / 0 / 0, duels 0 / 1 / 0, exercices 8–12) mais action Jordan 1989 **889** et « 5 trucs » Dončić 2 **759** → exclu des verdicts.
+- Meilleures : duel Wemby-Giannis 78 / 6, « 5 trucs » Dončić 2 69 / 7, chiffre Dončić 50, action Fisher 50. Pires : exercices 0–4, Curry 2 5, Reggie Miller 4.
+  Effet joueur toujours dominant ; heures fixes.
+**Verdict.**
+1. *« 5 trucs » — appel au partage en DM* (bilan du jour) : **ANNULÉ**. 7 épisodes concernés (Brunson 22, Mitchell 39, Towns 35, Maxey 24, Wemby 3 25, Dončić 2 69,
+   Curry 2 5) : médiane **25 likes** contre **36,5** pour les 10 épisodes des 2 semaines d'avant (Durant → Trae), **−32 %**. Les commentaires viennent surtout de
+   « Réponds en 1 mot » (Dončić 2 : 7). Joueurs moins porteurs sur une partie de la période, mais même à joueur égal ce n'est pas mieux (Wemby 3 25 vs 33–51,
+   Curry 2 5). Meta classe les « partage à un ami » parmi l'appât à engagement. → top10/main.py : la ligne « 📩 Envoie-la à un pote fan de NBA » n'est plus ajoutée
+   (champ `share` gardé, vide par défaut) ; consigne de top10/SERIE.md close. Pas de changement de rendu (légende seulement) → pas d'aperçu. Effet dès le prochain
+   épisode mis en file (Morant 2, quand la voix reviendra).
+2. Points d'étape (bilans dim. 27 déc.) : duel « stars en activité » +31 % (4 duels) ; chiffre accroche nommée : Wemby 39, Flagg 0, Giannis 38 (3 vidéos « c'est X ») ;
+   exercices republiés / rythme 3 par semaine (bilan dim. 3 janv.).
+**Veille (23 déc.).** YouTube Shorts (TunePocket, Tubefilter, PPC Land, Android Headlines oct. 2026) : rien de neuf (fraîcheur, originalité, re-uploads moins poussés).
+Reels (SocialPilot, MAJ sept.) et Facebook (Meta, mars 2026 ; Social Media Examiner) : inchangé (temps de visionnage, partages, originalité). TikTok (OpusClip,
+ttcalculator) : inchangé (recherche, temps de visionnage). Comptes basket sans visage (ShortsFast, FluxNote, Virvid) : accroche en 2 s, question contre-intuitive ;
+rien de chiffré. → aucune piste nouvelle assez forte.
+**Changement (1).** Annulation ci-dessus seulement. **Aucune nouvelle expérience** : rien n'est publié tant que la voix est bloquée, donc rien ne serait mesurable,
+et les expériences duel / chiffre / exercice sont en cours.
+**Idées en attente.** Cache des voix (réutiliser l'audio d'un exercice republié, 0 crédit) — d'autant plus utile vu le quota ; voix de secours quand le quota est épuisé
+(décision de Mathieu : change la voix de la marque) ; action : titre YouTube « recherchable » ; TikTok : mot-clé dit à voix haute dans la 1re phrase ;
+jeton YouTube « lecture des stats » / vérification dans YouTube Studio (Mathieu).
+
 ### 20 déc. 2026 (dim.) — 8e passage
 **Chaîne.** Publication OK jusqu'au 20 déc. 18:00 (chiffre Flagg, action Jordan 1989, exercice Mikan ; duel du 21 et « 5 trucs » des 21–22 déc. en file).
 **⚠️ Blocage en cours (déjà notifié à Mathieu par les tâches du jour) : quota de voix ElevenLabs épuisé** (401 quota_exceeded, 192 crédits restants le 20 déc.) →

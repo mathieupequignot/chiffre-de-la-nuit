@@ -37,7 +37,10 @@ au-dessus de la carte, carte lisible, rien sous le titre ou le tableau de score.
   ajouter d'autre appel au partage dans `caption`. Pourquoi : les partages en DM sont le 1er signal des Reels pour toucher
   les non-abonnés (SocialPilot ; Buffer pour TikTok). À partir du 1er épisode mis en file après le 9 déc. (donc pas Brown
   ni Trae). Mesure : likes + commentaires Instagram (réf. médiane 44 likes, 7 j au 8 déc.) et vues YouTube (réf. ~790).
-  Bilan : mer. 23 déc.
+  Bilan : mer. 23 déc. → **Bilan du 23 déc. : ANNULÉ** (likes Instagram des 7 épisodes concernés, Brunson → Curry 2 :
+  médiane **25** contre **36,5** pour les 10 épisodes des 2 semaines d'avant, −32 % ; commentaires surtout venus de
+  « Réponds en 1 mot » ; YouTube illisible). La ligne n'est plus ajoutée (top10/main.py). Ne PAS mettre d'appel au partage
+  dans `caption` ni dans `share`.
 
 ## Miniature (v2, 10/11)
 Fond aux couleurs de l'équipe (table TEAM dans top10/main.py, ou champ JSON `color`), rayons, joueur détouré avec contour blanc
