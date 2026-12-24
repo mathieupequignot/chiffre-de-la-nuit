@@ -131,6 +131,18 @@ Types de visuels : `big` (grand nombre animé), `bars` (comparaison en barres, `
 `nba_id` : identifiant Basketball-Reference présent dans quiz/nba_ids.json, ou identifiant NBA direct.
 
 ## Carnet (un bloc par épisode, le plus récent en haut)
+### Tâche du jeu. 24 déc. 2026 — toujours bloqué (ElevenLabs), rien de programmé
+- Relance de l'aperçu de `morant_2.json` (top10.yml, run 51592483894) : **encore en échec, quota ElevenLabs épuisé**
+  (401 quota_exceeded : 10 crédits restants sur 33 007, 298 demandés). Le chiffre de la nuit du 24/12 (12:50) a échoué
+  pour la même raison. **Sam. 26/12 reste sans épisode** (après mer. 23 et ven. 25) ; Mathieu prévenu par notification.
+  Aucun nouvel épisode écrit. **Prochaine tâche** : relancer d'abord l'aperçu de Morant 2 ; s'il passe, le programmer sur
+  le prochain créneau libre à ≥ 2 jours et compléter le bloc 27.
+- Stats Instagram (24 déc. ~14:15, 479 abonnés, plus aucune vidéo publiée depuis le 22/12) : **Dončić 2 = 70 / 7**
+  (3 j, meilleur épisode depuis Morant 1) ; **Curry 2 = 5 / 1** (2 j : confirmé anormalement bas, probable souci de
+  diffusion Instagram ce jour-là, pas un problème de sujet) ; Wemby 3 25 / 2, Maxey 24 / 0 ; duels Wemby-Giannis 79 / 6,
+  Luka-LeBron 41 / 1, Shai-Jokić 31 / 1 ; chiffre Dončić 50, Giannis 38, Flagg 35.
+- Tendances : non refaites (aucun épisode à produire).
+- Photos : stock épuisé ; alerte déjà envoyée le lun. 21/12 → pas de relance avant le lun. 28/12.
 ### Tâche du mer. 23 déc. 2026 — toujours bloqué (ElevenLabs), rien de programmé
 - Relance de l'aperçu de `morant_2.json` (top10.yml, run 51341049981) : **encore en échec, quota ElevenLabs épuisé**
   (401 quota_exceeded : 10 crédits restants sur 33 007, 298 demandés). Le chiffre de la nuit du 23/12 a échoué pour la
